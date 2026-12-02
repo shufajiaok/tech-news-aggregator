@@ -1,0 +1,61 @@
+name: crawl-tick
+
+# 每小时叫醒一次线上抓取；每月 1 号提交心跳，避免 60 天无活动被 GitHub 停用。
+on:
+  schedule:
+    - cron: '5 * * * *'
+    - cron: '17 3 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: crawl-tick
+  cancel-in-progress: false
+
+jobs:
+  tick:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '5 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Trigger crawl tick
+        run: |
+          code=$(curl -sS -m 300 -o tick.json -w '%{http_code}' -X POST \
+            "https://weibo-wallpaper-gallery.app.workbuddy.host/api/crawl-tick?sharecode=BZRQINYISB")
+          echo "HTTP $code"
+          cat tick.json
+          test "$code" = "200"
+
+      - name: Check cookie health
+        if: always()
+        run: |
+          curl -sS -m 30 -o status.json \
+            "https://weibo-wallpaper-gallery.app.workbuddy.host/__status?sharecode=BZRQINYISB"
+          python3 - <<'PY'
+          import json
+          d = json.load(open('status.json'))
+          c = d.get('crawl') or {}
+          ck = c.get('ck') or {}
+          print('ck=', ck.get('state'), 'mode=', ck.get('mode'),
+                'today=', (c.get('today') or {}).get('n'),
+                'running=', c.get('running'))
+          if ck.get('state') == 'invalid':
+              raise SystemExit('COOKIE INVALID: 去网站控制台换 Cookie 后重试')
+          PY
+
+  heartbeat:
+    if: github.event.schedule == '17 3 1 * *'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Touch heartbeat
+        run: |
+          mkdir -p .github
+          date -u +%FT%TZ > .github/heartbeat.txt
+          git config user.name "crawl-bot"
+          git config user.email "crawl-bot@users.noreply.github.com"
+          git add .github/heartbeat.txt
+          git commit -m "chore: keep crawl schedule alive" || exit 0
+          git push
