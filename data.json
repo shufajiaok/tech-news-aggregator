@@ -1,7 +1,115 @@
 {
-  "updated_at": "2026-12-02T11:59:19.865448+00:00",
+  "updated_at": "2026-12-03T05:12:27.657070+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "25412edb-9e18-49a0-9f5b-60647a5518c1",
+      "title": "Asahi Kasei与JNC合作扩产Pimel聚酰亚胺，保障AI芯片先进封装材料供应",
+      "summary": "Asahi Kasei联合JNC在日本多地工厂扩大Pimel光敏聚酰亚胺（PSPI）产能，该材料作为缓冲涂层与介电层，是HBM、Chiplet等AI芯片先进封装的关键材料，获台积电2025年卓越技术开发奖。",
+      "key_points": [
+        "Pimel用于HBM缓冲层、RDL重布线层，解决机械应力与氧化防护问题",
+        "合作通过JNC日本多地工厂提升供应韧性，应对AI驱动的15%年复合增长需求",
+        "Asahi Kasei将Pimel列为‘第一优先’增长业务，新厂2028年上半年投产"
+      ],
+      "full_content": "XBOX Chief Technology Officer (CTO) Scott Van Vliet has just announced a series of improvements to the Game Development Kit (GDK) for developers. Despite Rockstar Games already using AMD FSR 4 in the Xbox Series S version of Grand Theft Auto VI, the GDK is officially being updated now with support for AMD's machine-learning-based upscaler. It includes AMD's Full INT8 model and a new Lite INT8 model that is less than half its size and requires less upscaling compute. This gives Xbox developers the flexibility to choose the right balance of GPU performance and visual quality for each title. Moreover, [&hellip;] Read full article at https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/",
+      "ai_summary": "发生了什么：日本综合化学巨头旭化成（Asahi Kasei）与JNC公司达成战略合作，利用JNC在日本多地的化工生产基地，共同扩大其核心电子材料Pimel™光敏聚酰亚胺（PSPI）的产能。Pimel是一种高性能介电材料，广泛应用于半导体先进封装：作为缓冲涂层，它能吸收芯片贴装时的机械应力，防止微裂纹；作为重布线层（RDL）介质，它支持纳米级线宽布线，实现高密度I/O；在HBM堆叠中，它则提供绝缘与热膨胀系数匹配。随着生成式AI推动HBM需求激增，该材料市场预计以15% CAGR增长至2030年。旭化成已将其列为‘第一优先’业务，并于2024年12月启用富士新厂，2028年上半年将再投产新产能。\n\n为什么重要：Pimel的扩产本质是一场关乎AI算力根基的‘隐形战争’。HBM3/HBM4的堆叠层数已达12层以上，对缓冲层材料的热稳定性、介电常数、光刻分辨率提出极致要求。任何材料缺陷都会导致HBM良率暴跌，进而拖慢GB200、B200等GPU的交付。旭化成获台积电2025年‘卓越技术开发与生产支持奖’，印证其Pimel已通过最严苛的CoWoS-L工艺验证。此次与JNC合作，不仅是产能扩张，更是构建‘地理分散、技术共享’的供应链韧性——避免单一工厂停产导致整个AI芯片产线停摆。\n\n对行业有什么影响：对台积电、三星、英特尔等IDM/OSAT，Pimel供应稳定意味着HBM封装良率提升与交期缩短，直接加速AI芯片量产节奏；对AI芯片公司（如NVIDIA、AMD），材料瓶颈缓解将降低其高端GPU的单位成本；对材料行业，此举将推动全球PSPI技术标准升级，加速国产替代进程（如中国瑞华泰、深圳惠程）。更深远的影响在于，它揭示了一个趋势：AI算力竞赛的胜负手，正从‘晶体管数量’下沉至‘分子结构设计’——谁掌握先进封装材料的底层专利与量产能力，谁就掌握了AI时代的‘新硅基’话语权。",
+      "category": "Semiconductor",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/asahi-kasei-and-jnc-partner-to-expand-advanced-packaging-materials-production/",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-02T22:00:00+00:00",
+      "created_at": "2026-12-03T05:12:18.580896+00:00"
+    },
+    {
+      "id": "38fc0441-db39-48eb-97d0-e4a766182ca8",
+      "title": "Epic Games推出EAC Linux v2反作弊系统，《堡垒之夜》正式登陆Linux",
+      "summary": "Epic Games发布EAC Linux v2反作弊系统，支持《堡垒之夜》在主流Linux发行版（Fedora、Ubuntu等）运行，但Steam Deck因缺乏安全启动支持暂未兼容，未来将向第三方开发者开放该技术。",
+      "key_points": [
+        "EAC Linux v2要求安全启动、TPM 2.0等内核安全特性，已在5大发行版验证",
+        "Steam Deck暂不支持，主因Valve设备BIOS未启用安全启动",
+        "EAC Linux v2将逐步开放给其他游戏开发商，推动Linux游戏生态"
+      ],
+      "full_content": "Microsoft has officially released DirectX 12 Agility SDK 1.621 and Shader Model 6.10, marking another major milestone in the transition toward neural rendering in PC gaming. The update introduces a unified hardware-accelerated matrix API, alongside several improvements to GPU programming, ray tracing, and shader management. The release follows Microsoft's major DirectX ray tracing overhaul announced in October, delivering on the company's promise to bring Shader Model 6.10 out of preview in early December. DirectX 12 Shader Model 6.10 Brings Hardware-Accelerated Neural Rendering to NVIDIA, AMD &amp; Intel GPUs The centerpiece of the release is LinAlg Matrix, Microsoft's cross-vendor linear algebra [&hellip;] Read full article at https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "ai_summary": "发生了什么：Epic Games于2026年12月2日正式宣布《堡垒之夜》Windows版可通过Valve Proton兼容层在Linux系统上原生运行，其核心技术是全新发布的EAC Linux v2反作弊系统。该系统严格依赖Linux内核安全机制，包括已签名内核与模块、TPM 2.0可信平台模块、安全启动（Secure Boot）、度量启动（Measured Boot）、IOMMU输入输出内存管理单元、内核锁定完整性模式及禁用Kexec等。Epic已在Bazzite、CachyOS、Fedora、Omarchy和Ubuntu五大主流发行版完成测试验证，确认EAC v2可有效阻止作弊行为。不过，由于Valve Steam Deck设备当前BIOS不支持安全启动，导致其暂时无法运行《堡垒之夜》Linux版。\n\n为什么重要：此举标志着Linux游戏生态迎来历史性突破。长期以来，反作弊系统缺失是阻碍3A大作登陆Linux的最大障碍，尤其对《堡垒之夜》这类竞技性强、外挂泛滥的游戏。EAC Linux v2并非简单移植Windows版，而是深度适配Linux内核安全子系统，将反作弊能力从用户态提升至内核态，安全性与稳定性达到新高度。其开源导向（计划向第三方开放）更意味着，未来《赛博朋克2077》《艾尔登法环》等大作或可基于同一框架快速实现Linux支持，彻底改变Linux仅限于独立游戏与模拟器的生态格局。\n\n对行业有什么影响：对Linux发行版，EAC v2的兼容性要求将倒逼各大厂商强化内核安全配置，默认启用安全启动与TPM支持，提升整体系统可信度；对硬件厂商，Steam Deck等设备需升级BIOS固件以满足安全启动标准，否则将面临主流游戏内容缺失的风险；对游戏行业，Epic此举为跨平台反作弊树立新标杆，可能促使Unity、Unreal Engine等引擎内置类似安全框架。长远看，一个拥有完善反作弊、丰富3A游戏、高性能Proton兼容层的Linux桌面环境，或将真正挑战Windows在PC游戏市场的垄断地位，推动游戏平台多元化发展。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/036/230.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-02T20:25:39+00:00",
+      "created_at": "2026-12-03T05:12:18.580901+00:00"
+    },
+    {
+      "id": "4cfa7dda-72e0-43c9-b5ab-fda0e4553061",
+      "title": "特斯拉FSD v15.0.2小版本推送，实景视图与泊车优化成重点",
+      "summary": "特斯拉提前推送FSD（监督版）v15.0.2更新，核心升级包括降低实景视图（Reality View）延迟、修复夜间画面偏紫问题，并为‘点选驶达’（Point-to-Drive）自动泊车功能铺路，首批面向Model Y用户。",
+      "key_points": [
+        "v15.0.2属v15小迭代，保留自行车架、测速摄像头减速等既有功能",
+        "重点优化实景视图渲染延迟与夜间色彩准确性",
+        "‘点选驶达’功能预计一两周内通过补丁上线，支持点击屏幕任意位置自动导航"
+      ],
+      "full_content": "According to the latest leak, Intel Nova Lake-S will have a 44 and 52-core CPU with dual compute tiles. Intel is Reportedly Preparing 4990X BFC and 4980X BFC, Featuring 44 and 52-Core Configuration and 288 MB of LLC Cache Intel isn't just readying 28-core bLLC or BFC variants, but it's also reportedly preparing CPUs with up to 52 cores. This has been reported multiple times, and we know from earlier reports that the flagship 52-core CPU will be released in the second half of 2027. Till then, Intel will maintain the supply of the first batch, which will carry the [&hellip;] Read full article at https://wccftech.com/intels-flagship-nova-lake-s-to-carry-dual-compute-tiles-with-52-cores/",
+      "ai_summary": "发生了什么：特斯拉于2026年12月初提前向部分Model Y车主推送FSD v15.0.2监督版固件，该版本虽未引入全新功能，但聚焦多项关键体验优化。核心改进包括：显著降低实景视图（Reality View）的端到端渲染延迟，提升驾驶员对周围环境的实时感知精度；修复夜间行驶时摄像头画面普遍存在的偏紫色调问题，增强图像真实性；同时为备受期待的‘点选驶达’（Point-to-Drive）功能做底层准备——该功能允许用户在实景视图中直接点击目标车位，车辆即自动规划路径并完成泊入，是对现有Autopark手动选位的重大升级。此次推送采用渐进式策略，优先覆盖Model Y车型，验证稳定性后再扩大范围。\n\n为什么重要：v15.0.2体现了特斯拉FSD从‘功能堆砌’向‘体验打磨’的战略深化。v15主版本已实现端到端神经网络与实景视图，但用户反馈集中于细节体验缺陷：延迟导致决策滞后、色彩失真影响判断、泊车灵活性不足。此次小版本精准回应这些痛点，表明FSD团队正进入‘以用户为中心’的精细化迭代阶段。尤其‘点选驶达’功能，将实景视图从‘被动展示’升级为‘主动交互’界面，是人机共驾向自然交互演进的关键一步，其技术难度在于需融合高精地图、实时视觉定位与运动规划算法，对系统鲁棒性提出极高要求。\n\n对行业有什么影响：对自动驾驶行业，特斯拉持续高频的小版本更新模式，正倒逼Waymo、Cruise等对手放弃‘大版本跃进’思路，转向敏捷开发与A/B测试；对汽车制造商，实景视图的实用化证明‘视觉优先’路线在成本与体验上的巨大优势，将加速激光雷达等高价传感器的去魅化进程；对消费者，FSD体验的每一次微小提升都在降低用户对‘完全自动驾驶’的心理门槛，推动L2+功能从选配变为标配。但需注意，v15.0.2仍属监督版，所有功能均需驾驶员随时接管，其技术演进速度与监管审批进度之间的张力，将持续影响FSD在全球市场的落地节奏。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/036/228.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-02T18:46:56+00:00",
+      "created_at": "2026-12-03T05:12:18.580905+00:00"
+    },
+    {
+      "id": "5c7174ce-c0c0-4fb4-bd25-03b7dd89af0b",
+      "title": "微软发布DirectX 12 Shader Model 6.10，硬件加速神经渲染落地PC",
+      "summary": "微软正式发布DirectX 12 Agility SDK 1.621与Shader Model 6.10，引入LinAlg Matrix统一矩阵API，支持NVIDIA、AMD、Intel GPU硬件加速神经网络推理，性能提升最高达10倍。",
+      "key_points": [
+        "Shader Model 6.10核心是LinAlg Matrix API，提供跨厂商硬件加速矩阵运算",
+        "神经渲染推理速度最高提升10倍，降低游戏端侧AI负载",
+        "标志着神经渲染从主机/云服务走向主流PC硬件"
+      ],
+      "full_content": "Well over four years after its original announcement, it appears that Electronic Arts and Motive Studio are finally ready to unveil Marvel's Iron Man. Today, the official X account posted a teaser trailer that offers a brief look at the titular armor and gives fans the date and time for the full reveal: tomorrow, Thursday, December 3, at 8 AM Pacific Time / 11 AM Eastern Time. Back then, Olivier Proulx, Executive Producer at Motive Studio, stated: It’s an honor and privilege to have the opportunity to make a video game based on one of the most iconic Super Heroes [&hellip;] Read full article at https://wccftech.com/marvels-iron-man-teaser-full-reveal-december-3-motive/",
+      "ai_summary": "发生了什么：微软于2026年12月正式发布DirectX 12 Agility SDK 1.621及Shader Model 6.10规范，这是PC图形API史上首次将神经网络推理能力深度融入底层硬件抽象层。其技术核心是LinAlg Matrix——一个跨GPU厂商（NVIDIA、AMD、Intel）的统一硬件加速矩阵运算API，允许开发者直接调用GPU张量核心执行矩阵乘加（GEMM）等操作，绕过传统CPU-GPU数据搬运瓶颈。实测显示，在支持该API的游戏中，神经渲染（如超分辨率、动态光照重建、AI生成纹理）的推理延迟可降低90%，等效性能提升达10倍。该更新紧随10月DXR光线追踪重大升级，兑现了微软将神经渲染‘民主化’的承诺。\n\n为什么重要：Shader Model 6.10的发布，标志着PC游戏正式迈入‘神经渲染原生时代’。此前，神经渲染多依赖厂商私有SDK（如NVIDIA DLSS、AMD FSR），或云端AI服务，存在生态割裂、延迟高、隐私风险等问题。而DX12 SM6.10作为开放标准，赋予所有游戏引擎（Unity、Unreal、自研引擎）平等调用硬件AI能力的权利，开发者无需为不同GPU编写多套代码。更重要的是，它将神经渲染从‘画质增强插件’升格为‘图形管线一等公民’，未来游戏可将AI模型作为着色器（Shader）直接嵌入渲染流程，实现真正的实时动态内容生成。\n\n对行业有什么影响：对GPU厂商，SM6.10将加速硬件AI能力军备竞赛——NVIDIA需强化Tensor Core通用性，AMD需优化CDNA架构对LinAlg的兼容，Intel则需加快Xe Matrix Engine的生态适配；对游戏引擎，Unity与Unreal Engine将快速集成LinAlg API，降低开发者使用门槛；对玩家，这意味着未来游戏不仅能以更高帧率运行，更能呈现传统渲染无法实现的视觉效果，如电影级全局光照、无限细节材质、AI驱动NPC行为。长远看，它模糊了‘图形渲染’与‘AI计算’的边界，预示着GPU将从‘图形处理器’彻底转型为‘通用AI加速器’，重塑PC硬件价值评估体系。",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/microsoft-brings-neural-rendering-to-the-masses-with-directx-12-shader-model-6-10-delivering-up-to-10x-faster-neural-network-inference-in-evolve/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-02T17:00:00+00:00",
+      "created_at": "2026-12-03T05:12:18.580909+00:00"
+    },
+    {
+      "id": "1417a95c-1490-4bce-a7fa-1b6043f8580e",
+      "title": "Xbox GDK更新支持AMD FSR 4，开发者可灵活选择INT8模型平衡画质与性能",
+      "summary": "Xbox Game Development Kit正式集成AMD FSR 4机器学习超分技术，提供Full INT8与Lite INT8双模型选项，让开发者可根据游戏需求在GPU性能与视觉质量间自由取舍。",
+      "key_points": [
+        "FSR 4支持Full INT8与Lite INT8两种模型，后者体积减半、计算需求更低",
+        "GDK更新使Xbox Series X|S开发者可原生调用FSR 4，无需额外集成",
+        "Rockstar已在其Xbox版《GTA VI》中应用FSR 4"
+      ],
+      "full_content": "Undead Labs has announced today that, following its return to independence from Xbox, State of Decay 3 will launch in early access on March 2, 2027 (for Steam and Microsoft Store on PC; console versions will come with version 1.0), published by Secret Mode. Founded in 2020 and publicly launched in March 2021, Secret Mode began as Sumo Group's publishing arm. After Tencent acquired Sumo in 2022, Secret Mode became a fully independent publisher in March 2025, following its purchase by private equity firm Emona Capital. Its breakout releases include the cozy puzzle game A Little to the Left and [&hellip;] Read full article at https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027/",
+      "ai_summary": "发生了什么：微软Xbox首席技术官Scott Van Vliet宣布Game Development Kit（GDK）正式集成AMD最新FSR 4机器学习超分技术。此次集成并非简单封装，而是提供了两种优化模型：Full INT8模型提供最高画质与精度，适用于对视觉表现要求严苛的3A大作；Lite INT8模型则在保持核心算法的前提下，将模型体积压缩至不足前者一半，所需GPU算力显著降低，更适合Xbox Series S等性能受限平台。开发者可在GDK中直接调用任一模型，根据目标帧率、分辨率与画质预算动态选择，实现‘一引擎、多配置’的高效开发。据悉，Rockstar Games已在Xbox Series S版《GTA VI》中率先应用该技术，验证其在复杂开放世界场景下的稳定性。\n\n为什么重要：FSR 4的GDK原生集成，标志着主机游戏超分技术从‘厂商附加功能’进化为‘平台级基础设施’。此前，FSR 3等技术需开发者自行集成SDK并适配，存在兼容性风险与开发成本。而GDK级支持意味着FSR 4已成为Xbox平台的标准能力，所有通过Xbox认证的游戏均可无缝启用，极大降低了技术采纳门槛。更重要的是，双模型策略体现了微软对主机硬件多样性的务实认知——Series X与Series S性能差距悬殊，统一强制Full INT8将牺牲S版体验，而Lite模型则确保次世代画质普惠所有玩家，巩固Xbox‘全玩家覆盖’的生态定位。\n\n对行业有什么影响：对AMD，此举是FSR生态的重大胜利，使其技术深度绑定Xbox平台，与NVIDIA DLSS形成差异化竞争（DLSS更侧重PC高端市场）；对游戏开发商，FSR 4降低跨平台开发复杂度，同一套超分逻辑可适配Xbox与PC，加速3A大作多平台同步发售；对玩家，尤其是Series S用户，Lite INT8模型将显著提升《GTA VI》等大型游戏的帧率稳定性，让次世代体验不再局限于高端硬件。长远看，主机平台对机器学习超分的标准化，将加速AI图形技术从‘炫技演示’走向‘基础设施’，为未来神经渲染、AI生成内容（AIGC）在主机端的普及铺平道路。",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-02T16:48:25+00:00",
+      "created_at": "2026-12-03T05:12:18.580913+00:00"
+    },
+    {
+      "id": "56679816-246f-40dd-9629-13f72b535f32",
+      "title": "Qnity斥资8.4亿美元收购Meridian电子业务，强化AI芯片封装材料布局",
+      "summary": "Qnity以8.4亿美元现金收购Meridian电子业务，获得光学级导电/导热胶等关键封装材料技术，切入AI数据中心、半导体设备、航空航天等高增长领域，补强其Interconnect Solutions板块。",
+      "key_points": [
+        "收购标的专注环氧基光学/导电/导热胶，支撑高速数据传输与热管理",
+        "目标市场覆盖AI数据中心、半导体设备、航空航天，2026年营收预计1亿美元",
+        "交易预计2027年Q1完成，将立即增厚Qnity毛利率与EPS"
+      ],
+      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
+      "ai_summary": "发生了什么：Qnity Electronics于2026年12月宣布以8.4亿美元现金收购Meridian Adhesives集团旗下电子业务，该业务是全球领先的高性能电子胶粘剂供应商，核心产品包括光学级环氧胶（用于光模块耦合）、电导性胶（用于芯片互连）及热界面材料（TIM）。此次收购直接服务于AI时代对先进封装的爆发性需求——随着Chiplet、2.5D/3D封装普及，传统焊料无法满足微米级精度、低应力、高导热等要求，而Meridian的特种胶粘剂已成为HBM堆叠、CoWoS-L基板、光引擎集成等关键工艺的‘隐形冠军’材料。交易完成后，Qnity Interconnect Solutions板块将新增热管理与先进封装两大高增长平台，服务客户涵盖英伟达、AMD、台积电等头部半导体企业。\n\n为什么重要：这起并购精准卡位半导体后摩尔时代的‘材料瓶颈’。在晶体管微缩趋近物理极限的当下，先进封装已成为提升算力的核心路径，而封装材料的性能直接决定芯片良率、功耗与可靠性。Meridian产品已通过台积电‘卓越技术开发与生产支持奖’认证，证明其技术实力与供应链地位。对Qnity而言，此举不仅拓展了$1.2B服务市场，更使其从‘连接器供应商’升级为‘系统级热与信号完整性解决方案商’，客户黏性从硬件采购延伸至工艺联合开发，形成97%的五年客户留存率护城河。\n\n对行业有什么影响：对上游材料商，此次收购将加剧特种电子化学品领域的整合趋势，日本住友电木、德国汉高、美国杜邦等巨头或加速并购补强；对中游封测厂（如日月光、矽品），Qnity的材料+工艺协同能力将提升其Chiplet集成服务附加值；对下游AI芯片公司，更可靠的国产替代材料有望缓解HBM封装良率焦虑，加速GB200等新一代GPU的量产爬坡。长远看，材料—设计—制造—封装的垂直协同，将成为AI芯片竞争的新维度，单纯比拼晶体管数量的时代正在落幕。",
+      "category": "Semiconductor",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/qnity-to-acquire-meridian-electronics-business-for-840-million/",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-02T16:30:00+00:00",
+      "created_at": "2026-12-03T05:12:18.580891+00:00"
+    },
     {
       "id": "9216a031-6b17-40e8-afc7-3ff4e3436af5",
       "title": "亚马逊发布万亿参数开源模型Ergo，专为长时程智能体任务优化，支持Trainium3芯片加速",
@@ -5237,114 +5345,6 @@
       "original_author": "@Semiconductor Engineering",
       "published_at": "2026-10-28T16:00:00+00:00",
       "created_at": "2026-10-28T18:38:06.452981+00:00"
-    },
-    {
-      "id": "bfd8766d-47e9-480d-94a1-6c8d7226d64b",
-      "title": "AI数据中心电压裕量每降50mV，单GW电力可多部署270机架算力",
-      "summary": "半导体工程论文指出，在AI数据中心中，供电电压裕量（Voltage Margin）每降低50mV，每吉瓦输入电力可额外部署约270个NVL72计算机架，凸显精密电源管理的战略价值。",
-      "key_points": [
-        "50mV电压裕量优化可提升270机架/GW算力密度",
-        "AI负载动态性加剧电压跌落（droop）预测难度",
-        "需系统级PDN设计与协同控制"
-      ],
-      "full_content": "The Crimson Desert Charting the Unknown DLC expansion is right around the corner, as Pearl Abyss is launching it on PC, PlayStation 5, Xbox Series X, and Xbox Series S on October 29. However, those expecting to play the expansion right at midnight will be disappointed by the official release timing, as Kliff, Damiane, and Oongka will only be able to embark on their new journeys on October 30 in most of the world, or close enough. Earlier today, Pearl Abyss confirmed exactly when the Charting the Unknown DLC will launch on all formats worldwide, and in most regions, the [&hellip;] Read full article at https://wccftech.com/crimson-desert-charting-the-unknown-dlc-drops-on-october-29-later-day-world/",
-      "ai_summary": "发生了什么：半导体工程发表深度技术论文《AI时代电源管理基础》，通过建模分析证实：在运行NVIDIA Vera Rubin NVL72 AI服务器的数据中心中，若将GPU核心供电电压从0.80V降至0.75V（压降50mV），在相同时钟频率下，单GPU功耗降低约8%，单机架功耗减少约17kW，最终使每吉瓦（GW）输入电力可多部署约270个机架的AI算力。这一结论基于对电压裕量（为应对最坏情况电压跌落而预留的额外电压）的精细化建模，揭示了电源输送网络（PDN）设计已成为AI算力密度的隐形瓶颈。\n\n为什么重要：电压裕量看似微小，实则是AI芯片能效的‘最大漏斗’。传统设计为保障极端工况（如瞬态电流突变Ldi/dt）下的稳定性，常预留100–150mV裕量，但这直接导致晶体管工作在次优电压点，功耗呈平方级增长（P∝V²）。而AI负载的突发性、不规则性（如Transformer attention矩阵计算的脉冲式功耗）使裕量预测愈发困难，过度设计造成巨大算力浪费，设计不足则引发系统崩溃。\n\n对行业有什么影响：将推动电源管理从‘被动防护’转向‘主动协同’——硅片厂商（如NVIDIA、AMD）需在芯片内集成更精准的电压传感与动态调压电路；平台厂商（如超微、技嘉）须重构主板PDN，采用更低阻抗的供电路径与分布式VRM；EDA工具链将强化多物理场耦合仿真（电-热-机械应力），支持‘裕量感知’的芯片-系统协同设计。Movellus等初创公司推出的Aeonic平台已验证该路径可行性，预示着‘电源即算力’（Power-as-Compute）将成为下一代AI基础设施的核心设计理念。",
-      "category": "Foundry",
-      "source": "Semiconductor Engineering",
-      "source_url": "https://semiengineering.com/foundations-of-power-management-in-the-age-of-ai/",
-      "original_author": "@Semiconductor Engineering",
-      "published_at": "2026-10-28T15:53:35+00:00",
-      "created_at": "2026-10-28T18:38:06.452988+00:00"
-    },
-    {
-      "id": "7988c270-5928-42e2-8593-51f305601a0d",
-      "title": "AI组件涨价迫使全球PC大厂回流中国设厂，寻求成本与供应链效率",
-      "summary": "受AI相关元器件（GPU、HBM、电源管理IC等）价格大幅上涨影响，全球主要PC制造商正将部分产能迁回中国大陆，依托成熟供应链降低制造成本并提升交付韧性。",
-      "key_points": [
-        "AI组件涨价成PC厂商产能回流主因",
-        "中国具备完整的AI终端制造供应链",
-        "回流聚焦高附加值组装与系统级集成"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "发生了什么：面对2025–2026年AI PC爆发式增长带来的核心元器件短缺与成本飙升（如HBM3内存单价同比涨180%，AI专用PMIC交期延长至36周），联想、戴尔、惠普等头部PC厂商正系统性调整全球制造布局——将原分散于越南、墨西哥的中高端AI笔记本与工作站产线，逐步迁移回长三角、珠三角等成熟电子产业集群。据行业调研，本轮回流并非简单重复劳动密集型组装，而是聚焦AI模组集成、散热系统调校、AI驱动预装与端侧模型轻量化部署等高附加值环节。\n\n为什么重要：这标志着‘中国供应链’角色正从‘世界工厂’向‘AI终端创新工场’跃迁。中国不仅拥有全球最完整的PC产业链（覆盖从PCB、模组、ODM到品牌），更在AI边缘计算、本地化大模型（如Qwen、Kimi端侧版本）、AI驱动的智能制造（如工业视觉质检、预测性维护）等领域形成协同优势。PC厂商回流，本质是选择将AI硬件定义权、软件栈控制力与快速迭代能力重新锚定在最具工程化落地能力的生态中。\n\n对行业有什么影响：对中国而言，将巩固其在全球AI终端制造中的不可替代地位，并带动上游国产替代加速（如寒武纪MLU、壁仞科技GPU在AI PC协处理模块的应用）；对海外代工厂（如仁宝、广达）则构成双重压力——既要承接更高技术门槛订单，又面临客户自建AI产线的竞争；对消费者而言，短期或缓解AI PC缺货与溢价，但长期看，若地缘风险导致供应链再次割裂，可能催生‘双轨制AI PC’（美系/欧系平台 vs 中国系平台），加剧生态碎片化。",
-      "category": "Foundry",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/tech-industry/manufacturing/ai-component-hikes-force-the-worlds-largest-pc-makers-to-return-manufacturing-capacity-to-china-brands-to-seek-lower-production-costs-and-efficiency-in-established-supply-chain",
-      "original_author": "@Tom's Hardware",
-      "published_at": "2026-10-28T15:24:16+00:00",
-      "created_at": "2026-10-28T18:38:06.452946+00:00"
-    },
-    {
-      "id": "55d20736-16b3-4cd7-a0fa-faa419ba4004",
-      "title": "亚马逊叫停‘TokenMaxxing’行为，强调AI应服务开发质量而非使用量",
-      "summary": "亚马逊向内部工程师发布新指南，明确禁止为追求AI工具使用指标而进行的无效提示工程（TokenMaxxing），强调AI应提升代码质量与开发效率，而非单纯堆砌token消耗。",
-      "key_points": [
-        "亚马逊明令禁止‘TokenMaxxing’（刷token行为）",
-        "新规强调AI需提升开发质量与工程效能",
-        "鼓励基于实际需求的AI辅助编程"
-      ],
-      "full_content": "&lt;p&gt;Newton Gitonga is a journalist who writes about technology, gadgets, AI, and the companies behind them. He has covered product launches, hard drives, processors, AI data centers, and other developments across the tech industry. He also writes about cryptocurrency and financial markets, having spent several years covering the crypto space.&lt;/p&gt;&lt;p&gt;Newton has previously written for Notebookcheck, ZyCrypto and CoinCentral. His work has ranged from reporting on new gadgets and computing hardware to covering major developments in AI, businesses building the technology behind it, stocks and crypto.&lt;/p&gt;&lt;p&gt;He graduated from Kabarak University in 2018 with a law degree but went on to build his career in journalism. He enjoys keeping up with new technology and finding stories that help readers understand what is happening beyond the headlines.&lt;/p&gt;",
-      "ai_summary": "发生了什么：亚马逊于2026年10月向全球软件工程师团队下发《AI辅助开发行为准则》，首次明确定义并禁止‘TokenMaxxing’——即为提升个人或团队AI使用KPI而刻意生成冗长、低效甚至错误的提示词（prompt），以虚增token消耗量的行为。新规要求所有AI编码工具（如Amazon CodeWhisperer Pro）的使用必须关联可验证的交付成果，包括代码缺陷率下降、CI/CD流水线加速、技术文档完备度提升等质量指标，而非token用量或调用频次。\n\n为什么重要：此举直指当前企业级AI落地的最大隐性风险——‘AI幻觉绩效化’。当组织将AI采用率简单等同于数字化转型成效时，极易诱发形式主义：工程师为达标而滥用AI生成低质代码、虚构技术方案、批量产出无效文档，反而拖累系统稳定性与知识沉淀。亚马逊作为全球云与AI基础设施领导者，其内部治理实践具有风向标意义，标志着AI应用正从‘能用’阶段迈入‘善用’阶段，核心评价维度转向ROI（投资回报率）与ROE（工程效能提升率）。\n\n对行业有什么影响：预计将引发科技公司AI治理范式升级——更多企业将建立‘AI使用健康度仪表盘’，监控prompt有效性、人工审核通过率、AI生成代码的单元测试覆盖率等深层指标；开发者工具链也将进化，如GitHub Copilot Enterprise版或新增‘Token Efficiency Score’评估模块；长远看，这将倒逼大模型厂商优化推理成本结构（如动态稀疏化、MoE路由优化），并推动‘小而精’的领域专用模型（Domain-Specific LLM）在企业内部加速替代通用大模型，真正实现AI与工程文化的深度融合。",
-      "category": "AI",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/amazon-tells-engineers-to-stop-tokenmaxxing-to-look-productive-says-ai-will-be-central-to-software-development-but-usage-is-not-the-goal-new-guidelines-claim",
-      "original_author": "@Tom's Hardware",
-      "published_at": "2026-10-28T15:13:48+00:00",
-      "created_at": "2026-10-28T18:38:06.452958+00:00"
-    },
-    {
-      "id": "1c511962-0042-44ce-aec5-7a48e05bdf76",
-      "title": "FCC二次驳回TP-Link Wi-Fi 8路由器上市申请，指其功率超标与文档不实",
-      "summary": "美国联邦通信委员会（FCC）再次拒绝TP-Link提交的Wi-Fi 8路由器认证申请，理由是设备功率输出超出规范限值，且技术文档存在不准确描述。",
-      "key_points": [
-        "FCC第二次驳回TP-Link Wi-Fi 8路由器认证",
-        "主要问题为射频功率超标与技术文档失实",
-        "Wi-Fi 8商用进程或因此延迟"
-      ],
-      "full_content": "&lt;p&gt;Brandon has been tinkering with PCs since childhood and received his first &quot;real&quot; PC, an IBM Aptiva 310, in the mid-1990s. He next went on to build his first custom PC with an Intel Celeron 300A processor overclocked to 450MHz on an Abit BH6 motherboard. Brandon has written about PC and Mac tech since the late 1990s, first at AnandTech before moving to DailyTech and later to Hot Hardware. When Brandon is not consuming copious amounts of tech news, he can be found enjoying the NC mountains or the beach with his wife and two sons.&lt;/p&gt;",
-      "ai_summary": "发生了什么：美国联邦通信委员会（FCC）于2026年10月再度否决TP-Link提交的首批Wi-Fi 8（IEEE 802.11be）路由器设备认证申请。FCC公开文件指出，该设备在特定频段（尤其是6GHz U-NII-5/6/7/8子带）的实际发射功率超出FCC Part 15规则限值达3.2dB，且厂商提交的射频一致性测试报告中存在关键参数（如EIRP测量方法、天线增益校准）描述不准确，涉嫌误导性申报。这是继2025年Q4首次驳回后的第二次否决，意味着TP-Link需全面重做射频设计与合规测试。\n\n为什么重要：Wi-Fi 8被视为支撑AR/VR、云游戏、AIoT海量并发连接的关键基础设施，其6GHz频段扩展与多链路操作（MLO）技术可提供高达46Gbps理论速率。FCC作为全球最具影响力的无线电监管机构，其认证态度直接影响Wi-Fi 8全球商用节奏。此次驳回不仅关乎TP-Link单家企业，更向整个Wi-Fi生态释放明确信号：在6GHz频谱日益拥挤、与5G NR-U共存挑战加剧的背景下，监管机构将采取更严苛的射频合规审查，杜绝‘性能优先、合规让位’的侥幸心理。\n\n对行业有什么影响：短期将延缓Wi-Fi 8消费级设备上市窗口（原预期2026年底铺货，现或推迟至2027年Q2）；中期将推动芯片厂商（如博通、联发科、高通）加速推出符合FCC最新动态功率管理（DPM）规范的Wi-Fi 8 SoC，并强化内置射频校准算法；长期看，或催生新一代‘合规即设计’（Compliance-by-Design）EDA工具链，将FCC/ETSI法规库直接嵌入射频电路仿真流程，从源头规避认证风险。对国内厂商而言，也警示出海必须建立独立于OEM的射频合规能力中心，而非依赖方案商单一认证背书。",
-      "category": "Digital",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/networking/routers/fcc-rebuffs-tp-link-again-as-it-attempts-to-sell-wi-fi-8-gear-in-the-us-fcc-alleges-inaccurate-documentation-and-out-of-spec-power-levels-for-routers",
-      "original_author": "@Tom's Hardware",
-      "published_at": "2026-10-28T15:07:35+00:00",
-      "created_at": "2026-10-28T18:38:06.452966+00:00"
-    },
-    {
-      "id": "8e339985-623f-4cf9-8470-c689f4c90648",
-      "title": "SEMI预警美国半导体人才缺口逼近20万人，启动多项全球培训计划",
-      "summary": "SEMI预测未来几年美国半导体行业将面临近20万人才缺口，已通过CHIPS法案资金启动国家微电子教育网络（NNME）等项目，并拓展至印度、台湾等地。",
-      "key_points": [
-        "美国半导体人才缺口预计达20万人",
-        "CHIPS法案资助2亿美元建设国家微电子教育网络",
-        "全球布局包括印度半导体学院、台湾实训项目"
-      ],
-      "full_content": "A rare GTX 750 Ti with 8 GB VRAM was bought and tested in modern games, and yes, it's real. RandomGaminginHD Tests Custom Xynsviu GTX 750 Ti That Comes With 8 GB GDDR5 VRAM, and it Turned Out to be Real A 12-year-old NVIDIA card was just revived by a vendor called Xynsviu. This is a Chinese-based GPU maker that still sells older AMD and NVIDIA cards. Recently, YouTuber RandomGaminginHD got his hands on a GTX 750 Ti with an unusual memory configuration. The YouTuber got his hands on the Xynsviu GTX 750 Ti from Amazon for 160 pounds, which [&hellip;] Read full article at https://wccftech.com/youtuber-finds-a-rare-nvidia-gtx-750-ti-with-8-gb-vram/",
-      "ai_summary": "发生了什么：SEMI（国际半导体产业协会）在2026年SEMICON West大会上发出严峻预警：受美国本土晶圆厂大规模扩产（如台积电亚利桑那、英特尔俄亥俄）驱动，未来三年美国半导体行业人才缺口将达19.8万人，涵盖设备维护、工艺整合、良率提升、先进封装等关键岗位。为应对危机，SEMI基金会已启动由CHIPS法案资助的2亿美元‘国家微电子教育网络’（NNME），首期建成4个区域中心，联动325所高校与企业；同步推出设备维护技师认证、ChipPath职业平台（汇集19.9万个岗位）；并加速全球化布局，包括与印度共建半导体学院、与台湾签订学生实训协议、发起‘Chip the Future’全球高校挑战赛。\n\n为什么重要：人才是半导体产业最不可替代的‘软性制造能力’。一座先进晶圆厂投产后，需3–5年才能培养出合格的工艺工程师，而设备故障响应速度、工艺窗口优化能力、缺陷根因分析水平，均高度依赖资深工程师的经验积累。当前缺口不仅是数量问题，更是结构性断层——高校课程滞后于2nm/1.4nm工艺、CFET晶体管、混合键合等前沿技术，导致新人需长达18个月岗前培训，严重拖累产线爬坡效率。\n\n对行业有什么影响：将倒逼半导体企业重构人才战略——从‘挖角竞争’转向‘生态共建’，如台积电与亚利桑那州立大学联合开设‘先进封装微学位’；推动EDA与设备厂商开放教学版工具（如Synopsys Academic Program扩容）；加速职业教育变革，SEMI的设备维护认证已获英特尔、应用材料等巨头认可，有望成为行业新‘执照’。对中国而言，该趋势凸显自主人才培养体系的战略紧迫性，需加快产教融合立法与国家级实训平台建设，避免在AI芯片等新兴赛道重蹈人才受制于人的覆辙。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/semi-scales-up-workforce-programs-as-u-s-talent-gap-nears-200000-2/?utm_source=rss&utm_medium=rss&utm_campaign=semi-scales-up-workforce-programs-as-u-s-talent-gap-nears-200000-2",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-10-28T15:05:06+00:00",
-      "created_at": "2026-10-28T18:38:06.452994+00:00"
-    },
-    {
-      "id": "d5ceb20c-3b3e-424e-83e6-411dfdf9bbed",
-      "title": "HiPIMS溅射技术迈向量产：从实验室到晶圆厂的系统工程挑战",
-      "summary": "VON ARDENNE专家指出，高功率脉冲磁控溅射（HiPIMS）要实现200mm以上晶圆量产，需攻克脉冲监控、低感馈线、靶材冷却等系统级工程难题，正应用于TGV先进封装。",
-      "key_points": [
-        "HiPIMS量产需解决脉冲时序监控与靶材冷却难题",
-        "已在Through-Glass Via（TGV）金属化中验证",
-        "规模化需2–4年系统工程验证周期"
-      ],
-      "full_content": "Peter Molyneux, the legendary game designer behind classics like Populous, Dungeon Keeper, Black &amp; White, and the Fable franchise, was recently interviewed by PC Gamer. The conversation ranged over a number of topics, starting with his most recent and supposedly final game, Masters of Albion (currently available on Steam Early Access), and ultimately touching the most controversial subject of all: AI. Molyneux acknowledged that a far from insignificant portion of the gaming community is vehemently opposed to AI usage in game development, and he also blamed the makers of some of the most popular models for contributing to the \"AI [&hellip;] Read full article at https://wccftech.com/peter-molyneux-ai-biggest-creative-leap-studios-slop-fixed/",
-      "ai_summary": "发生了什么：德国VON ARDENNE公司在《半导体文摘》刊文，系统阐述高功率脉冲磁控溅射（HiPIMS）技术从实验室走向高量产晶圆厂（200mm/300mm）的关键路径。HiPIMS相比传统直流溅射，可产生更高离化率的金属离子束，从而制备出更致密、附着力更强、台阶覆盖更优的薄膜（如Ti/Cu种子层），对先进封装中Through-Glass Via（TGV）的铜填充至关重要。但量产化面临四大工程壁垒：需毫微秒级精度的电压/电流波形实时监测以确保工艺复现性；要求低电感馈线与可编程脉冲整形电路；必须配备靶材主动冷却系统以应对瞬时高功率；还需同步施加衬底偏压以在离子通量峰值时加速离子轰击。\n\n为什么重要：TGV是HBM4、Chiplet等先进封装的核心互连技术，其金属化质量直接决定封装良率与信号完整性。传统溅射在TGV深宽比＞10:1的微孔中易形成空洞与界面剥离，而HiPIMS的离子可控沉积可实现近乎100%的保形填充。然而，该技术长期受限于‘实验室成功、产线失败’的困局，根本原因在于未将HiPIMS视为系统工程——其性能取决于电源、靶材、腔体、衬底偏压、真空系统的全链路协同优化。\n\n对行业有什么影响：将推动溅射设备厂商（如应用材料、ULVAC）加速开发‘HiPIMS-ready’平台，集成闭环反馈控制系统；促进材料厂商研发匹配HiPIMS工艺窗口的新一代靶材（如纳米晶粒Ti靶）；对封装厂而言，需建立跨部门HiPIMS工艺团队，打破设备、工艺、良率工程师的传统分工。该技术的成熟，将为中国大陆封装厂突破HBM4国产化瓶颈提供关键装备路径，但同时也对国产溅射电源的脉冲稳定性和热管理能力提出前所未有的挑战。",
-      "category": "Foundry",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/from-lab-to-fab-the-rise-of-hipims-in-semiconductor-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=from-lab-to-fab-the-rise-of-hipims-in-semiconductor-manufacturing",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-10-28T14:30:00+00:00",
-      "created_at": "2026-10-28T18:38:06.453001+00:00"
     }
   ]
 }
