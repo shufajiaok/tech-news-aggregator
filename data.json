@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-08T23:55:12.024794+00:00",
+  "updated_at": "2026-12-09T12:13:07.083992+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "a705e4d6-5ac3-4712-a1ab-d173fcc2f967",
+      "title": "漫步者发布首款星闪耳机Lolli Spark，搭载海思谛听芯片支持百米传输",
+      "summary": "漫步者推出首款第三方星闪（SparkLink）入耳式耳机Lolli Spark，集成海思谛听音频芯片，支持星闪/蓝牙双模连接，传输距离达100米，售价379元。",
+      "key_points": [
+        "首发第三方星闪耳机，支持SLE 2.0与蓝牙6.0双协议",
+        "搭载海思谛听芯片，实现2.3Mbps高带宽直通与Hi-Fi无损音质",
+        "星闪模式传输距离达100米，抗干扰能力较蓝牙大幅提升"
+      ],
+      "full_content": "Sony seemingly has no intention of backing down from its highly controversial decision to stop manufacturing new physical PlayStation discs as of January 2028, ahead of the launch of the PlayStation 6. As first reported by Stephen Totilo on Game File, Sony has now notified game publishers that the final deadline for submitting PlayStation disc orders is December 1, 2027. However, there is a small caveat: publishers can still place reorders (for existing games, not new ones) after that date, and games whose orders have been submitted by December 1, 2027 can still be released well past January 2028. Leaker's [&hellip;] Read full article at https://wccftech.com/playstation-discs-ending-january-2028-reorders-caveat/",
+      "ai_summary": "发生了什么：漫步者于2026年12月9日正式发布Lolli Spark——全球首款面向消费市场的第三方品牌星闪（SparkLink）入耳式耳机。该产品搭载华为海思‘谛听’旗舰音频芯片，采用DSP+双MCU三核架构，支持星闪SLE 2.0与蓝牙6.0双模协议栈；在星闪模式下，实现高达2.3Mbps带宽直通，通过L2HC 4.0编码达成Hi-Fi级24bit/48kHz无损音质，并获HWA Lossless金标认证；最关键的是，其星闪传输距离达100米，是传统蓝牙（约10米）的10倍，且通过Polar极化码大幅提升抗干扰性与连接可靠性。\n\n为什么重要：Lolli Spark的发布标志着星闪技术正式从‘华为生态专属’迈向‘开放消费电子平台’。作为中国主导的下一代短距无线通信标准，星闪旨在替代蓝牙/WiFi在高可靠、低时延、大带宽场景的应用。漫步者的入局具有里程碑意义：它验证了星闪芯片（海思谛听）已具备大规模商用能力，且第三方厂商可基于开放SDK快速集成；同时，379元的亲民定价（仅为同规格高端蓝牙耳机一半）将加速星闪技术普及，推动产业链从芯片、模组到终端全面成熟。\n\n对行业有什么影响：首先，将冲击蓝牙联盟（SIG）市场地位——若星闪在传输距离、抗干扰、功耗等维度持续领先，可能动摇蓝牙在TWS耳机、智能家居等领域的统治；其次，利好华为海思及国内射频前端厂商（如卓胜微、慧智微），星闪芯片需求将带动其业绩增长；第三，为国产替代提供新路径：在Wi-Fi/蓝牙长期被美企专利壁垒围困背景下，星闪作为自主可控标准，有望成为‘中国版蓝牙’；最后，将催生新应用场景，如百米级无线K歌、分布式家庭影院、AR眼镜多设备协同等，拓展短距通信技术边界。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/039/487.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-09T12:00:00+00:00",
+      "created_at": "2026-12-09T12:12:55.078113+00:00"
+    },
+    {
+      "id": "2fd5ab02-3016-43fc-b90c-93c065d2add3",
+      "title": "欧盟拟立法禁止雇主用AI处理员工脑数据，设疲劳监测例外条款",
+      "summary": "欧盟《优质就业法案》草案拟禁止企业利用AI分析员工脑电数据评估认知能力，仅允许在交通运输等高危场景下监测疲劳与注意力，引发工会组织强烈质疑。",
+      "key_points": [
+        "法案草案明确禁止AI处理员工神经数据用于绩效评估",
+        "高风险行业可例外监测疲劳/注意力，但须保障人身安全前提",
+        "欧洲工会联合会呼吁推迟法案公布，称现有条款削弱劳动者权益"
+      ],
+      "full_content": "&lt;p&gt;Jhet Borja is a writer with various knowledge in his arsenal. As a child, he lived above an electronics repair shop and visited every afternoon and observed how radios and TVs were assembled. In highschool he became his friends and family&amp;#39;s PC builder, consultant, and tech support. Building a PC and playing Counter-Strike all night would be the itinerary for a sleepover. He&amp;#39;s since learned all sorts of things on his own, from CAD and mechanical design, woodworking, classic calligraphy, photography, working on cars, leather craft, and getting an inkjet printer to work. Jhet has previously covered leather articles, but has since transitioned to tech and has written for MakeUseOf and XDA.&lt;/p&gt;",
+      "ai_summary": "发生了什么：欧盟委员会正推进《优质就业法案》（Quality Jobs Act），其核心条款直指神经技术滥用——草案明文禁止雇主使用人工智能处理员工脑电图（EEG）、fNIRS等神经数据，以评估其认知能力、情绪状态或精神活动。唯一例外是‘确有必要保障人身安全’的高风险岗位，如航空、铁路、长途货运驾驶员，允许监测疲劳、注意力与压力水平。该法案由执行副主席罗克萨娜·明扎图主导，预计2026年12月15日公布。值得注意的是，草案还延伸规定：解雇、纪律处分等重大人事决策必须由自然人作出，不得交由AI系统全权决定；同时强化‘离线权’与极端环境劳动保护。\n\n为什么重要：这是全球首个针对‘脑机接口职场监控’的系统性立法尝试，标志着数字劳动监管从‘行为监控’（摄像头、键盘记录）迈向‘生理监控’（神经信号）新阶段。其意义远超技术伦理范畴：一方面，它回应了神经科技商业化加速带来的现实威胁——已有企业将EEG传感器集成于安全帽，实时预警驾驶员疲劳；另一方面，它试图在技术创新与基本人权间划出红线，确立‘神经数据不可商品化’原则，为全球AI治理提供关键判例。\n\n对行业有什么影响：短期将迫使神经科技公司调整B2B产品策略，如Emotiv、NextMind等企业需剥离‘职场效能评估’功能，转向医疗康复或人机交互等合规场景；中期将催生‘神经数据合规认证’新服务，类似GDPR下的DPO（数据保护官），企业需配备神经伦理官；长期看，可能推动‘神经权利’入宪进程，促使各国立法跟进。对中国而言，该法案亦具警示意义：国内已有车企、电网企业在试点驾驶员脑电监测，亟需建立类似分级监管框架，避免技术滥用侵蚀劳动者尊严。",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/039/486.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-09T10:30:00+00:00",
+      "created_at": "2026-12-09T12:12:55.078106+00:00"
+    },
     {
       "id": "dc1754f6-85c5-44b8-8632-ac1bcb04019e",
       "title": "Beacon Photonics获2000万美元融资，实现硅基集成激光器量产突破",
@@ -5309,42 +5345,6 @@
       "original_author": "@Semiconductor Digest",
       "published_at": "2026-11-05T16:48:30+00:00",
       "created_at": "2026-11-06T07:33:56.733219+00:00"
-    },
-    {
-      "id": "556dfb77-f34c-4162-b665-acd7d4866779",
-      "title": "全球半导体市场Q3 2026狂飙：销售额达5177亿美元，同比增146.8%",
-      "summary": "据ESIA与WSTS数据，2026年第三季度全球半导体销售额达5177亿美元，同比增长146.8%，其中存储芯片暴涨405.7%，AI数据中心投资是核心驱动力。",
-      "key_points": [
-        "欧洲市场同比增102.5%，美洲最高达191.7%",
-        "存储芯片成最大增长引擎，涨幅超400%",
-        "AI数据中心建设是主要需求来源"
-      ],
-      "full_content": "&lt;p&gt;Jhet Borja is a writer with various knowledge in his arsenal. As a child, he lived above an electronics repair shop and visited every afternoon and observed how radios and TVs were assembled. In highschool he became his friends and family&amp;#39;s PC builder, consultant, and tech support. Building a PC and playing Counter-Strike all night would be the itinerary for a sleepover. He&amp;#39;s since learned all sorts of things on his own, from CAD and mechanical design, woodworking, classic calligraphy, photography, working on cars, leather craft, and getting an inkjet printer to work. Jhet has previously covered leather articles, but has since transitioned to tech and has written for MakeUseOf and XDA.&lt;/p&gt;",
-      "ai_summary": "发生了什么：2026年第三季度，全球半导体市场迎来史无前例的爆发式增长，销售额高达5177亿美元，同比激增146.8%，创下历史新高。细分领域中，存储芯片（DRAM/NAND）表现最为抢眼，全球销售额同比飙升405.7%，逻辑芯片与微组件分别增长61.9%和26.6%。驱动这一增长的核心引擎是全球AI数据中心建设潮——从微软Azure、谷歌Cloud到xGPT、Anthropic，各大AI实验室正以前所未有的速度部署GB200、Trainium2等新一代AI加速器，直接拉动对HBM3e、PCIe 6.0交换芯片、高速SerDes IP等高端半导体的需求。\n\n为什么重要：这一数据远超行业此前最乐观预期（WSTS原预测2026年全年增长约35%），标志着半导体产业已正式迈入‘AI主导周期’。与过往由PC、手机等消费电子驱动不同，本轮增长具有更强的确定性与持续性——AI大模型训练与推理的算力需求呈指数级增长，且短期内无替代技术路径。这不仅带来营收与利润的跃升，更深刻改变了产业投资逻辑：资本正从成熟制程转向先进封装、Chiplet、硅光等AI基础设施相关领域，全球晶圆厂扩产重心也明显向2.5D/3D封装、HBM产能倾斜。\n\n对行业有什么影响：对IDM与代工厂而言，台积电、三星、英特尔将加速CoWoS、X-Cube、Foveros等先进封装产能建设，HBM供应链（SK海力士、美光）将持续处于供不应求状态；对设备材料商而言，光刻胶、CMP抛光液、先进封装基板等细分赛道将享受长期红利；对下游应用而言，AI算力成本的快速下降将加速大模型在医疗影像分析、药物研发、智能驾驶等专业领域的商业化落地，形成‘算力降价→应用爆发→需求再增长’的正向循环。同时，地缘政治因素（如出口管制）对区域市场的影响愈发显著，美洲市场的超高增速凸显其在AI基建上的先发优势。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/semiconductor-market-continues-to-accelerate-in-q3-2026/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-11-05T16:27:28+00:00",
-      "created_at": "2026-11-06T07:33:56.733237+00:00"
-    },
-    {
-      "id": "af4e5ab7-4546-4c7d-9392-47975c348a15",
-      "title": "xMEMS发布固态冷却与音频技术，突破边缘AI设备物理瓶颈",
-      "summary": "xMEMS Labs推出μCooling微冷却芯片与固态扬声器平台，解决AI眼镜、手机等边缘设备的散热、体积、重量与音质难题。",
-      "key_points": [
-        "μCooling技术提供静音、无振动的主动微气流，适用于AI眼镜/手机等狭小空间",
-        "固态扬声器重量比传统方案轻90%，计划2027年Q1量产",
-        "技术覆盖AI眼镜、耳机、可穿戴、SSD等多类边缘AI终端"
-      ],
-      "full_content": "GTA 6 is only two weeks away from its release on PlayStation 5 and Xbox Series X|S, and Rockstar Games decided to mark the occasion by sharing a new gallery of 39 screenshots that almost look like a flex for the developer, as the stunning attention to detail they show is unprecedented among current-generation games. The 40 new screenshots provide a great look at the new entry in the series, focusing not only on the protagonists,&nbsp;Jason&nbsp;and&nbsp;Lucia,&nbsp;but also on a wide range of NPCs, vehicles, locations, and more. Taking a deeper look at these screenshots reveals the insane level of detail [&hellip;] Read full article at https://wccftech.com/rockstar-games-flexes-prowess-gta-6-launch-screenshot/",
-      "ai_summary": "发生了什么：MEMS技术先锋xMEMS Labs宣布其CES 2027展示计划，重点推出两大突破性技术：一是μCooling‘风扇-on-a-chip’固态微冷却平台（XMC-1200/2400/4800），可在毫米级空间内提供静音、无振动的主动气流；二是新一代固态压电扬声器，重量仅为传统动圈方案的10%，计划于2027年第一季度量产。这两项技术直指边缘AI设备发展的核心物理瓶颈——随着AI算力向手机、AR眼镜、TWS耳机等小型终端下沉，散热不足导致性能 throttling、厚重设计影响佩戴舒适度、传统扬声器体积过大限制产品形态等问题日益凸显。\n\n为什么重要：xMEMS的技术突破标志着边缘AI正从‘算法驱动’迈向‘物理层驱动’新阶段。过去，AI芯片厂商聚焦于提升TOPS/Watt，却忽视了芯片效能最终受限于散热与声学等物理约束。μCooling通过半导体工艺在硅片上集成微泵与微通道，实现了前所未有的热管理密度；固态扬声器则利用压电材料替代磁路结构，彻底颠覆了声学器件的体积-性能权衡。这不仅是组件创新，更是系统级思维的胜利——它让设备制造商能在不牺牲性能的前提下，设计出更薄、更轻、更安静、音质更好的AI终端，从而真正释放边缘AI的用户体验潜力。\n\n对行业有什么影响：对消费电子品牌，xMEMS方案将加速AI眼镜、折叠屏手机、旗舰TWS耳机等产品的迭代，例如AI眼镜可维持全天候高亮度显示与实时翻译，而无需担心过热关机；对半导体产业，它开辟了‘热管理芯片’与‘声学芯片’新赛道，未来或催生类似‘Cooling IP’与‘Audio IP’的设计服务；对用户，这意味着更自然、更沉浸、更无感的AI交互——当设备不再发热、不再笨重、声音更真实，AI才真正从‘工具’变为‘伙伴’。长远看，这类物理层创新将与AI芯片、传感器共同构成边缘智能的‘铁三角’，决定下一代智能硬件的竞争格局。",
-      "category": "Digital",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/xmems-labs-advances-edge-ai-with-solid-state-cooling-and-audio/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-11-05T16:16:35+00:00",
-      "created_at": "2026-11-05T20:27:37.303437+00:00"
     }
   ]
 }
