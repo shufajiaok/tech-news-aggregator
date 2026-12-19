@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-18T18:00:23.911890+00:00",
+  "updated_at": "2026-12-19T05:54:05.668317+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "64105737-336b-40cc-8fc5-b992cc3ecda0",
+      "title": "NVIDIA董事会因担忧公司未来 reinstated 黄仁勋为CEO",
+      "summary": "NVIDIA董事会向美国国会承认，因担心公司未来且无合适替代人选，于2026年11月22日投票 reinstated 黄仁勋为CEO；此前曾与特朗普政府高官紧急磋商，并获国家安全顾问确认其回归不构成安全风险。",
+      "key_points": [
+        "董事会称黄仁勋是'唯一合适人选'，因其不可替代性",
+        "11月12–16日密集接触美财政部、国家情报总监等官员",
+        "11月22日获副总统JD Vance国安顾问确认无国家安全风险后当日复职"
+      ],
+      "full_content": "&lt;p&gt;Jhet Borja is a writer with various knowledge in his arsenal. As a child, he lived above an electronics repair shop and visited every afternoon and observed how radios and TVs were assembled. In highschool he became his friends and family&amp;#39;s PC builder, consultant, and tech support. Building a PC and playing Counter-Strike all night would be the itinerary for a sleepover. He&amp;#39;s since learned all sorts of things on his own, from CAD and mechanical design, woodworking, classic calligraphy, photography, working on cars, leather craft, and getting an inkjet printer to work. Jhet has previously covered leather articles, but has since transitioned to tech and has written for MakeUseOf and XDA.&lt;/p&gt;",
+      "ai_summary": "发生了什么：NVIDIA董事会在致参议员Cory Booker的正式信函中披露，创始人兼前CEO黄仁勋于2026年11月辞职后，董事会在极短时间内启动紧急接班评估，但发现公司内部缺乏成熟继任者——这一短板已被标普全球评级机构点名质疑为‘董事会独立性受损’。在11月12日至16日短短五天内，董事会代表连续会见美国财政部长Scott Bessent、国家情报总监Jay Clayton等关键官员，核心议题聚焦NVIDIA在‘国家与经济安全’中的战略角色；11月22日，又获副总统JD Vance国安顾问Cliff Sims明确背书‘黄仁勋回归不构成国家安全风险’，董事会随即当日表决恢复其CEO职务。\n\n为什么重要：此事彻底打破科技巨头‘职业经理人化’治理惯例。黄仁勋不仅是技术灵魂人物，更深度主导了CUDA生态、Blackwell架构及GB200 NVL72等所有核心战略。董事会坦承其‘未建立接班梯队’，凸显NVIDIA高度个人化领导模式与地缘政治敏感性的双重绑定——当AI算力成为国家战略资产，CEO人选已超越企业治理范畴，上升为美中科技博弈的关键变量。Bessent从公开主张‘必须外聘CEO’到迅速改口称‘黄仁勋已是外部人士’，折射出政策层面对技术主权现实的妥协。\n\n对行业有什么影响：首先，该事件强化了AI芯片企业的‘创始人中心制’趋势，尤其在技术快速迭代期，体系化人才梯队建设可能让位于短期战略稳定性需求；其次，将加速各国对AI基础设施‘政企协同’治理模式的探索，类似美国CHIPS法案与NVIDIA深度绑定的案例或成范本；最后，对投资者而言，NVIDIA治理结构透明度下降，但战略延续性增强——短期内Blackwell路线图、HBM供应链整合及与台积电CoWoS-L产能绑定等关键动作将保持高度连贯，巩固其在AI训练芯片市场的绝对垄断地位。",
+      "category": "GPU",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/big-tech/nvidia-reinstated-jensen-huang-because-it-was-worried-about-the-companys-future-a-letter-to-congress-shows-it-had-no-other-replacement",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-18T21:30:00+00:00",
+      "created_at": "2026-12-19T05:53:57.440447+00:00"
+    },
+    {
+      "id": "f6290ec1-e991-4d0d-81c3-b58e71cb91d5",
+      "title": "OpenAI联合Etched AI实现大模型推理内核自动优化，性能提升最高116%",
+      "summary": "OpenAI与AI推理芯片公司Etched合作，利用大模型自动编写并优化Kimi-K3、DeepSeek-V3.1等模型的硬件内核，解码性能最高提升116%，开发周期从数月缩短至数小时。",
+      "key_points": [
+        "AI模型自动编写数值精确的门控MLA内核，余弦相似度＞0.999",
+        "DeepSeek-V3.1在256并发下解码速度提升116%",
+        "优化过程全程无需人工干预，仅需提供芯片文档与实测反馈"
+      ],
+      "full_content": "It is easy to see why West Virginia residents are suing FirstEnergy over its planned $2.48 billion data center power plant. Under a newly approved surcharge, everyday ratepayers are being forced to front $515 million — which equates to around $500 per customer — to finance the construction of a massive 1.2GW gas facility meant to power a yet-to-be-built data center. Even worse, in a textbook \"build-it-and-they-might-come\" gamble, the utility hasn't actually signed a contract with a single compute client yet. FirstEnergy subsidiaries want everyday West Virginia residents to front half a billion dollars for a speculative 1.2GW power plant, [&hellip;] Read full article at https://wccftech.com/west-virginia-locals-up-in-arms-over-515-million-in-surcharges-to-fund-firstenergys-2-48-billion-vaporware-data-center-power-plant/",
+      "ai_summary": "发生了什么：OpenAI与美国AI推理芯片初创公司Etched于2026年12月联合发布一项颠覆性成果：利用大语言模型（LLM）全自动完成芯片级内核开发与优化。研究人员仅向模型输入Etched芯片的编程模型文档，模型便自动生成Kimi-K3模型中关键的‘门控多头注意力（Gated MLA）’内核代码，其数值输出与专家参考实现的余弦相似度高达0.999以上，证明功能完全等效。随后模型基于实测性能反馈，在28小时内将内核性能优化至硬件屋顶线（Roofline）的97%。在实际负载中，DeepSeek-V3.1 671B模型在256并发场景下的解码速度提升116%，KL散度低于0.015，确保输出分布一致性。\n\n为什么重要：此举标志着AI基础设施开发范式发生根本性变革。传统芯片软件栈开发依赖数月乃至数年的专家手工调优，而OpenAI-Etched方案将‘人类工程师’角色降级为‘提示词工程师’与‘结果验证者’，极大压缩了新硬件适配周期。更深远的意义在于，它验证了LLM具备跨硬件架构迁移优化能力——即使面对训练数据中未出现的陌生芯片，模型也能通过文档理解+实测反馈快速逼近最优解，为未来异构计算（如光子芯片、量子处理器）的软件生态建设提供了可复用的方法论。\n\n对行业有什么影响：第一，加速专用AI芯片商业化进程，Etched、Groq等初创公司可摆脱‘有芯无软’困境，快速获得主流模型支持；第二，重构AI芯片竞争维度，从单纯比拼峰值算力转向‘软硬协同效率’，NVIDIA CUDA生态的护城河将面临LLM自动化工具链的挑战；第三，催生新型AI基础设施服务商，提供‘模型-芯片-内核’全栈自动化编译服务；第四，对开发者而言，意味着未来部署大模型将不再需要深度理解硬件细节，只需关注模型架构与业务逻辑，AI普惠化程度将大幅提升。",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/044/481.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-18T19:53:19+00:00",
+      "created_at": "2026-12-19T05:53:57.440535+00:00"
+    },
     {
       "id": "86ae1d03-ea24-4afb-b7e3-8be20a10b2f3",
       "title": "NVIDIA RTX 3070 Ti 限量复活：GA102芯片重制，售价544美元",
@@ -19,6 +55,24 @@
       "original_author": "@Tom's Hardware",
       "published_at": "2026-12-18T17:45:00+00:00",
       "created_at": "2026-12-18T18:00:04.663004+00:00"
+    },
+    {
+      "id": "3e85a8ad-487d-43a1-b4e0-58abb51d7f9f",
+      "title": "Micron宣布25亿美元纽约HBM先进封装厂，打造美国首个完整内存产业链",
+      "summary": "Micron计划投资25亿美元在纽约Marcy建设美国首座HBM先进封装厂，配套Wolfspeed硅基氮化镓合作，目标2028年投产，建成后将实现从硅片到封装的全美本土化内存制造。",
+      "key_points": [
+        "25亿美元投资含30万平方英尺洁净室，创造1.8万就业岗位",
+        "与Wolfspeed共建硅基氮化镓联合研发，支持AI数据中心电源管理",
+        "配套150亿美元社区基金与SUNY Poly人才培养计划"
+      ],
+      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
+      "ai_summary": "发生了什么：美光科技于2026年12月宣布，将在纽约州Marcy建设其首个美国本土HBM先进封装工厂，总投资额达25亿美元。该项目包括约30万平方英尺洁净室空间，预计建成后将成为全球最先进HBM封装基地之一，直接创造3000个Micron岗位及总计18000个就业机会。尤为关键的是，该厂将与Wolfspeed位于同一园区合作，利用后者在碳化硅（SiC）和氮化镓（GaN）领域的技术优势，共同开发面向AI数据中心的高效电源管理模块。同时，美光承诺投入150亿美元社区基金，并与纽约州立大学理工学院（SUNY Poly）共建微电子封装教育中心，配备ISO Class 5/7洁净室用于实操培训。\n\n为什么重要：此举是美国落实《芯片与科学法案》最具标志性的成果之一。此前美国虽掌握DRAM设计与部分制造能力，但HBM等高端封装长期依赖韩国、日本及中国台湾地区。美光此举将首次在美国本土实现‘硅片→晶圆制造→先进封装→成品测试’的全链条闭环，尤其在AI算力爆发导致HBM需求激增的背景下，直接缓解供应链安全焦虑。更深远的意义在于，它开创了‘IDM+Foundry+OSAT’三位一体的新型产业协作模式——美光作为IDM主导技术路线，Wolfspeed提供特色材料，SUNY Poly输送人才，形成难以复制的区域产业集群效应。\n\n对行业有什么影响：第一，加速全球HBM供应链多元化，三星、SK海力士或将加大在东南亚、墨西哥等地的封装布局以对冲风险；第二，推高先进封装设备与材料需求，ASML、TEL、KLA等设备商及住友电工、信越化学等材料商将受益；第三，刺激美国本土半导体教育体系重构，SUNY Poly模式或被德州大学、亚利桑那州立大学等效仿；第四，对中国HBM厂商（如长鑫存储）构成技术代差压力，迫使其加快CoWoS-L等先进封装技术研发，但短期内美国产能爬坡速度仍将受限于人才与设备交付周期。",
+      "category": "Foundry",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york/",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-18T17:45:00+00:00",
+      "created_at": "2026-12-19T05:53:57.440511+00:00"
     },
     {
       "id": "412d6181-34b2-40b4-a608-0815e81379d3",
@@ -5189,60 +5243,6 @@
       "original_author": "@Semiconductor Digest",
       "published_at": "2026-11-18T21:00:00+00:00",
       "created_at": "2026-11-19T08:13:01.942518+00:00"
-    },
-    {
-      "id": "d8124a1d-08b5-4d22-92ce-4952c74b5461",
-      "title": "GlobalFoundries联合日本启动美国首个美日合资晶圆厂",
-      "summary": "GlobalFoundries在纽约马耳他基地破土动工首座300mm晶圆厂，由美日政府提供最高210亿美元资金支持，聚焦汽车与工业芯片制造，预计2029年投产。",
-      "key_points": [
-        "首期投资约100亿美元，纽约州提供5.7亿美元激励",
-        "两座新厂总产能达180万片/年300mm晶圆",
-        "打造美日合作新模式：日本出资、GF提供技术与运营"
-      ],
-      "full_content": "&lt;p&gt;Shane has a background in computer engineering and has worked as a freelance consultant in multiple industries. He has a strong affection for history and loves to game. He worked his way up from a Commodore 64 and has always been interested in technology and writing. He particularly enjoys breaking down complex concepts into understandable ideas. He is a lifelong East Coaster and animal lover.&lt;/p&gt;",
-      "ai_summary": "发生了什么：2026年11月，GlobalFoundries（GF）在美国纽约马耳他基地正式启动其首个美日联合晶圆厂建设项目。该项目是落实2024年美日半导体合作倡议的关键一步，由日本政府主导出资、GF负责技术实施与运营，美国联邦及纽约州政府提供配套激励。首期工厂投资约100亿美元，纽约州补贴5.7亿美元，目标2029年投产，年产约90万片300mm晶圆；二期工厂规划同步推进，总产能将达180万片/年。该厂将采用GF成熟的22FDX、12LP+等特色工艺，专注车规级MCU、功率器件、传感器及工业控制芯片，不涉及最先进逻辑制程。\n\n为什么重要：这是CHIPS法案框架下首个真正实现“国际资本+本土制造+战略应用”闭环的标志性项目。不同于台积电亚利桑那或英特尔俄亥俄的纯美资模式，美日合资模式开创了地缘政治驱动下半导体产能共建的新范式：既满足美国对“可信供应链”的安全诉求，又回应日本在汽车电子、功率半导体领域的产业优势与技术输出需求。其意义远超单一工厂——它验证了在中美技术脱钩背景下，多边协同仍可构建具备韧性的区域性半导体制造集群，为欧盟、韩国等寻求类似路径的经济体提供了可复制模板。\n\n对行业有什么影响：首先，将显著增强北美汽车芯片供应稳定性，缓解特斯拉、通用、福特等车企对成熟制程产能的焦虑；其次，推动美国本土特色工艺生态复兴，带动设备（应用材料、泛林）、材料（信越、SUMCO）及封测（安靠、日月光美厂）配套企业加速本地化布局；第三，加剧全球成熟制程产能竞争，可能挤压中国成熟厂（中芯国际、华虹）在汽车与工业市场的海外份额；最后，为全球半导体产业政策制定者提供关键启示：未来产能建设不再是零和博弈，而是基于分工互补的“信任网络”构建——技术主权与供应链韧性可通过国际合作而非封闭自建来实现。",
-      "category": "Foundry",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/globalfoundries-breaks-ground-on-first-new-semiconductor-fab-under-landmark-u-s-japan-initiative/?utm_source=rss&utm_medium=rss&utm_campaign=globalfoundries-breaks-ground-on-first-new-semiconductor-fab-under-landmark-u-s-japan-initiative",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-11-18T21:00:00+00:00",
-      "created_at": "2026-11-19T08:13:01.942559+00:00"
-    },
-    {
-      "id": "26e573a2-5127-45e5-825d-e801540df5f6",
-      "title": "谷歌Android 17测试应用锁定功能，强化隐私保护",
-      "summary": "谷歌在Android 17 QPR3 Beta 3中为Pixel手机加入App Lock功能，支持指纹/人脸/PIN码解锁，隐藏通知与后台预览。",
-      "key_points": [
-        "长按图标即可启用，支持多种生物识别与密码验证",
-        "锁定后App通知、小组件及后台预览均被屏蔽",
-        "数据隔离级别低于‘私人空间’，已有权限服务仍可访问"
-      ],
-      "full_content": "The latest report shows a sharp decline in NAND spot prices, which could bring relief to SSD, laptop, and smartphone buyers. NAND Spot Prices are Falling Sharply, and Analysts are Expecting Further Declines in 2027 The consumer market has suffered a lot already, as AI infrastructure keeps gobbling up all the resources. We have witnessed SSD and RAM prices reaching 5X and above in less than 12 months, and the components are continuously soaring in prices, putting the consumer market in trouble as the majority of users are now delaying the upgrades. Not just smartphones, but global PC shipments have [&hellip;] Read full article at https://wccftech.com/consumer-nand-prices-decline-by-20/",
-      "ai_summary": "发生了什么：2026年11月，谷歌在Android 17 QPR3 Beta 3开发者预览版中，首次为Pixel系列手机引入原生“应用锁定（App Lock）”功能。用户只需在主屏幕长按任意应用图标，选择“App Lock”，即可设置指纹、面部识别、PIN码、图案或密码作为解锁凭证。启用后，该应用启动时强制身份验证；其通知栏消息、桌面小组件、最近任务列表中的缩略图预览均被自动隐藏或清除，从交互层面实现应用级隐私隔离。该功能是对Android 15“私人空间”（Private Space）的轻量化补充，无需创建独立用户环境，操作更便捷。\n\n为什么重要：移动操作系统正从“系统级安全”迈向“场景化隐私”。过去，安卓依赖沙箱机制与权限管理，但用户对敏感应用（银行、医疗、通讯）的实时防护需求日益迫切。App Lock的推出，标志着谷歌将隐私控制权从“安装时授权”延伸至“使用中验证”，填补了生物识别技术与日常应用间的最后一环。其意义在于：它不改变底层架构，却以极低成本（纯软件层实现）大幅提升用户感知的安全性；同时，它为第三方开发者提供了标准化API，有望推动整个安卓生态形成统一的应用锁规范，终结当前碎片化的第三方锁屏工具乱象。\n\n对行业有什么影响：第一，将倒逼其他安卓阵营厂商（三星One UI、小米HyperOS）快速跟进，短期内形成安卓阵营隐私功能军备竞赛；第二，利好生物识别模组与安全芯片（SE）供应商，因App Lock依赖TEE（可信执行环境）保障验证过程安全，将提升高端手机对安全芯片的标配需求；第三，对应用开发者构成新挑战——需适配新的生命周期管理，确保锁定状态下后台服务（如消息推送）不被误杀；第四，长远看或重塑移动隐私范式：当“应用即服务”成为主流（如AI Agent调用），App Lock这类细粒度访问控制，将成为人机交互中“数字主权”的基础组件，其设计理念或将延伸至Web3钱包、AR眼镜等下一代计算平台。",
-      "category": "Digital",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/029/511.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-11-18T19:15:12+00:00",
-      "created_at": "2026-11-19T08:13:01.942609+00:00"
-    },
-    {
-      "id": "f9d7b66a-6c4d-415f-b340-8b4acdc9fb43",
-      "title": "JEDEC发布DDR6内存标准预览：起始速率12.8 GT/s，支持UDIMM/RDIMM/CAMM",
-      "summary": "JEDEC正式公布DDR6内存标准预览版，起始数据速率达12.8 GT/s（14,400 MT/s），采用全新架构，兼容UDIMM、RDIMM及CAMM封装形态，预计2027年后量产。",
-      "key_points": [
-        "DDR6起始速率12.8 GT/s，最高可达14,400 MT/s",
-        "采用全新架构设计，非DDR5简单升级",
-        "支持UDIMM、RDIMM与CAMM三种封装形态"
-      ],
-      "full_content": "JEDEC has just unveiled the preview of its next-generation DDR6 memory standard, which will offer up to 14,400 MT/s speeds. DDR6 Memory Will Scale From UDIMMs, RDIMMs and CAMM Design, Bringing 12.8 GT/s Out-of-the-Box Speeds &amp; Efficiency Improvements The first specifications of DDR5 memory were announced by JEDEC back in 2020. At the start, the technology was built to start at 4800 MT/s speeds and scale higher as it progressed. Now, six years after its unveiling, JEDEC is unveiling the next major memory standard: DDR6. The company states that DDR6 is currently in development and introduces a brand new architecture [&hellip;] Read full article at https://wccftech.com/jedec-unveils-next-gen-ddr6-memory/",
-      "ai_summary": "发生了什么：JEDEC于2026年11月18日正式发布DDR6内存标准的预览版规范，标志着继DDR5之后下一代主流内存技术的诞生。DDR6并非DDR5的线性提速，而是采用全新架构设计，起始数据传输速率为12.8 GT/s（对应14,400 MT/s），较DDR5-4800提升三倍。其关键创新在于支持多种封装形态：既向下兼容传统的UDIMM（桌面）、RDIMM（服务器），也适配新兴的CAMM（Compute Agnostic Memory Module）模块化设计，后者可实现更高密度与更灵活的内存配置。JEDEC强调，DDR6目前处于开发阶段，量产时间预计在2027年之后，将首先应用于高性能计算与AI服务器领域。\n\n为什么重要：内存带宽已成为AI与HPC应用的核心瓶颈，DDR5的带宽天花板（理论峰值约85 GB/s per channel）已难以满足GB200、Trainium2等新一代AI加速器的需求。DDR6的14,400 MT/s速率，配合多通道设计，可为CPU/GPU提供远超当前的内存吞吐能力，有效缓解‘内存墙’问题。更重要的是，其对CAMM的支持，顺应了计算与内存解耦（Memory-Centric Computing）的趋势——CAMM允许内存模块独立于主板升级，大幅提升系统灵活性与生命周期，这对需要频繁迭代内存配置的AI训练集群至关重要。\n\n对行业有什么影响：第一，将加速内存产业链升级，SK海力士、三星、美光等厂商需投入巨资建设DDR6产线，HBM与DDR6将形成‘高带宽—高容量’互补格局；第二，推动主板与服务器设计变革，CAMM接口将挑战传统DIMM插槽地位，催生新一代模块化服务器架构；第三，对PC与笔记本市场影响深远：DDR6将显著提升大型AI本地化应用（如Stable Diffusion、Llama本地运行）的响应速度与流畅度；第四，中国内存厂商（如长鑫存储）面临重大机遇与挑战——若能在DDR6标准落地初期实现技术追赶，有望打破高端内存长期被韩美垄断的局面，但需克服专利壁垒与生态适配难题。",
-      "category": "Semiconductor",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/jedec-unveils-next-gen-ddr6-memory/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-11-18T18:50:33+00:00",
-      "created_at": "2026-11-18T21:03:17.71889+00:00"
     }
   ]
 }
