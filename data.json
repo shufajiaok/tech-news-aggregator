@@ -1,7 +1,215 @@
 {
-  "updated_at": "2026-12-20T17:48:22.637439+00:00",
+  "updated_at": "2026-12-21T06:45:22.030626+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "7fd216bc-54b8-4a8f-b3af-3e9200f6e74c",
+      "title": "IT之家 12 月 21 日消息，据英国《金融时报》当地时间...",
+      "summary": "IT之家 12 月 21 日消息，据英国《金融时报》当地时间周一援引知情人士的消息报道，英伟达投资的 AI 基础设施公司 Nscale 正在美国西弗吉尼亚州为 Anthropic 建设一座数据中心，该项目于 12 月初发生了局部结构倒塌事故...",
+      "key_points": [
+        "IT之家 12 月 21 日消息，据英国《金融时报》当地时间周一援引知情人士的消"
+      ],
+      "full_content": "IT之家 12 月 21 日消息，据英国《金融时报》当地时间周一援引知情人士的消息报道，英伟达投资的 AI 基础设施公司 Nscale 正在美国西弗吉尼亚州为 Anthropic 建设一座数据中心，该项目于 12 月初发生了局部结构倒塌事故。 报道称，施工现场一栋建筑已搭建完成的部分钢架在强风中倒塌，导致多台施工设备受损，包括一台移动式起重机和至少两台叉车。 Nscale 已就此次事故展开调查，以确认施工现场是否严格遵守相关操作规程。事故发生时现场无人，事发区域随即被封锁。 此次事故给这家英国初创公司带来了新的挑战。Nscale 一直难以为 Monarch 算力园区（Monarch Compute Campus）筹集到所需资金，而该项目正是其与 Anthropic 签署的价值 450 亿美元 （IT之家注：现汇率约合 3,018.78 亿元人民币） AI 算力协议的核心组成部分。 《金融时报》本月早些时候报道称，Anthropic 已要求 Nscale 最迟于明年 2 月落实融资。如果 Nscale 未能在规定期限内完成融资或按时交付项目，Anthropic 有权终止合同。 据报道，在此次倒塌事故之前，该项目就已遭遇多起问题。其中，施工现场发生的水患曾导致周边房产受损，促使监管机构于今年 9 月暂时叫停施工。Nscale 则将水患归咎于强降雨。 Nscale 本月早些时候表示，在寻求落实项目全部融资期间， 公司已暂时停止 Monarch 算力园区的建设工作 ，预计将于 2027 年第一季度复工。该公司同时否认了有关其正在出售该项目用地的报道。",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nIT之家 12 月 21 日消息，据英国《金融时报》当地时间周一援引知情人士的消息报道，英伟达投资的 AI 基础设施公司 Nscale 正在美国西弗吉尼亚州为 Anthropic 建设一座数据中心，该项目于 12 月初发生了局部结构倒塌事故。 报道称，施工现场一栋建筑已搭建完成的部分钢架在强风中倒塌，导致多台施工设备受损，包括一台移动式起重机和至少两台叉车。 Nscale 已就此次事故展开调查，以确认施工现场是否严格遵守相关操作规程。事故发生时现场无人，事发区域随即被封锁。 此次事故给这家英国初创公司带来了新的挑战。Nscale 一直难以为 Monarch 算力园区（Monarch Compute Campus）筹集到所需资金，而该项目正是其与 Anthropic 签署的价值 450 亿美元 （IT之家注：现汇率约合 3,018.78 亿元人民币） AI 算力协议的核心组成部分。 《金融时报》本月早些时候报道称，Anthropic 已要求 Nscale 最迟于明年 2 月落实融资。如果 Nscale 未能在规定期限内完成融资或按时交付项目，Anthropic 有权终止合同。 据报道，在",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/045/010.htm",
+      "original_author": "IT之家",
+      "published_at": "2026-12-21T06:19:51+00:00",
+      "created_at": "2026-12-21T06:45:05.584423+00:00"
+    },
+    {
+      "id": "fdc60736-163f-44ae-8531-c0026046ded3",
+      "title": "IT之家 12 月 21 日消息，B站 UP 主“iiiio...",
+      "summary": "IT之家 12 月 21 日消息，B站 UP 主“iiiiol”在 19 日最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 从 UP 的分享来看，REDMI K90 刷入 iOS 26 系统后，已完善了多项功能，隔空投...",
+      "key_points": [
+        "IT之家 12 月 21 日消息，B站 UP 主“iiiiol”在 19 日最新"
+      ],
+      "full_content": "IT之家 12 月 21 日消息，B站 UP 主“iiiiol”在 19 日最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 从 UP 的分享来看，REDMI K90 刷入 iOS 26 系统后，已完善了多项功能，隔空投送、录屏均已正常。值得一提的是， 移动端的大型游戏《原神》已经可以正常启动 ，目前默认高画质，可设置 120 帧，最多可跑 30 帧。 虽然在《原神》上暂时不能发挥该机全部性能实力，但随着后续继续优化，有望在不久的将来实现更高帧率。参考此前 UP 进度分享， K90 已支持在 iOS 26 系统下 120 帧玩《王者荣耀》手游 ，而这是 iPhone Air 从“出生”至今都未获得的体验。 IT之家注意到，在评论区中，UP 还回复了更多问题。例如关于能否连接 Apple Watch，他表示：“ 还不能 。Apple Watch 配对激活依赖 Apple ID 和苹果服务器校验，这边登不上 Apple ID，也没有实机测过。” 小米 REDMI K90 外观图如下： 相关阅读： 《 iPhone Air 至今未实现：小米 REDMI K90 刷入 iOS 26 系统，最新支持 120 帧玩〈王者荣耀〉 》",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nIT之家 12 月 21 日消息，B站 UP 主“iiiiol”在 19 日最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 从 UP 的分享来看，REDMI K90 刷入 iOS 26 系统后，已完善了多项功能，隔空投送、录屏均已正常。值得一提的是， 移动端的大型游戏《原神》已经可以正常启动 ，目前默认高画质，可设置 120 帧，最多可跑 30 帧。 虽然在《原神》上暂时不能发挥该机全部性能实力，但随着后续继续优化，有望在不久的将来实现更高帧率。参考此前 UP 进度分享， K90 已支持在 iOS 26 系统下 120 帧玩《王者荣耀》手游 ，而这是 iPhone Air 从“出生”至今都未获得的体验。 IT之家注意到，在评论区中，UP 还回复了更多问题。例如关于能否连接 Apple Watch，他表示：“ 还不能 。Apple Watch 配对激活依赖 Apple ID 和苹果服务器校验，这边登不上 Apple ID，也没有实机测过。” 小米 REDMI K90 外观图如下： 相关阅读： 《 iPhone Air 至今未实现：小米 REDMI K90 刷入 iO",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/045/001.htm",
+      "original_author": "IT之家",
+      "published_at": "2026-12-21T06:13:31+00:00",
+      "created_at": "2026-12-21T06:45:05.584442+00:00"
+    },
+    {
+      "id": "cfcf594f-0315-4cbe-a588-a43c076ddcf3",
+      "title": "IT之家 12 月 21 日消息，博主 @数码闲聊站 今日发...",
+      "summary": "IT之家 12 月 21 日消息，博主 @数码闲聊站 今日发文透露，iQOO Z 系列新机春节后登场，定位中端线性能机。 Z 系列新机春节后登场，目前看全系切 1.5K OLED， 最高骁龙 8G5 + 内置主动散热风扇 ；新开有一块 6....",
+      "key_points": [
+        "IT之家 12 月 21 日消息，博主 @数码闲聊站 今日发文透露，iQOO Z"
+      ],
+      "full_content": "IT之家 12 月 21 日消息，博主 @数码闲聊站 今日发文透露，iQOO Z 系列新机春节后登场，定位中端线性能机。 Z 系列新机春节后登场，目前看全系切 1.5K OLED， 最高骁龙 8G5 + 内置主动散热风扇 ；新开有一块 6.83\"1.5K 超高刷新屏， 最高有 10000mAh 级大电池 ，定位中端线性能机。 据IT之家此前报道，博主 @数码闲聊站 在本月 4 日曾爆料， iQOO Z12 Turbo 手机“年后见”，这也是 Z 系列首个上风扇散热的性能机 。作为参考，iQOO 于 1 月 15 日发布了 iQOO Z11 Turbo 手机，售价 2699 元起，首销期立减后售 2399 元起，国补到手价 2039.15 元起。",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nIT之家 12 月 21 日消息，博主 @数码闲聊站 今日发文透露，iQOO Z 系列新机春节后登场，定位中端线性能机。 Z 系列新机春节后登场，目前看全系切 1.5K OLED， 最高骁龙 8G5 + 内置主动散热风扇 ；新开有一块 6.83\"1.5K 超高刷新屏， 最高有 10000mAh 级大电池 ，定位中端线性能机。 据IT之家此前报道，博主 @数码闲聊站 在本月 4 日曾爆料， iQOO Z12 Turbo 手机“年后见”，这也是 Z 系列首个上风扇散热的性能机 。作为参考，iQOO 于 1 月 15 日发布了 iQOO Z11 Turbo 手机，售价 2699 元起，首销期立减后售 2399 元起，国补到手价 2039.15 元起。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/044/999.htm",
+      "original_author": "IT之家",
+      "published_at": "2026-12-21T05:54:25+00:00",
+      "created_at": "2026-12-21T06:45:05.584464+00:00"
+    },
+    {
+      "id": "053a5e4b-e018-4e0c-b98e-14b18a81e5a8",
+      "title": "IT之家 12 月 21 日消息，美团宣布推出全新“小美”A...",
+      "summary": "IT之家 12 月 21 日消息，美团宣布推出全新“小美”App，其号称是美团基于 Personal Agent（个人智能体）架构全新打造的个人助理，具备持续记忆、情景感知与跨时间执行能力， 能够与美团覆盖全国的实体门店信息及生活服务网络结...",
+      "key_points": [
+        "IT之家 12 月 21 日消息，美团宣布推出全新“小美”App，其号称是美团基"
+      ],
+      "full_content": "IT之家 12 月 21 日消息，美团宣布推出全新“小美”App，其号称是美团基于 Personal Agent（个人智能体）架构全新打造的个人助理，具备持续记忆、情景感知与跨时间执行能力， 能够与美团覆盖全国的实体门店信息及生活服务网络结合，帮助用户更轻松地处理日常饮食、采买、出行与生活安排 。 具体来看，经用户逐项单独授权后，小美可按需连接日历、待办提醒、邮箱及运动健康等常用工具与系统服务， 将分散的日常信息顺畅串联，结合日程安排与天气、出行等环境变化主动提供照应 。 同时，依托美团生活服务供给与履约体系， 全新小美不再局限于在屏幕内提供信息检索与文字建议，而是能够在对话中直接完成从筛选、比价、下单到履约跟进的完整服务闭环 。 同时，全新小美同步推出“AI 钱包”功能，并将资金与数据的控制权交由用户自主管理。 用户可基于日常消费习惯为 AI 钱包单独充值 ，并自定义单笔与周期预算上限及授权规则，所有设置均支持随时调整或撤回，且授权限额不会因对话内容被自动调整。AI 钱包的资金支出和外部执行动作，设有独立的风控审核机制核验，超出设定限额的操作会在执行前交由用户二次确认，全程记录清晰可查。 IT 之家小伙伴记得用 最会买点外卖 ，享受折扣价的同时还可以获得返利，单单都能省钱！",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nIT之家 12 月 21 日消息，美团宣布推出全新“小美”App，其号称是美团基于 Personal Agent（个人智能体）架构全新打造的个人助理，具备持续记忆、情景感知与跨时间执行能力， 能够与美团覆盖全国的实体门店信息及生活服务网络结合，帮助用户更轻松地处理日常饮食、采买、出行与生活安排 。 具体来看，经用户逐项单独授权后，小美可按需连接日历、待办提醒、邮箱及运动健康等常用工具与系统服务， 将分散的日常信息顺畅串联，结合日程安排与天气、出行等环境变化主动提供照应 。 同时，依托美团生活服务供给与履约体系， 全新小美不再局限于在屏幕内提供信息检索与文字建议，而是能够在对话中直接完成从筛选、比价、下单到履约跟进的完整服务闭环 。 同时，全新小美同步推出“AI 钱包”功能，并将资金与数据的控制权交由用户自主管理。 用户可基于日常消费习惯为 AI 钱包单独充值 ，并自定义单笔与周期预算上限及授权规则，所有设置均支持随时调整或撤回，且授权限额不会因对话内容被自动调整。AI 钱包的资金支出和外部执行动作，设有独立的风控审核机制核验，超出设定限额的操作会在执行前交由用户二次确认，全程记录清晰可",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/044/998.htm",
+      "original_author": "IT之家",
+      "published_at": "2026-12-21T05:40:13+00:00",
+      "created_at": "2026-12-21T06:45:05.584484+00:00"
+    },
+    {
+      "id": "7de00d9f-88dd-4bbe-af8c-e8d6186aca8e",
+      "title": "In 2026, we live in the worst ...",
+      "summary": "In 2026, we live in the worst kind of memory crisis that the consumer market has ever faced. Some people call it the RAM...",
+      "key_points": [
+        "In 2026, we live in the worst kind of me"
+      ],
+      "full_content": "In 2026, we live in the worst kind of memory crisis that the consumer market has ever faced. Some people call it the RAMmageddon, and others call it the RAMpocalypse. Whichever way you want to call it, one thing is set: shortages created by massive demand in the AI and data center segment have led to a severe hike in prices across all memory segments. This came at a time when memory speeds were seeing rapid updates. We saw speeds surge past 9000 MT/s, and some kits were hitting close to 10,000 MT/s. We saw the launch of CUDIMMs and [&hellip;] Read full article at https://wccftech.com/review/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review/",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nIn 2026, we live in the worst kind of memory crisis that the consumer market has ever faced. Some people call it the RAMmageddon, and others call it the RAMpocalypse. Whichever way you want to call it, one thing is set: shortages created by massive demand in the AI and data center segment have led to a severe hike in prices across all memory segments. This came at a time when memory speeds were seeing rapid updates. We saw speeds surge past 9000 MT/s, and some kits were hitting close to 10,000 M",
+      "category": "AI",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/review/klevv-cras-v-rgb-32-gb-ddr5-6000-cl28-memory-review/",
+      "original_author": "WCCFTech",
+      "published_at": "2026-12-21T04:20:14+00:00",
+      "created_at": "2026-12-21T06:45:05.583373+00:00"
+    },
+    {
+      "id": "ee4bfcc4-9e5f-402a-b491-560d4fd7036d",
+      "title": "Datacenters aren’t just power ...",
+      "summary": "Datacenters aren’t just power guzzlers that are becoming a nightmare for residents&nbsp;by disrupting their sleep cycle,...",
+      "key_points": [
+        "Datacenters aren’t just power guzzlers t"
+      ],
+      "full_content": "Datacenters aren’t just power guzzlers that are becoming a nightmare for residents&nbsp;by disrupting their sleep cycle, but the air pollution generated by them is on a whole new plateau. A study conducted by MIT researchers has confirmed that air pollution is now directly measurable from orbit. The problem with these datacenters is that they rely on temporary power generation, which can only be met by gas turbine generators, which harm the environment Using NASA’s TEMPO (Tropospheric Emissions: Monitoring of Pollution) satellite, which monitors air quality across North America from 22,000 miles up in geostationary orbit, the team published findings in [&hellip;] Read full article at https://wccftech.com/mit-study-ai-data-center-pollution-19x-colossus-2/",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nDatacenters aren’t just power guzzlers that are becoming a nightmare for residents&nbsp;by disrupting their sleep cycle, but the air pollution generated by them is on a whole new plateau. A study conducted by MIT researchers has confirmed that air pollution is now directly measurable from orbit. The problem with these datacenters is that they rely on temporary power generation, which can only be met by gas turbine generators, which harm the environment Using NASA’s TEMPO (Tropospheric Emissions:",
+      "category": "AI",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/mit-study-ai-data-center-pollution-19x-colossus-2/",
+      "original_author": "WCCFTech",
+      "published_at": "2026-12-20T18:01:32+00:00",
+      "created_at": "2026-12-21T06:45:05.583417+00:00"
+    },
+    {
+      "id": "882b1365-6163-495b-8274-3e88f3bd4230",
+      "title": "Your NVIDIA GeForce GPU driver...",
+      "summary": "Your NVIDIA GeForce GPU driver could be quietly hammering your SSD with gigabytes of unnecessary writes, even when your ...",
+      "key_points": [
+        "Your NVIDIA GeForce GPU driver could be "
+      ],
+      "full_content": "Your NVIDIA GeForce GPU driver could be quietly hammering your SSD with gigabytes of unnecessary writes, even when your PC is sitting idle. As we previously reported, some affected users have reported write rates of up to 30 GB per hour — hardly ideal given skyrocketing NAND flash prices. While NVIDIA has since released multiple driver updates aimed at addressing the excessive SSD write bug, some users continue to report abnormal background disk activity. Fortunately, checking whether your system is affected and mitigating the problem is relatively straightforward, without having to uninstall the NVIDIA App. Step 1: How To Check [&hellip;] Read full article at https://wccftech.com/how-to/how-to-check-and-stop-nvidia-drivers-from-excessively-writing-to-your-ssd/",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nYour NVIDIA GeForce GPU driver could be quietly hammering your SSD with gigabytes of unnecessary writes, even when your PC is sitting idle. As we previously reported, some affected users have reported write rates of up to 30 GB per hour — hardly ideal given skyrocketing NAND flash prices. While NVIDIA has since released multiple driver updates aimed at addressing the excessive SSD write bug, some users continue to report abnormal background disk activity. Fortunately, checking whether your syste",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/how-to/how-to-check-and-stop-nvidia-drivers-from-excessively-writing-to-your-ssd/",
+      "original_author": "WCCFTech",
+      "published_at": "2026-12-20T17:12:29+00:00",
+      "created_at": "2026-12-21T06:45:05.583446+00:00"
+    },
+    {
+      "id": "ecaad6a8-95d6-443c-800c-6eec72709d8c",
+      "title": "&lt;p&gt;Jowi Morales is a wri...",
+      "summary": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in tec...",
+      "key_points": [
+        "&lt;p&gt;Jowi Morales is a writer and jo"
+      ],
+      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since ",
+      "category": "AI",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/policy/us-blacklists-three-nvidia-backed-japanese-ai-firms-for-chip-smuggling-adds-them-to-entity-list-move-comes-amid-scrutiny-of-nvidia-commerce-sec-lutnick-for-chip-smuggling",
+      "original_author": "Tom's Hardware",
+      "published_at": "2026-12-20T16:31:45+00:00",
+      "created_at": "2026-12-21T06:45:05.583211+00:00"
+    },
+    {
+      "id": "af006768-247f-4430-987f-cd1b707dd730",
+      "title": "&lt;p&gt;Mark&#039;s enthusias...",
+      "summary": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and fee...",
+      "key_points": [
+        "&lt;p&gt;Mark&#039;s enthusiasm for comp"
+      ],
+      "full_content": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &lt;br&gt; Early work years were spent in artwork and reprographics but in the late noughties, Mark started to blog about computers, Taiwanese food culture, and guitar design. This activity led to a full-time position writing about breaking PC tech news for HEXUS, for the best part of a decade. When HEXUS was abruptly closed, Mark helped with the foundation of Club386, before finding a new home at Tom&#039;s Hardware.&lt;br&gt; &lt;br&gt; When not wearing through the keycap legends on his PC keyboards, Mark can be found wandering the computer malls of Taiwan&#039;s neon-lit conurbations and enjoying local and international cuisine.&lt;/p&gt;",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &",
+      "category": "AI",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/pc-components/power-supplies/new-pc-power-supplies-include-a-built-in-battery-to-keep-your-pc-running-during-outages-and-blackouts-65w-usb-pd-port-keeps-your-display-on-during-blackouts-batteries-can-keep-a-550w-system-running-an-extra-10-minutes-after-the-lights-go-out",
+      "original_author": "Tom's Hardware",
+      "published_at": "2026-12-20T16:25:00+00:00",
+      "created_at": "2026-12-21T06:45:05.583288+00:00"
+    },
+    {
+      "id": "8fba4004-def6-4f14-9de2-0689a9b7d7a4",
+      "title": "Detailed 3D models look amazin...",
+      "summary": "Detailed 3D models look amazing in games, but your graphics card has to render every single one of them. Meshy 7.5, the ...",
+      "key_points": [
+        "Detailed 3D models look amazing in games"
+      ],
+      "full_content": "Detailed 3D models look amazing in games, but your graphics card has to render every single one of them. Meshy 7.5, the newest version of Meshy's AI 3D model generation, tackles that problem, and you can get 70% off your first month with the exclusive Tom's Hardware code TOMESHY70 . That brings the Pro plan from $20 down to just $6. Check out the Meshy 7.5 deal on Meshy The biggest addition to Meshy 7.5 is the Add Low-Poly feature, which lets a single generation deliver two versions of the same object to the user. They get the full-detail model and a lightweight variant that is built specifically for games. Meshy says the whole process takes less than two minutes. It may not sound like a big deal, but it is a feature that benefits game creators. 3D models are made of many polygons, and more detail means more work for your graphics card. Meshy's lightweight version has about 2% of the full-detail model's polygons, or roughly 50X fewer, so the rendering workload is lighter. It looks almost the same under lighting because the AI model paints detail onto the lightweight surface. Game creators used to do this by hand in software such as Blender. However, Meshy 7.5 changes that. You get a full-detail model and a lightweight version from a single generation with Meshy 7.5. Use code TOMESHY70 to get 70% off for the first month. View Deal Meshy also has a free holiday extra for all. The Christmas Game Party event lets users claim a holiday game starring their own photo. The exclusive 70% first-month discount applies to all three Meshy 7.5 plans, and each includes the Add Low-Poly feature. The offer is available for new customers and ends on January 31. To claim the discount, log in to your Meshy account, click the gift icon in the left sidebar, enter the TOMESHY70 code under the Redeem Code section, and click Redeem. Lastly, choose the plan you want; the lower price will appear at checkout before you pay. If you're looking for more savings, check out our Best PC Hardware deals for a range of products, or dive deeper into our specialized SSD and Storage Deals, Hard Drive Deals , Gaming Monitor Deals , Graphics Card Deals , Gaming Chair , Best Wi-Fi Routers , Best Motherboard, or CPU Deals pages.",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nDetailed 3D models look amazing in games, but your graphics card has to render every single one of them. Meshy 7.5, the newest version of Meshy's AI 3D model generation, tackles that problem, and you can get 70% off your first month with the exclusive Tom's Hardware code TOMESHY70 . That brings the Pro plan from $20 down to just $6. Check out the Meshy 7.5 deal on Meshy The biggest addition to Meshy 7.5 is the Add Low-Poly feature, which lets a single generation deliver two versions of the same ",
+      "category": "CPU",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/software/get-70-percent-off-meshy-7-5-create-detailed-3d-game-models-that-go-easy-on-your-gpu",
+      "original_author": "Tom's Hardware",
+      "published_at": "2026-12-20T16:15:00+00:00",
+      "created_at": "2026-12-21T06:45:05.58334+00:00"
+    },
+    {
+      "id": "2d22e7f3-e78a-46ea-9f05-0c36bcbab814",
+      "title": "According to the latest report...",
+      "summary": "According to the latest report by a prominent supply chain source, AIBs won't raise the prices for RX 9000 GPUs this mon...",
+      "key_points": [
+        "According to the latest report by a prom"
+      ],
+      "full_content": "According to the latest report by a prominent supply chain source, AIBs won't raise the prices for RX 9000 GPUs this month. AIBs Reportedly Postpone Radeon RX 9000 Price Hike to January 2027 as They Aim to Clear the Existing Inventory There appears to be a sudden change in the plans, as a prominent supply chain source is reporting that most AMD board partners aren't going to implement the price hike, originally planned for December. A few days ago, we reported that AMD is going to implement a new price hike for the Radeon RX 9000 series due to the [&hellip;] Read full article at https://wccftech.com/amd-board-partners-reportedly-put-a-hold-on-radeon-rx-9000-series-price-hike-temporarily/",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nAccording to the latest report by a prominent supply chain source, AIBs won't raise the prices for RX 9000 GPUs this month. AIBs Reportedly Postpone Radeon RX 9000 Price Hike to January 2027 as They Aim to Clear the Existing Inventory There appears to be a sudden change in the plans, as a prominent supply chain source is reporting that most AMD board partners aren't going to implement the price hike, originally planned for December. A few days ago, we reported that AMD is going to implement a ne",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/amd-board-partners-reportedly-put-a-hold-on-radeon-rx-9000-series-price-hike-temporarily/",
+      "original_author": "WCCFTech",
+      "published_at": "2026-12-20T15:28:51+00:00",
+      "created_at": "2026-12-21T06:45:05.583467+00:00"
+    },
+    {
+      "id": "d48b138a-79b5-43f2-9242-c9cf5077d9f3",
+      "title": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生...",
+      "summary": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人...",
+      "key_points": [
+        "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦"
+      ],
+      "full_content": "中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人，研本比约 2.11 比 1；南京大学和北京航空航天大学的研究生新生人数，也分别是本科新生的约 2.16 倍和 2.32 倍。本研倒挂并非 2026 年特有的现象，但今年的不同之处在于：倒挂走出了研究型大学的小圈子，蔓延到了本科招生万人规模的综合大学。山东大学、吉林大学、四川大学、武汉大学等一向以本科规模见长的综合性大学，今年研究生新生集体超过本科生。高等教育管理数据研究机构麦可思指出，对部分学科而言，读研不只是个人对更高学历的追求，而是已成为职业发展的现实需要。技术密集型产业，尤其是人工智能、集成电路等新兴产业的部分岗位，对研究生学历的需求均较为突出。",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n中国 39 所 985 顶尖高校中，绝大多数高校的研究生新生都超过本科新生。复旦大学 2026 级研究生新生 1 万 3664 人，约为本科新生 5100 人的 2.68 倍。浙江大学研究生新生 1 万 4236 人，本科新生 6748 人，研本比约 2.11 比 1；南京大学和北京航空航天大学的研究生新生人数，也分别是本科新生的约 2.16 倍和 2.32 倍。本研倒挂并非 2026 年特有的现象，但今年的不同之处在于：倒挂走出了研究型大学的小圈子，蔓延到了本科招生万人规模的综合大学。山东大学、吉林大学、四川大学、武汉大学等一向以本科规模见长的综合性大学，今年研究生新生集体超过本科生。高等教育管理数据研究机构麦可思指出，对部分学科而言，读研不只是个人对更高学历的追求，而是已成为职业发展的现实需要。技术密集型产业，尤其是人工智能、集成电路等新兴产业的部分岗位，对研究生学历的需求均较为突出。",
+      "category": "Digital",
+      "source": "Solidot (科技)",
+      "source_url": "https://www.solidot.org/story?sid=86214",
+      "original_author": "Solidot (科技)",
+      "published_at": "2026-12-20T12:24:18+00:00",
+      "created_at": "2026-12-21T06:45:05.584507+00:00"
+    },
+    {
+      "id": "2186cb15-0440-444e-a647-03697f29a975",
+      "title": "With Christmas approaching, on...",
+      "summary": "With Christmas approaching, one Japanese retailer dropped the price of a popular RDNA 4 GPU to almost half of its MSRP. ...",
+      "key_points": [
+        "With Christmas approaching, one Japanese"
+      ],
+      "full_content": "With Christmas approaching, one Japanese retailer dropped the price of a popular RDNA 4 GPU to almost half of its MSRP. Japanese Retailer Cuts Radeon RX 9060 XT 16 to $246 Amid Price Hike Rumors While the Radeon RX 9070 XT Remains at Over $900 A few days ago, we reported that AMD is expected to increase the prices for the Radeon RX 9000 series once again. Since VRAM prices are continuously soaring, the market has been recording regular price hikes, with some vendors advising users to buy before there is another price hike. However, a Japanese retailer called Nishi [&hellip;] Read full article at https://wccftech.com/japanese-retailer-surprises-customers-by-dropping-radeon-rx-9060-xt-16-gb-to-just-246/",
+      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nWith Christmas approaching, one Japanese retailer dropped the price of a popular RDNA 4 GPU to almost half of its MSRP. Japanese Retailer Cuts Radeon RX 9060 XT 16 to $246 Amid Price Hike Rumors While the Radeon RX 9070 XT Remains at Over $900 A few days ago, we reported that AMD is expected to increase the prices for the Radeon RX 9000 series once again. Since VRAM prices are continuously soaring, the market has been recording regular price hikes, with some vendors advising users to buy before ",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/japanese-retailer-surprises-customers-by-dropping-radeon-rx-9060-xt-16-gb-to-just-246/",
+      "original_author": "WCCFTech",
+      "published_at": "2026-12-20T10:04:41+00:00",
+      "created_at": "2026-12-21T06:45:05.583488+00:00"
+    },
     {
       "id": "e9e84b1e-cead-4cdd-8e40-db389d3958f3",
       "title": "IT之家 12 月 20 日消息，当地时间周五，Anthro...",
@@ -4997,236 +5205,6 @@
       "original_author": "@IT之家",
       "published_at": "2026-11-24T21:21:05+00:00",
       "created_at": "2026-11-25T09:26:48.80655+00:00"
-    },
-    {
-      "id": "3fb0a856-4982-47c9-b58d-f065481b7f74",
-      "title": "PI推出V-783纳米级XY平台：360×360mm大口径支撑半导体量测",
-      "summary": "德国PI公司发布V-783平面XY运动平台，具备360×360mm大通光孔径、1nm分辨率与±0.17μm定位精度，专为半导体晶圆检测与计量设备设计。",
-      "key_points": [
-        "360×360mm大通光孔径",
-        "1nm编码器分辨率",
-        "±0.17μm校准定位精度"
-      ],
-      "full_content": "There are plenty of keyboards that try to improve the typing experience, but very few appear to do something unique out of the box. The Clevetura S falls into the latter category. At first glance, it may appear to you like a conventional compact low-profile keyboard, but there is much more going on beneath the keycaps. Its TouchOnKeys technology turns the keyboard itself into a touch surface, which allows you to perform functions that would normally require a separate mouse or trackpad. I was genuinely curious to see how practical this idea would be in everyday use and whether it [&hellip;] Read full article at https://wccftech.com/review/clevetura-s-review/",
-      "ai_summary": "发生了什么：德国精密运动控制巨头Physik Instrumente（PI）于2026年11月24日发布V-783平面XY运动平台，专为下一代半导体晶圆检测与计量设备打造。该平台采用创新的单体式平面架构（非传统堆叠轴设计），在310×310mm行程范围内实现360×360mm超大通光孔径，同时将整体高度降至最低并大幅提升机械刚性。性能参数极为严苛：配备1纳米编码器分辨率、±0.17微米校准定位精度、±0.07微米双向重复性，以及0.75微米的直线度与平面度。其双轴均由无铁芯三相直线电机驱动，结合ACS NanoPWM算法，可实现1米/秒速度与10米/秒²加速度，显著缩短检测设备的测量周期。平台支持美国本土制造、洁净室兼容的硬质阳极氧化铝结构，并可选配花岗岩基座与XYZ配置。\n\n为什么重要：随着半导体工艺迈入2nm及以下节点，晶圆缺陷检测与三维形貌计量对运动平台的精度、稳定性与吞吐量提出近乎极限的要求。V-783的发布，正是对这一挑战的系统性回应。其大孔径设计直接满足高倍率光学镜头与复杂传感器阵列的安装需求；纳米级精度与亚微米级几何误差控制，是保证EUV掩模检测、先进封装凸点三维量测等尖端应用结果可信度的前提；而高动态性能则直击半导体设备厂商最关切的‘每小时晶圆吞吐量（WPH）’痛点。更重要的是，PI将其成熟的ACS EtherCAT运动控制器与PILOT算法集成其中，实现了运动控制、传感器反馈与系统热管理的深度协同，代表了精密运动系统从‘部件供应商’向‘解决方案赋能者’的战略升级。\n\n对行业有什么影响：首先，V-783将加速高端半导体量测设备的国产化替代进程，为中科飞测、上海精测等国内厂商提供与KLA、Applied Materials同等级别的核心运动平台选项。其次，其模块化设计理念（如可选绝对编码器免去回零、多种基座配置）将推动量测设备制造商从‘定制化开发’转向‘标准化集成’，缩短新产品上市周期。最后，该平台所体现的‘精度-速度-刚性’三重优化范式，将为整个精密制造装备行业树立新标杆，促使光刻机工件台、电子束曝光系统、先进封装贴片机等领域的运动控制技术加速向纳米级、智能化、高动态方向演进，最终支撑全球半导体产业在物理极限边缘持续前行。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/large-xy-stage-with-360x360mm-aperture-brings-nanometer-precision-to-semiconductor-metrology-and-wafer-inspection/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-11-24T21:13:43+00:00",
-      "created_at": "2026-11-24T22:54:28.449372+00:00"
-    },
-    {
-      "id": "b45b4a5f-b118-45ca-abbd-f558112d1dca",
-      "title": "Kagi Mail公测：无监控、无广告、支持开放标准的付费邮箱服务，年费99美元",
-      "summary": "Kagi推出Kagi Mail公开Beta版，提供@kagimail.com邮箱、50GB存储、无限化名与域名，60天免费试用，年费99美元，集成于Kagi Ultimate订阅（25美元/月）。",
-      "key_points": [
-        "Kagi Mail强调无监控、无广告、支持开放标准",
-        "提供50GB存储、无限化名与自定义域名",
-        "60天免费试用，年费99美元或含于Kagi Ultimate订阅"
-      ],
-      "full_content": "There are plenty of keyboards that try to improve the typing experience, but very few appear to do something unique out of the box. The Clevetura S falls into the latter category. At first glance, it may appear to you like a conventional compact low-profile keyboard, but there is much more going on beneath the keycaps. Its TouchOnKeys technology turns the keyboard itself into a touch surface, which allows you to perform functions that would normally require a separate mouse or trackpad. I was genuinely curious to see how practical this idea would be in everyday use and whether it [&hellip;] Read full article at https://wccftech.com/review/clevetura-s-review/",
-      "ai_summary": "发生了什么：付费搜索引擎Kagi正式推出其邮件服务Kagi Mail的公开Beta版本，定位为‘技术应做好本职工作，不干扰用户’的隐私优先型邮箱。核心特性包括：用户获得@kagimail.com专属邮箱；支持无限数量的别名（alias）与自定义域名；提供50GB基础存储空间及内置日历功能；严格遵循RFC开放标准，不锁定用户数据；承诺零监控、零广告、不将用户数据用于训练模型。服务采用订阅制，提供60天免费试用期，期满后需支付99美元/年费用，或选择包含在每月25美元的Kagi Ultimate高级套餐中。联系人与原生移动App功能将分别于2027年Q1与Q3上线。\n\n为什么重要：在主流邮箱服务日益商业化、数据滥用频发的当下，Kagi Mail代表了一种回归本质的产品哲学。它并非追求功能大而全，而是聚焦核心诉求——可靠、快速、私密的邮件收发。其技术选型（如避免私有协议、坚持开放标准）与商业模式（高年费+无广告）形成鲜明对比，旨在吸引对隐私敏感、厌恶信息过载的专业用户与开发者群体。此举也反映出‘反平台化’思潮在基础设施领域的兴起——用户开始拒绝为免费服务付出数据代价，转而愿意为真正尊重其权利的优质产品付费。\n\n对行业有什么影响：短期将加剧隐私邮箱市场竞争，对Fastmail、ProtonMail等现有玩家构成压力，迫使其在功能、价格与透明度上做出回应；中期看，可能推动更多垂直领域SaaS厂商（如笔记、密码管理）探索‘基础设施即服务’模式，将邮箱作为其生态入口；长期而言，若Kagi Mail成功验证高付费意愿用户群的存在，将激励更多初创公司进入‘去中心化互联网基础设施’赛道，如分布式DNS、开源邮件服务器托管等。对普通用户而言，它提供了一个清晰信号：数字主权并非空谈，而是可以通过真金白银的选择来捍卫。",
-      "category": "Digital",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=85984",
-      "original_author": "@Solidot (科技)",
-      "published_at": "2026-11-24T21:13:43+00:00",
-      "created_at": "2026-11-25T09:26:48.806563+00:00"
-    },
-    {
-      "id": "504f6128-bd3f-4b4e-b95e-8cfd55d30e37",
-      "title": "Festo与NOCTI推出半导体洁净室认证，应对制造业人才危机",
-      "summary": "Festo Didactic与NOCTI联合推出半导体洁净室专项认证，包含操作员、装配员、技术员三类微证书，旨在解决美国制造业380万岗位缺口中的洁净室技术人才短缺问题。",
-      "key_points": [
-        "推出洁净室操作/装配/技术三类微证书",
-        "应对美国制造业380万岗位缺口",
-        "聚焦半导体制造培训"
-      ],
-      "full_content": "Only a few days ago, the AirPods Pro 3 were listed on Amazon for $169, and now they’ve dropped further to $149, making it the lowest price we’ve seen for Apple’s flagship wireless earbuds. These are the company’s best-selling in-ear products for a reason, with one of the reasons being that they’re 40 percent cheaper at this time. Apple’s AirPods Pro 3 combine 2x stronger Active Noise Cancellation, heart-rate sensing, and Live Translation at $149 Driven by Apple’s H2 headphone chip alongside a custom driver and a high dynamic range amplifier, the AirPods Pro 3 feature a redesigned multi-port acoustic [&hellip;] Read full article at https://wccftech.com/airpods-pro-3-black-friday-deal/",
-      "ai_summary": "发生了什么：2026年11月24日，全球工业教育领导者Festo Didactic与美国权威职业认证机构NOCTI联合宣布推出‘洁净室认证’（Cleanroom Certification），作为其半导体制造学习路径的最新组成部分。该认证体系采用‘堆叠式微证书’（stackable micro-credentials）设计，分为三个层级：洁净室操作员（负责设备监控）、洁净室装配员（专注显微镜下微焊与精密组装）、洁净室技术员（承担设备维护、污染控制与专业检测）。NOCTI/NBS作为第三方评估机构，依据ISO/IEC 17024国际标准开发并交付全部考核，确保认证的公信力与行业认可度。此举直指美国制造业严峻的人才断层——据Deloitte报告，2024-2033年间将产生380万个岗位空缺，其中74%源于退休潮，而半导体制造等高科技领域正面临‘有厂无匠’的困局。\n\n为什么重要：该认证的推出，标志着半导体人才培养范式正从‘学历导向’转向‘能力导向’与‘场景导向’。传统教育体系难以快速响应晶圆厂对洁净室操作员‘懂设备、知规程、能应急’的复合技能要求，而Festo-NOCTI的微证书体系则将抽象能力拆解为可测量、可验证、可堆叠的具体技能模块。其背后依托的是Festo在工业自动化教育数十年积累的‘做中学’（Learning by Doing）方法论，以及NOCTI在职业教育评估领域的深厚经验。这种产教融合模式，不仅为求职者提供了通往高薪技术岗位的清晰路径，更为晶圆厂提供了可量化、可信赖的人才筛选标准，有效弥合了教育供给与产业需求之间的鸿沟。\n\n对行业有什么影响：短期看，该认证将加速美国本土半导体制造人才池的扩容，为英特尔、格芯、台积电亚利桑那工厂等新建项目提供稳定的技术工人来源，降低其人力成本与培训周期。中期将推动全球半导体教育标准的协同演进，促使SEMI等行业组织将此类微证书纳入其全球人才能力框架（Global Competency Framework）。长期而言，它将重塑‘技术工人’的社会价值认知——洁净室操作员不再是流水线上的普通岗位，而是掌握精密制造核心技能、享有职业发展通道的‘数字工匠’。这一模式的成功，有望被复制到电池制造、数据中心运维、生物制药等同样依赖高洁净环境的先进制造业领域，形成一套可推广的‘新质生产力’人才培养中国方案。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/festo-and-nocti-announce-new-cleanroom-certification-for-semiconductor-manufacturing-training/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-11-24T21:03:14+00:00",
-      "created_at": "2026-11-24T22:54:28.449384+00:00"
-    },
-    {
-      "id": "60401248-8970-486d-9971-61004fb3157a",
-      "title": "华为2025年专利许可收入达8亿美元，累计授权超32亿部5G设备",
-      "summary": "华为第七届创新与知识产权论坛披露：2025年专利许可收入约8亿美元，累计许可协议金额超69亿美元；截至2025年底，超32亿部5G设备、16亿台Wi-Fi终端获其专利授权。",
-      "key_points": [
-        "2025年专利许可收入8亿美元",
-        "累计许可协议金额超69亿美元",
-        "超32亿部5G设备获授权"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "发生了什么：2026年11月24日，华为在北京举办第七届创新与知识产权论坛，系统披露其知识产权运营成果。数据显示，2025年华为专利许可收入约为8亿美元（约合53.4亿元人民币），较2024年的6.3亿美元持续增长；累计对外专利许可协议总金额突破69亿美元（约460.9亿元人民币）。在授权规模上，截至2025年底，获得华为专利授权的设备数量达到三个历史性里程碑：超32亿部5G网络设备、超16亿台Wi-Fi消费电子终端、超41亿台多媒体设备。技术领域分布显示，无线通信（41%）、终端设备（16%）和人工智能与计算（13%）为其专利布局前三强。\n\n为什么重要：这一数据不仅印证了华为作为全球顶级SEP（标准必要专利）持有者的商业实力，更揭示其知识产权战略已从‘防御性储备’全面转向‘战略性变现’与‘生态构建’。在经历多年外部压力后，华为通过专利许可实现了可持续的‘第二增长曲线’，其许可对象覆盖三星、OPPO、梅赛德斯-奔驰、宝马等横跨消费电子、汽车、物联网的全球巨头，表明其技术影响力已深度融入全球产业链底层。尤为关键的是，华为强调其历史上累计支付的专利许可费约为收入的三倍，凸显其作为技术实施方与权利方的双重角色，践行了FRAND（公平、合理、无歧视）原则的行业标杆意义。\n\n对行业有什么影响：首先，华为的规模化许可实践为国内科技企业树立了‘技术即资产’的范本，将加速中国半导体、AI、通信等领域企业的专利运营意识觉醒与专业化建设。其次，其在汽车、IoT等新兴领域的快速渗透，正推动专利许可模式从传统手机行业向‘万物互联’场景延伸，倒逼标准组织与监管机构完善跨行业许可框架。最后，华为高达15万件有效授权专利（90%为发明专利）与年均近1800亿元研发投入的支撑，将持续强化其在全球技术规则制定中的话语权，尤其在6G、AI原生网络等下一代标准竞争中，专利组合已成为与技术路线同等重要的战略武器。",
-      "category": "Semiconductor",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/031/896.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-11-24T21:00:00+00:00",
-      "created_at": "2026-11-24T22:54:28.449318+00:00"
-    },
-    {
-      "id": "01f8c3ac-d6ee-4790-9f5d-dc5ba3529e85",
-      "title": "Firefox 161发布：支持JPEG XL预览、HDR视频、VPN网站级开关",
-      "summary": "Mozilla发布Firefox 161，新增快捷键自定义（about:keyboard）、经典Proton/OLED主题、JPEG XL图像预览、Windows HDR视频播放、VPN网站级开关及多项开发者CSS特性。",
-      "key_points": [
-        "支持JPEG XL格式下载前预览",
-        "Windows版新增HDR视频播放",
-        "内置VPN支持按网站开关"
-      ],
-      "full_content": "&lt;p&gt;Andrew oversees laptop and desktop coverage and keeps up with the latest news in tech and gaming. His work has been published in Kotaku, PCMag, Complex, Tom’s Guide and Laptop Mag, among others. He fondly remembers his first computer: a Gateway that still lives in a spare room in his parents&#039; home, albeit without an internet connection. When he’s not writing about tech, you can find him playing video games, checking social media and waiting for the next Marvel movie. Follow him on Threads &lt;a href=&quot;https://www.threads.net/@freedmanae&quot;&gt;@FreedmanAE&lt;/a&gt; and BlueSky &lt;a href=&quot;https://bsky.app/profile/andrewfreedman.net&quot;&gt;@andrewfreedman.net&lt;/a&gt;.&lt;a href=&quot;https://bsky.app/profile/andrewfreedman.net&quot;&gt; &lt;/a&gt;You can send him tips on Signal: andrewfreedman.01&lt;/p&gt;",
-      "ai_summary": "发生了什么：Mozilla于2026年11月24日正式发布Firefox 161浏览器，本次更新聚焦用户体验精细化与开发者能力增强。面向普通用户，新增‘about:keyboard’快捷键管理界面，允许自定义复制当前标签页URL等高频操作；主题系统回归经典，提供早期Proton与OLED两种视觉风格；图像支持方面，率先实现JPEG XL格式的下载前完整预览功能；Windows平台首次原生支持HDR视频播放，提升影音体验；网络隐私功能升级，内置VPN服务新增‘网站级开关’，用户可在全局启用状态下，为特定网站（如银行、政务平台）单独关闭VPN隧道。面向开发者，则增加了random() CSS函数、嵌套任意替换函数、CSS Typed Object Model等前沿Web标准支持。\n\n为什么重要：Firefox 161的发布标志着开源浏览器在‘实用主义’与‘前瞻性’之间取得关键平衡。JPEG XL作为新一代高效图像格式，其预览支持不仅提升加载效率与带宽利用率，更体现Mozilla对开放Web标准的坚定押注；HDR视频播放填补了Windows平台原生HDR生态的重要缺口；而VPN网站级开关则是隐私保护理念的重大进化——它摒弃了‘全有或全无’的粗放模式，转而支持基于上下文的精细化隐私控制，契合现代用户对‘可控透明’的需求。这些特性并非孤立功能，而是共同指向一个趋势：浏览器正从信息通道演变为用户数字生活的智能中枢与策略控制器。\n\n对行业有什么影响：首先，Firefox对JPEG XL的率先落地将加速该格式的产业 adoption，对Cloudflare、Akamai等CDN服务商及WordPress、Shopify等建站平台形成兼容性压力，推动整个Web生态向更高压缩率、更低延迟演进。其次，网站级VPN开关的设计逻辑可能被Chrome、Edge等竞品借鉴，进而重构浏览器隐私功能的标准范式，促使行业从‘代理层控制’转向‘应用层感知’。最后，其对CSS新特性的快速支持，将持续巩固Firefox在前端开发者社区的技术声誉，为Web标准演进提供关键的‘现实验证场’，确保W3C提案不脱离真实开发场景。在AI浏览器浪潮下，Firefox 161证明：扎实的基础体验创新，仍是赢得用户信任的不可替代基石。",
-      "category": "Digital",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=85979",
-      "original_author": "@Solidot (科技)",
-      "published_at": "2026-11-24T20:36:07+00:00",
-      "created_at": "2026-11-24T22:54:28.449333+00:00"
-    },
-    {
-      "id": "c8614d81-abe2-4a13-a44b-166b9699a631",
-      "title": "AIXTRON与诺基亚扩大合作，量产150mm InP光子芯片支撑AI基建",
-      "summary": "诺基亚追加订购AIXTRON G10-AsP系统用于量产150mm磷化铟（InP）光子集成电路，目标满足AI数据中心对高速光互连的爆炸性需求，激光市场预计2031年达43.5亿美元。",
-      "key_points": [
-        "诺基亚追加订购G10-AsP系统",
-        "专注150mm InP光子芯片量产",
-        "支撑AI数据中心光互连需求"
-      ],
-      "full_content": "&lt;p&gt;Brandon has been tinkering with PCs since childhood and received his first &quot;real&quot; PC, an IBM Aptiva 310, in the mid-1990s. He next went on to build his first custom PC with an Intel Celeron 300A processor overclocked to 450MHz on an Abit BH6 motherboard. Brandon has written about PC and Mac tech since the late 1990s, first at AnandTech before moving to DailyTech and later to Hot Hardware. When Brandon is not consuming copious amounts of tech news, he can be found enjoying the NC mountains or the beach with his wife and two sons.&lt;/p&gt;",
-      "ai_summary": "发生了什么：AIXTRON与诺基亚于2026年11月24日宣布深化合作，诺基亚将追加采购多台AIXTRON G10-AsP金属有机化学气相沉积（MOCVD）系统，用于大规模生产150毫米磷化铟（InP）光子集成电路（PICs）。该订单是继2025年首台G10-AsP成功部署后的产能扩张，旨在满足AI驱动的数据中心对高速、低功耗光互连技术的迫切需求。G10-AsP系统凭借150mm晶圆处理能力、四倍提升的片上均匀性、集成原位清洗及全自动cassette-to-cassette传输，可显著降低单位成本并提高激光器与PICs的量产良率。行业预测显示，AI基础设施用激光器市场规模将从2025年的23亿美元飙升至2031年的43.5亿美元，复合年增长率达63%。\n\n为什么重要：此次合作标志着光子集成技术正从实验室走向AI算力基建的核心环节。InP材料因其优异的电光转换效率与高速调制能力，成为AI数据中心内部GPU集群间短距光互连（<2km）的理想载体。诺基亚作为全球光通信领导者，选择AIXTRON的G10-AsP而非传统小尺寸设备，凸显其对‘规模化制造’而非‘单点性能’的战略侧重——150mm晶圆是InP光子芯片量产化的关键经济拐点，能大幅摊薄单芯片成本，使高速光模块价格逼近铜缆方案，从而真正撬动AI数据中心的光进铜退进程。这不仅是两家公司的商业合作，更是光子学与AI两大颠覆性技术交汇融合的标志性事件。\n\n对行业有什么影响：首先，该合作将加速InP光子产业链的成熟，带动上游衬底、外延、器件封装及下游测试设备厂商的技术迭代与产能扩张。其次，它将加剧光子芯片领域的竞争格局分化：具备150mm量产能力的厂商（如AIXTRON、IQE）将获得显著先发优势，而中小玩家可能被迫聚焦利基市场或寻求代工合作。最后，对AI芯片设计公司（如NVIDIA、Cerebras）而言，这意味着光互连不再是‘可选项’而是‘必选项’，其芯片架构设计必须前置考虑与InP PICs的光电协同，推动‘光电共封装’（CPO）技术从概念验证加速迈向量产部署，重塑未来AI超级计算机的物理形态与能效边界。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/aixtron-and-nokia-expand-collaboration-to-scale-inp-photonics-for-ai-infrastructure/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-11-24T20:10:00+00:00",
-      "created_at": "2026-11-24T22:54:28.449346+00:00"
-    },
-    {
-      "id": "7b089f1c-83c7-496d-9671-9372a8290675",
-      "title": "Stacking semiconductors — the ...",
-      "summary": "Stacking semiconductors — the chips that power phones, computers and so much more — enables quicker signal movement with...",
-      "key_points": [
-        "Stacking semiconductors — the chips that"
-      ],
-      "full_content": "Stacking semiconductors — the chips that power phones, computers and so much more — enables quicker signal movement with less energy, but how does the process actually work? Turns out shining a literal light on the semiconducting materials can help elucidate how the electrons move in the stack, according to a multi-institutional team in Japan. The approach could help inform the development of more efficient, low-power electronics, the researchers said. In a study published on Oct. 20 in Applied Physics Letters , the researchers described using two atomically thin sheets of semiconducting materials — tungsten diselenide and molybdenum disulfide — to build a diode. This component is primarily used in electronics to keep electricity moving in one direction. Conventional electrical tools can measure that a current exists and is moving in a diode, but they cannot determine the precise details such as which material specifically acts as the controlling interface for the current. “We wanted to understand which interface actually controls the behavior of a diode made from stacked, atomically thin semiconductors,” said paper co-author Shinya Ohno, associate professor of physics, Faculty of Engineering, YOKOHAMA National University. “Electrical measurements along cannot easily reveal where electrons enter and accumulate, so we explored whether light could identify these active regions without damaging the device.” The team used a technique called photoluminescence spectroscopy to investigate. While applying an electrical voltage to the diode, they shined a laser on it and measured how the different areas reflected the laser back. “The light emitted by a working device under laser illumination can reveal where electrons enter and accumulate,” Ohno said. “In our stacked semiconductor diode, distinctive changes in this light pinpointed the active interface, offering a local, nondestructive way to understand how the device actually works.” The laser would typically produce pairs of neutral particles, called neutral excitons, when shined on the semiconductor materials. When voltage is applied at the same time as the laser, however, the electrons hop from the molybdenum disulfide layer to the tungsten diselenide layer. They make the jump by hitching a ride with the neural exciton pair, creating a three-particle group called a negatively charged trion, which give off a light signature. Critically, when voltage is applied to a diode, it can employ a forward bias, meaning the electrons are pushed forward in the material, or a reverse bias in which the electrons are pushed in the other direction. In this study, the researchers found that the light signature trions produced in the forward bias was 18 times stronger than in neutral. In the reverse bias, the signature didn’t change. The signature strength in forward bias offers a way to track — without damaging the device — the exact movement of electrons as they move into the next layer, the researchers said. “Our next step is to apply this optical approach to other stacked semiconductor structures and more complex devices,” Ohno said. “Ultimately, we aim to establish design guidelines for active interfaces, helping researchers develop more efficient, low-power devices for light detection, sensing and optoelectronics.” Other collaborators include Yasuyuki Hirata, Hibiki Kinpara and Yoshihiro Miyauchi, Department of Applied Physics, National Defense Academy of Japan. The Japan Society for the Promotion of Science supported this work. The post Shining a Light on Electron Behavior in Stacked Semiconductors appeared first on Semiconductor Digest .",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nStacking semiconductors — the chips that power phones, computers and so much more — enables quicker signal movement with less energy, but how does the process actually work? Turns out shining a literal light on the semiconducting materials can help elucidate how the electrons move in the stack, according to a multi-institutional team in Japan. The approach could help inform the development of more efficient, low-power electronics, the researchers said. In a study published on Oct. 20 in Applied ",
-      "category": "AI",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/shining-a-light-on-electron-behavior-in-stacked-semiconductors/?utm_source=rss&utm_medium=rss&utm_campaign=shining-a-light-on-electron-behavior-in-stacked-semiconductors",
-      "original_author": "Semiconductor Digest",
-      "published_at": "2026-11-24T19:02:45+00:00",
-      "created_at": "2026-11-28T20:47:14.294279+00:00"
-    },
-    {
-      "id": "e1e4debf-62b9-4e8a-ae00-fc42b512a675",
-      "title": "三星与SK海力士面临26万人才缺口，韩国政府将提供退伍军人支援",
-      "summary": "三星和SK海力士预计到2030年需新增26万名员工建设下一代晶圆厂，韩国政府正通过调配退伍军人等人力资源缓解半导体产业劳动力危机。",
-      "key_points": [
-        "三星与SK海力士2030年前需招聘26万芯片制造人才",
-        "韩国政府介入，提供退伍军人等替代性劳动力",
-        "人才短缺已成为制约先进制程扩产的关键瓶颈"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "发生了什么：根据WCCFTech报道，受长期高利润内存合约推动，三星与SK海力士正加速投资建设新一代先进制程晶圆厂，但面临严峻的人力资源瓶颈——两家公司联合预测，至2030年共需新增约26万名员工。为应对这一“人力海啸”，韩国政府已启动专项支援计划，将向企业定向输送退伍军人及其他经培训的后备力量，以填补技术工人、设备操作员及基础工程师等关键岗位空缺。\n\n为什么重要：半导体制造业是典型的资本与人力双密集型产业，尤其在先进封装、EUV光刻、洁净室运维等环节高度依赖经验丰富的熟练技工。当前全球晶圆代工产能扩张（如美国亚利桑那、德国德累斯顿、韩国平泽）同步加剧了人才争夺战。韩国此举不仅关乎企业产能落地，更牵涉国家技术主权与供应链韧性——若无法及时补足人力，其雄心勃勃的2nm以下逻辑芯片与HBM4量产路线图或将被迫延迟。\n\n对行业有什么影响：首先，该事件凸显全球半导体产业正从“设备与材料瓶颈”转向“人才瓶颈”，未来各国政策重心或将从补贴建厂转向职业教育与移民政策改革；其次，退伍军人转岗培训模式可能被台积电、英特尔等厂商效仿，催生新型半导体产业人才输送体系；最后，短期看或加剧区域薪资竞争，推高成熟制程产线人力成本，长期则倒逼EDA工具、自动化运维系统与数字孪生工厂等“少人化”技术加速落地。",
-      "category": "Foundry",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/samsung-sk-hynix-face-labor-crunch-260000-workers-retired-soldiers/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-11-24T10:30:00+00:00",
-      "created_at": "2026-11-24T10:36:27.994067+00:00"
-    },
-    {
-      "id": "bcc2f963-5868-401f-b0e5-54e78965d304",
-      "title": "Epic Games宣布Unreal Engine 6彻底移除Blueprints，全面转向AI驱动开发",
-      "summary": "Epic Games确认Unreal Engine 6首个正式版本将完全取消可视化脚本Blueprints，转而依托大语言模型实现自然语言编程，标志着游戏引擎开发范式重大变革。",
-      "key_points": [
-        "UE6初始版本即弃用Blueprints功能",
-        "AI集成成为核心架构，支持自然语言生成代码与资产",
-        "过渡期缩短，早期访问版亦不保留Blueprints兼容"
-      ],
-      "full_content": "&lt;p&gt;Shane has a background in computer engineering and has worked as a freelance consultant in multiple industries. He has a strong affection for history and loves to game. He worked his way up from a Commodore 64 and has always been interested in technology and writing. He particularly enjoys breaking down complex concepts into understandable ideas. He is a lifelong East Coaster and animal lover.&lt;/p&gt;",
-      "ai_summary": "发生了什么：Epic Games在Unreal Fest芝加哥大会上正式宣布Unreal Engine 6的重大架构调整——彻底移除广受欢迎的可视化脚本系统Blueprints，并将其功能全面交由AI驱动。根据WCCFTech披露，原计划在早期访问阶段保留Blueprints作为过渡的方案已被取消，UE6首个公开构建版本将不再包含该模块。取而代之的是基于大语言模型（LLM）的全新工作流：开发者可通过自然语言指令直接生成C++代码、Shader逻辑、动画蓝图乃至3D场景资产，系统自动完成语法校验、依赖解析与性能优化。\n\n为什么重要：Blueprints自UE4时代起便是降低游戏开发门槛的核心工具，使非程序员也能参与逻辑构建，极大推动了独立游戏生态繁荣。此次移除并非简单功能删减，而是Epic对“AI原生引擎”战略的坚定执行——它预示着游戏开发正从“图形优先”迈向“意图优先”，开发者精力将从语法细节转向需求表达与创意迭代。此举也反映出AI工程能力已跨越可用性门槛，能承担复杂实时系统的逻辑生成任务。\n\n对行业有什么影响：短期内将引发开发者技能断层与学习成本上升，中小团队或需重构技术栈；中长期看，将加速行业标准化进程——当自然语言成为通用接口，跨引擎资产复用、AI辅助测试与自动化QA将成为新基础设施；此外，Unity等竞品或将被迫跟进类似路径，推动整个实时3D内容创作领域进入AI协同开发新纪元，同时也对AI模型的代码安全性、版权归属与可审计性提出全新治理挑战。",
-      "category": "AI",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/unreal-engine-6-drops-blueprints-ai-epic-games/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-11-24T10:00:00+00:00",
-      "created_at": "2026-11-24T10:36:27.994098+00:00"
-    },
-    {
-      "id": "f0bc3621-7592-4d95-b7cf-e55d96b92050",
-      "title": "耶鲁学者呼吁NVIDIA董事会集体辞职，质疑AI芯片出口与公司治理",
-      "summary": "耶鲁管理学院资深教授杰弗里·索嫩菲尔德公开批评NVIDIA董事会失职，称其在地缘政治风险管控与AI芯片出口监管方面严重失能，要求全体辞职。",
-      "key_points": [
-        "索嫩菲尔德指控NVIDIA高端芯片被用于中国军方武器系统",
-        "批评董事会缺乏独立性，未能应对监管调查与股东损失",
-        "事件反映AI算力巨头正面临前所未有的地缘治理压力"
-      ],
-      "full_content": "&lt;p&gt;Matt began piling up computer experience as a child with his Mattel Aquarius. He built his first PC in the late 1990s and ventured into mild PC modding in the early 2000s. He’s spent 15 years covering emerging technology for Smithsonian, Popular Science, and Consumer Reports, while testing components and PCs for Computer Shopper, PCMag and Digital Trends. When not writing about tech, he’s often walking—through the streets of New York, over the sheep-dotted hills of Scotland, or just at his treadmill desk at home in front of the 50-inch HDR TV that serves as his PC monitor.&lt;/p&gt;",
-      "ai_summary": "发生了什么：耶鲁大学管理学院高级副院长、知名公司治理专家杰弗里·索嫩菲尔德（Jeffrey Sonnenfeld）在接受CNBC专访时，对NVIDIA董事会发起罕见严厉批评，直指其“丧失公信力”，并公开呼吁全体董事辞职。其核心论据包括三方面：一是董事会未能有效监督AI芯片出口合规性，导致部分高端GPU被绕过管制流入中国军工体系，构成“国家安全重大退化”；二是面对SEC多项调查、股东集体诉讼及股价剧烈波动，董事会未展现应有独立性与危机响应能力；三是黄仁勋再度出任CEO的决策过程缺乏透明度与制衡机制。\n\n为什么重要：NVIDIA不仅是技术领导者，更是全球AI基础设施事实上的“守门人”。其董事会治理水平直接影响投资者信心、监管信任及国际供应链稳定性。索嫩菲尔德作为美国公司治理领域最具影响力的学者之一，其发声具有标志性意义——它标志着AI算力巨头已超越传统科技公司范畴，成为地缘政治博弈的核心载体，其内部治理必须匹配其全球系统重要性。此次事件也揭示出技术公司正面临“商业成功”与“战略责任”的深刻张力。\n\n对行业有什么影响：短期将加剧NVIDIA股价波动与ESG评级压力，可能触发机构投资者重新评估持仓；中期或推动美国加强对AI芯片企业的强制性治理披露要求，如设立独立的地缘风险委员会；长期看，将促使所有前沿AI公司（OpenAI、Anthropic、xAI等）将“技术主权合规”纳入核心治理框架，甚至催生跨国AI治理联盟。对产业链而言，代工厂（TSMC）、云服务商（AWS/Azure）及下游客户均需建立更严格的芯片溯源与用途审计机制，全球AI算力分配格局或将因此重构。",
-      "category": "AI",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/yales-jeffrey-sonnenfeld-calls-for-nvidia-board-to-resign/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-11-24T09:30:00+00:00",
-      "created_at": "2026-11-24T10:36:27.994113+00:00"
-    },
-    {
-      "id": "fc212f78-49a6-4dcc-aa9a-1ffe8a09c2b6",
-      "title": "AI辅助芯片设计面临三大瓶颈：数据孤岛、物理不可知、验证鸿沟",
-      "summary": "半导体工程分析指出，AI在芯片设计中的应用受限于不完整的设计数据、多物理场仿真缺失及验证方法论滞后，导致AI生成方案常存在制造性与成本性缺陷。",
-      "key_points": [
-        "AI设计依赖高质量、结构化IP数据，但行业普遍存在数据孤岛",
-        "AI难以准确模拟热、电、应力等多物理场耦合效应",
-        "现有验证流程无法覆盖AI生成RTL的黑盒特性，信任度不足"
-      ],
-      "full_content": "Epic Games recently confirmed major changes to its previously announced Unreal Engine 6 plans, and they've been sparked by AI. At Chicago's Unreal Fest in June, Epic had already announced its decision to integrate LLMs into the engine and simultaneously deprecate features like Blueprints. However, the transition was supposed to be relatively smooth, with Blueprints and other features still being available during early access. Now, though, the Unreal Engine developer revealed that even the initial Unreal Engine 6 builds won't feature Blueprints, and it's all due to advancements in AI. In a new blog post, Marcus Wassmer (Executive Vice President [&hellip;] Read full article at https://wccftech.com/unreal-engine-6-drops-blueprints-ai-epic-games/",
-      "ai_summary": "发生了什么：Semiconductor Engineering深度剖析了AI赋能芯片设计的现实困境。当前AI工具（如AI代理）虽能加速RTL生成、IP复用与EDA参数调优，但其输出常面临三重硬约束：一是“数据鸿沟”——设计所需的关键信息（如foundry工艺角、OSAT封装应力模型）分散于不同企业，AI缺乏完整训练数据；二是“物理盲区”——AI无法像人类工程师那样理解热扩散、电磁干扰、机械形变等多物理场交互，导致生成方案在真实硅片上失效；三是“验证断层”——传统基于覆盖率的验证方法难以应对AI生成RTL的不可解释性，形式验证与故障注入等手段尚未形成标准流程。\n\n为什么重要：芯片设计正站在“生产力拐点”：摩尔定律放缓，设计复杂度指数级上升，而工程师数量增长停滞。AI本应是破局关键，但若无法解决上述瓶颈，其应用将局限于非关键模块（如I/O控制器），无法触及SoC核心。这不仅关乎效率，更关乎芯片可靠性——一次因AI误判导致的电源完整性失败，可能让价值数千万美元的流片功亏一篑。\n\n对行业有什么影响：首先，将推动EDA产业重心从“工具链”转向“数据平台”——Cadence、Synopsys等巨头正大力投资IP生命周期管理与知识图谱构建；其次，催生新型AI-EDA融合产品，如物理感知的生成式设计代理、可解释性验证引擎；第三，重塑芯片公司组织架构，需设立专职“AI数据治理官”与“AI验证专家”岗位；最后，对初创公司既是挑战也是机遇——谁能率先攻克特定领域（如射频、汽车MCU）的AI设计闭环，即可建立难以逾越的技术护城河。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Engineering",
-      "source_url": "https://semiengineering.com/why-ai-struggles-to-reuse-chip-designs/",
-      "original_author": "@Semiconductor Engineering",
-      "published_at": "2026-11-24T09:00:00+00:00",
-      "created_at": "2026-11-24T10:36:27.994175+00:00"
-    },
-    {
-      "id": "c82f5e16-da3e-44c7-a89e-3035cb2544ee",
-      "title": "PFN与SEMIFIVE合作开发MN-Core L2000：3D堆叠DRAM架构突破AI带宽瓶颈",
-      "summary": "日本PFN与韩国SEMIFIVE联合开发MN-Core L2000系列AI推理芯片，采用3D堆叠DRAM技术，内存带宽较前代提升超两倍，直击生成式AI核心瓶颈。",
-      "key_points": [
-        "MN-Core L2000采用逻辑芯片与DRAM垂直堆叠3D架构",
-        "目标内存带宽超L1000系列两倍，显著提升大模型推理效率",
-        "三星Foundry提供3D-IC全流程技术支持，2027年Q1流片"
-      ],
-      "full_content": "Not everyone is pleased that Jensen Huang has returned as NVIDIA’s CEO, as prominent corporate governance expert Jeffrey Sonnenfeld has criticized the company’s board in the latest interview, calling on them to step down. Sonnenfeld, who’s also the senior associate dean for leadership at the Yale School of Management, argued that the governance turmoil, regulatory investigations, and massive shareholder losses leave the board with no credibility. Sonnenfeld also believes that Chinese weapons are now equipped with higher-end NVIDIA chips, calling it “a tremendous degradation of national security” During the interview with CNBC, Sonnenfeld sharply criticized both the political intervention surrounding [&hellip;] Read full article at https://wccftech.com/yales-jeffrey-sonnenfeld-calls-for-nvidia-board-to-resign/",
-      "ai_summary": "发生了什么：日本AI公司Preferred Networks（PFN）与韩国半导体解决方案商SEMIFIVE宣布合作开发MN-Core L2000系列AI推理芯片。该芯片延续PFN十年深耕的MN-Core架构，核心创新在于采用3D集成电路（3D-IC）技术，将高性能逻辑芯片与高带宽DRAM进行垂直堆叠。此举旨在突破生成式AI推理的最大瓶颈——内存带宽限制。相比传统GPU，3D堆叠可将内存带宽提升数倍，同时降低数据搬运功耗，使AI推理在能效比（TOPS/W）上实现质的飞跃。项目已进入工程阶段，计划2027年第一季度完成流片，由三星Foundry提供从I/O接口优化到电源结构设计的全套3D-IC基础设施支持。\n\n为什么重要：AI芯片竞争已从单纯追求算力（FLOPS）转向“数据搬运效率”（Bandwidth per Watt）。MN-Core L2000代表了一条与NVIDIA Hopper/Blackwell、AMD CDNA截然不同的技术路径：不依赖先进制程微缩，而通过先进封装与3D集成实现性能跃升。这不仅降低了对EUV光刻机的依赖，更符合日本、韩国等国家在先进逻辑制程追赶乏力背景下，通过系统级创新弯道超车的战略意图。\n\n对行业有什么影响：首先，将加速3D-IC技术从HPC、AI扩展至消费电子领域，推动TSV（硅通孔）、混合键合等先进封装工艺产业化提速；其次，重塑AI芯片供应链格局——Foundry（三星）、OSAT（日月光）、设计服务（SEMIFIVE）将形成更紧密的“3D-IC联盟”，挑战IDM与Fabless的传统分工；第三，对内存厂商构成重大机遇，SK海力士、美光等需加速开发面向3D堆叠的LPDDR5X/HBM4专用DRAM；最后，该架构或催生新的AI编译器与运行时系统，以最大化利用3D堆叠带来的近存计算（Near-Memory Computing）优势。",
-      "category": "AI",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/pfn-and-semifive-collaborate-to-develop-the-mn-core-l2000-series-of-next-generation-ai-inference-chips/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-11-24T08:19:25+00:00",
-      "created_at": "2026-11-24T10:36:27.994186+00:00"
-    },
-    {
-      "id": "73a48965-4fd1-48e8-be35-db286134fba9",
-      "title": "Key Takeaways: The main advant...",
-      "summary": "Key Takeaways: The main advantage provided by HLS is productivity, but those gains diminish if not accompanied by a robu...",
-      "key_points": [
-        "Key Takeaways: The main advantage provid"
-      ],
-      "full_content": "Key Takeaways: The main advantage provided by HLS is productivity, but those gains diminish if not accompanied by a robust verification methodology. AI agents around current HLS tools will allow more exploration and build on existing trust but full AI potential may want to work outside those bounds. Producing RTL is the easy part. HLS has to generate RTL that is implementable, that meets power, performance and area constraints, within a defined context. AI struggles with this today. High-level synthesis (HLS) initially struggled to find a market, but eventually it became a valuable tool for certain kinds of design. It is now threatened by the promise of AI, which some predict will allow engineers to go from specification to finished silicon while avoiding many EDA tools, including HLS. Most developers of HLS solutions are not troubled by this today, though they do see many changes on the horizon. HLS has been most valuable for algorithmic accelerators, although that could change. &#8220;When I have something that is too slow or power hungry to run on a CPU, I may want to look at custom silicon,&#8221; says Stuart Clubb, technical product management director at Siemens EDA . &#8220;I might choose to go the path of IP reuse, and that is the most likely answer for a bus interface or peripheral. HLS got shoved off to the new blocks — things that hadn&#8217;t been done before and needed some smart architectural hardware design, and solving problems that hadn&#8217;t been tackled before.&#8221; The main advantage of HLS is productivity. &#8220;HLS handles complex control logic and data path equally well, with 10 to 20 times less code than RTL,&#8221; says Badru Agarwala, CEO and co-founder at Rise Design Automation. &#8220;Less code is easier to review, so you can trust what you&#8217;re shipping, and easier to edit when the specification changes. That is what lets a design scale from a single block to a large subsystem, whether an engineer or an AI writes it.&#8221; Those productivity gains can be significant (see figure 1, below.) &#8220;When we talk about HLS, the goal is not to do everything using HLS, or when we attempt LLM to RTL, the goal is not to do everything on LLM to RTL,&#8221; said Diptesh Nandi, senior product marketing manager at Microchip. &#8220;There will be a certain portion that requires time to market, or faster processing that will not be optimized. If you use HLS, it&#8217;s probably going to consume more power because it&#8217;s not going to be optimized (compared to hand-crafted RTL). If you take the LLM-to-RTL route — where you focus on time to market and then apply it on the development time, the training time that you require where you&#8217;re creating the whole tools flow, or creating the whole design — then you will spend less time developing the whole solution, less time training the whole solution, thereby saving power.&#8221; Fig. 1: An HLS flow for FPGA designs. Source: Microchip The real challenge is that chip complexity is growing faster than engineering productivity. &#8220;Writing RTL was never the biggest bottleneck,&#8221; says Rise DA&#8217;s Agarwala. &#8220;Amdahl&#8217;s law applies here. Making one relatively small part of the development process dramatically faster doesn&#8217;t help much if the rest of the process remains unchanged. Most of the schedule is spent on verification and the iterations needed to meet performance, power, and area targets.&#8221; This does play into one aspect of HLS, which is that verification time of C code is orders of magnitude faster than RTL. Given that HLS can synthesize designs quickly, and those can be verified at the abstract level, it enables an AI agent to evaluate a lot of alternatives in a small amount of time. This coupling may be the big winner, but we are not there yet. &#8220;Software is leading the pack,&#8221; says Tom De Muer, fellow at Keysight EDA . &#8220;Digital design is coming next, followed by mixed analog, and then the full physics. High-level synthesis sits at that digital part. It&#8217;s lagging software. In addition, we have the problem in the semiconductor world that you cannot prompt something very vague and expect something to come out that&#8217;s production-ready.&#8221; To see widespread adoption, it has to solve a real problem. &#8220;For 50 years, EDA progress meant climbing abstraction,&#8221; says Mehir Arora, head of engineering at ChipAgents . &#8220;We built RTL, then HLS, because the human mind cannot hold the full design space. Abstraction narrows the potential design space for an engineer, making it possible for them to reason about it. But it is a loss of potential QoR. HLS was never about better hardware, but a price of designing for human capacity.&#8221; Still, trust must be gained for any new tool or abstraction. &#8220;When we talk about AI doing this, there is some resistance from people like us because we have been burnt by things that we didn&#8217;t understand,&#8221; says Keysight&#8217;s De Muer. &#8220;For instance, if you have a design that works, that&#8217;s great, but it works under the test conditions that you know that you tested it with. But we all had our tape outs that went into production. We had full 100% regression test, but in the field something failed, and then you need to understand how it works to fix it.&#8221; It took a long time before HLS was trusted. &#8220;HLS is now providing significant value for a specific segment of designs,&#8221; says Dave Kelf, CEO at Breker Verification Systems. &#8220;One of the most significant barriers to entry for the technology, and indeed logic synthesis originally, was the disconnect between the abstract model, especially regarding circuit timing, and the final design output. Engineers had trouble making that connection, making them nervous about trusting the results.&#8221; What is stopping AI from doing the synthesis itself? &#8220;The rules for the synthesizable subset of C++, and by extension SystemC, have remained relatively constant for probably the last 10 to 15 years,&#8221; says Siemens&#8217; Clubb. &#8220;In the C+ world, modeling streaming interfaces needed some level of IP to be able to represent that in an untimed sequential language, versus trying to model the explicit concurrency. We created AC channel and bit-accurate data types. A designer, or AI, needs to write out code that understands these. There&#8217;s just not a lot of training material.&#8221; Verification No new abstraction is going to be successful if you don’t have both a development and a verification methodology that work together. The widespread adoption of RTL required both RTL simulation and static timing verification. ESL required C and SystemC simulation and equivalence checking. &#8220;On the verification side for HLS, people have clamored for sequential equivalent checking,&#8221; says Clubb. &#8220;It is slowly improving, but as with any formal verification challenge, there are limitations, capacity issues, things associated with latency and throughput. There&#8217;s still a lot of RTL verification required.&#8221; Building trust takes time. &#8220;We already trust synthesis tools to perform complicated transformations without inspecting every gate,&#8221; says Agarwala. &#8220;That trust comes from verification, not from how the implementation was generated. Coverage-driven verification is equally important. Requirements can be mapped to assertions and functional coverage points, showing which parts of the specification have been exercised and which still need attention. Formal verification adds another level of confidence by checking RTL properties exhaustively within the assumptions of the formal model. The goal is to make verification faster and more complete, not simply generate RTL faster.&#8221; The need to perform simulation on the output slows down performance and adoption. &#8220;The issue that arises, especially with analog and RF, is that you need to verify them aga",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nKey Takeaways: The main advantage provided by HLS is productivity, but those gains diminish if not accompanied by a robust verification methodology. AI agents around current HLS tools will allow more exploration and build on existing trust but full AI potential may want to work outside those bounds. Producing RTL is the easy part. HLS has to generate RTL that is implementable, that meets power, performance and area constraints, within a defined context. AI struggles with this today. High-level s",
-      "category": "CPU",
-      "source": "Semiconductor Engineering",
-      "source_url": "https://semiengineering.com/ai-vs-high-level-synthesis/",
-      "original_author": "Semiconductor Engineering",
-      "published_at": "2026-11-24T08:11:34+00:00",
-      "created_at": "2026-11-28T20:47:14.293898+00:00"
     }
   ]
 }
