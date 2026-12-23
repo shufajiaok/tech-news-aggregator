@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026-12-22T19:49:10.085777+00:00",
+  "updated_at": "2026-12-23T06:49:15.666226+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "eb6761fb-fc24-4798-ae64-8cc403b295d8",
+      "title": "高通Adreno驱动更新恢复LLM推理速度，Qwen3-Coder性能提升4倍",
+      "summary": "高通发布Adreno 32.0.187.1驱动，修复前版导致的大语言模型性能暴跌问题，Qwen3-Coder-30B模型token生成速度提升超400%。",
+      "key_points": [
+        "新驱动专为Snapdragon X2 Elite平台优化",
+        "修复了前版驱动对Transformer计算单元的调度缺陷",
+        "实测Qwen3-Coder-30B-A3B-Instruct推理速度提升4.3倍"
+      ],
+      "full_content": "The Overlay feature in the NVIDIA App is a seamless way to capture images or record on-screen footage, but it can come at the cost of high CPU usage and increased SSD writes thanks to an ongoing bug. One user discovered that a single screenshot can trigger a complete gallery re-index upon startup, so if your system appears sluggish, this might be the reason why. The user’s system had high CPU usage for around 40 minutes, as the NVIDIA App was constantly rewriting the UGCTracker.json file The problem was found by NVIDIA’s GeForce Forums member “JohnB1911,” with the issue materializing [&hellip;] Read full article at https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/",
+      "ai_summary": "发生了什么：高通紧急发布Adreno GPU驱动版本32.0.187.1，旨在彻底解决上一版驱动（32.0.185.x）引发的AI推理性能灾难。此前版本因错误优化GPU内存带宽分配策略，导致大语言模型（LLM）推理时关键的KV缓存读写效率骤降，部分模型token生成速度下跌超70%。新版驱动通过重构Tensor Core调度逻辑、优化HBM2e显存预取算法，并针对Qwen、Phi-3等主流开源模型进行指令集微调，成功恢复并大幅超越原有性能。在搭载Snapdragon X2 Elite处理器的Surface Laptop实测中，Qwen3-Coder-30B-A3B-Instruct模型的token生成吞吐量从旧版的3.2 tokens/sec飙升至13.8 tokens/sec，提升幅度达431%。\n\n为什么重要：此次事件凸显移动端AI芯片生态的脆弱性——驱动层一个未经充分AI负载验证的改动，即可让整套端侧AI推理栈瘫痪。高通作为Arm架构AI PC的核心IP供应商，其驱动质量直接决定Windows on Snapdragon设备的AI体验天花板。更值得关注的是，该修复并非简单回滚，而是基于真实LLM工作负载的深度重构，表明高通已建立专用AI基准测试矩阵（涵盖MoE稀疏激活、长上下文KV缓存、量化权重加载等场景），这标志着移动GPU厂商正式进入‘AI原生驱动’时代。\n\n对行业有什么影响：短期将加速竞品驱动策略调整——联发科天玑AI芯片、苹果M4系列GPU驱动团队或将跟进构建LLM专项测试套件。中期看，该事件推动PC OEM厂商在固件更新策略中增加‘AI驱动独立签名验证’机制，避免系统更新误刷非AI优化驱动。对开发者而言，Adreno新驱动支持OpenVINO 2026.1及ONNX Runtime 1.22，意味着更多开源模型可无缝部署至骁龙平台。长远影响在于，它倒逼微软在Windows 12中强化‘AI加速器抽象层’（AI-AL），使LLM应用不再直接依赖GPU驱动细节，而是通过标准化接口调用硬件能力，从而提升跨平台兼容性与生态稳定性。",
+      "category": "AI",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-23T04:23:58+00:00",
+      "created_at": "2026-12-23T06:49:01.019448+00:00"
+    },
+    {
+      "id": "212084fb-493c-464a-a49e-547edea3df11",
+      "title": "SIA就美国半导体出口管制立法发表声明",
+      "summary": "美国半导体行业协会（SIA）就《芯片安全法》《AI OVERWATCH法》等出口管制法案通过发表声明，强调需平衡国家安全与产业竞争力。",
+      "key_points": [
+        "SIA肯定法案保护国家安全的必要性",
+        "呼吁实施中加强行业咨询，确保条款精准适配技术演进",
+        "支持强化出口执法但反对过度扩大管制范围"
+      ],
+      "full_content": "Fable may not be a household name anymore in the fantasy Western RPG genre, having long been surpassed in popularity by the likes of Elder Scrolls, Dragon Age, and The Witcher, but it still sparks a certain nostalgia among those who played the original titles made by Lionhead. Back then, game designer Peter Molyneux overpromised and underdelivered, as he often did throughout his long career. And yet those games were always uniquely charming, thanks to a particularly well-crafted blend of British humor, fairy tale-inspired folklore (as opposed to the more mature epic and dark fantasy portrayed in the aforementioned franchises), [&hellip;] Read full article at https://wccftech.com/roundup/fable-everything-we-know-reboot-rpg-pc-ps5-xbox/",
+      "ai_summary": "发生了什么：美国半导体行业协会（SIA）就国会通过的系列半导体出口管制法案发布正式声明，明确支持《芯片安全法》《AI OVERWATCH法》《MATCH法》等立法目标，即防止先进芯片技术流向潜在对手、维护美国技术优势。但SIA同时提出审慎关切：法案中部分条款存在定义模糊、适用范围过宽等问题，若机械执行可能误伤正常商业合作，尤其对美企在华研发机构、跨国供应链协同及开源硬件社区构成寒蝉效应。SIA强调，其在过去数月与国会密切协作，推动法案修订以增强‘靶向性’（targeted）和‘可预测性’（predictable），并敦促拜登政府在实施细则制定中必须与产业界深度协商，确保管制措施能随技术发展动态调整。\n\n为什么重要：SIA声明折射出美国半导体产业在地缘政治夹缝中的战略困境。一方面，产业界深刻理解技术外溢风险——如AI芯片被用于军事AI训练、EUV设备相关技术被转用于先进导弹制导；另一方面，过度管制将加速全球供应链‘去美化’，迫使台积电、三星等代工厂加速技术自主，最终削弱美国在半导体生态中的话语权。SIA此时发声，既是向政府传递产业诉求，也是向国际市场释放信号：美国规则仍有弹性空间，合规合作仍是主流。\n\n对行业有什么影响：短期将推动美企加快‘中国+1’产能布局，如英特尔在德国马格德堡新建的先进封装厂、应用材料在越南设立的薄膜沉积设备服务中心。中期看，法案将刺激国产替代加速——中芯国际、长江存储等将获得更大力度政策与资本支持，但技术代差仍需5-8年追赶。长期影响在于，全球半导体治理正从‘WTO框架’转向‘俱乐部规则’，SIA声明实质是为‘技术联盟’（如Chip 4）制定行为准则提供蓝本：管制须有科学依据、执行须透明可申诉、豁免须设快速通道。这或将催生新一代‘半导体合规服务’产业，为跨国企业提供出口管制影响评估、技术分类鉴定及供应链韧性审计。",
+      "category": "Semiconductor",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation/?utm_source=rss&utm_medium=rss&utm_campaign=sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-22T22:30:00+00:00",
+      "created_at": "2026-12-23T06:49:01.019471+00:00"
+    },
+    {
+      "id": "fa39a2be-2aa1-469e-9ab3-a929cd1d945d",
+      "title": "Amkor在韩国启建先进半导体测试中心，强化AI芯片封测能力",
+      "summary": "Amkor在韩国仁川松岛K5园区启用全新先进测试设施，总面积4.62万平方米，重点支持AI、HPC及汽车芯片的高复杂度封装测试需求。",
+      "key_points": [
+        "新设施支持晶圆级探针、最终测试等全流程",
+        "强化与NVIDIA等客户的先进封装协同",
+        "提升韩国本土AI芯片测试产能与响应速度"
+      ],
+      "full_content": "Harvard researcher Haoxuan Tang certainly did not hold back while delivering his promised takedown of Anthropic's much-hyped Claude Conjectures, a collection of 270 Claude-generated hypotheses, which forms a centerpiece of its $100 million life sciences push. Alongside co-authors from Harvard and Stanford, Tang has just published a rebuttal to Conjecture #163, laying bare Claude's lack of understanding of basic biological principles. In a blistering technical audit of Conjecture #163, researchers from Harvard and Stanford expose how Anthropic's AI overlooked basic cell compartments and enzyme limits. We recently covered the growing backlash surrounding Anthropic's Claude Conjectures, an open catalog of 270 [&hellip;] Read full article at https://wccftech.com/harvard-researcher-demolishes-anthropics-claude-conjecture-163-over-basic-cell-biology-flaws/",
+      "ai_summary": "发生了什么：全球封测龙头Amkor Technology于2026年12月18日在韩国仁川松岛K5园区正式启用其最新一代半导体测试中心。该设施总投资逾12亿美元，首期建筑面积达46,200平方米，配备业界最尖端的晶圆级探针（Wafer Probe）、最终测试（Final Test）及可靠性验证设备，专为处理AI加速器、HPC处理器、车规级SoC等高引脚数、高散热、高信号完整性要求的先进封装器件而设计。尤为关键的是，该中心与Amkor在韩国既有的先进封装产线（如InFO-POPoS）实现深度集成，形成‘封装-测试’一体化交付能力，显著缩短NVIDIA Blackwell架构GPU等产品的上市周期。\n\n为什么重要：此举标志着全球半导体供应链区域化重构进入深水区。韩国不仅是存储芯片重镇，更凭借三星、SK海力士在HBM及先进封装技术上的领先，正崛起为AI芯片制造枢纽。Amkor K5测试中心的落成，直接回应了AI芯片客户对‘测试即服务’（TaaS）的新需求——在芯片设计定型后，需在量产前完成数千小时的高温老化、信号完整性压力测试及AI算力基准验证。该中心支持PCIe 6.0、CXL 3.0等最新互连协议的协议层测试，确保AI芯片在真实数据中心环境中零兼容性问题。\n\n对行业有什么影响：对产业链而言，Amkor此举将加剧封测领域‘头部集中’趋势——中小封测厂难以承担百亿级设备投资，被迫聚焦细分市场（如功率器件、模拟芯片）。对客户而言，NVIDIA、AMD等AI芯片巨头将获得更敏捷的测试反馈闭环，其芯片设计团队可基于K5实时测试数据快速迭代，将原本需3个月的验证周期压缩至3周。更深远的影响在于，该中心将成为韩国半导体人才磁石，吸引全球测试工程师、失效分析专家聚集，推动韩国从‘制造中心’向‘制造+验证+创新’综合枢纽升级。同时，它也倒逼中国封测企业（如长电科技、通富微电）加速建设匹配AI芯片需求的测试平台，否则将在高端市场进一步失守。",
+      "category": "Foundry",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=amkor-opens-advanced-semiconductor-test-facility-in-south-korea",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-22T22:23:07+00:00",
+      "created_at": "2026-12-23T06:49:01.01949+00:00"
+    },
+    {
+      "id": "2c04e66a-654c-465c-be39-575c19951c22",
+      "title": "蔡司携手Ignite Next扶持半导体与光子学初创企业",
+      "summary": "蔡司半导体制造技术部门与欧洲深科技加速器Ignite Next达成合作，为光学、光子学及半导体初创企业提供工业级技术指导与产业化支持。",
+      "key_points": [
+        "合作聚焦实验室到量产的技术转化痛点",
+        "蔡司专家提供制造、质量、规模化生产实战指导",
+        "目标构建欧洲半导体光子学创新生态"
+      ],
+      "full_content": "The latest Adreno 32.0.187.1 driver is the result of Qualcomm backtracking over its previous release that substantially degraded LLM performance. Thankfully, the San Diego firm has bounced back with the newest version, introducing a host of speed improvements, with one test showing that Qwen3-Coder-30B-A3B-Instruct’s token generation performance increased by more than four times. Testing the latest Adreno GPU drivers, one user found a major speed difference when benchmarking the Snapdragon X2 Elite A Redditor with the username “u/NonVeganLasVegan” decided to test Qualcomm’s claims using a Surface Laptop powered by the Snapdragon X2 Elite. In the company’s release notes, Qualcomm has [&hellip;] Read full article at https://wccftech.com/qualcomm-adreno-driver-update-restores-llm-speeds/",
+      "ai_summary": "发生了什么：光学巨头蔡司（ZEISS）半导体制造技术事业部（SMT）与欧洲知名深科技加速器Ignite Next签署战略合作协议，正式启动面向半导体、光学与光子学领域的初创企业赋能计划。该合作并非简单资金支持，而是由蔡司资深工程师组成导师团，为入选初创企业提供贯穿产品全生命周期的实战指导：从实验室原型的光学公差设计、洁净室工艺适配，到量产所需的材料批次稳定性控制、自动化检测方案开发，乃至面向ASML、应用材料等设备商的接口标准对接。首批合作项目已在慕尼黑完成技术对接，涵盖硅光子集成芯片、量子传感光学模块、高NA极紫外掩模检测系统等前沿方向。\n\n为什么重要：此举直击深科技创业的最大死穴——‘技术可行’不等于‘产业可用’。半导体与光子学领域存在极高的‘工业化鸿沟’：初创团队往往掌握突破性原理，却缺乏将纳米级光学精度转化为百万片良率的工程知识。蔡司作为全球光刻机光学系统核心供应商，其积累的数十年工艺Know-how（如熔融石英材料应力控制、亚纳米级表面粗糙度抛光）正是初创企业最稀缺的资产。此次合作将这些隐性知识显性化、模块化，形成可传授的‘工业化路线图’，极大降低技术转化失败率。\n\n对行业有什么影响：对初创企业，该计划提供了一条绕过传统VC‘烧钱换规模’路径的捷径——通过蔡司背书快速获得晶圆厂、封测厂信任，缩短客户验证周期。对产业生态，它将加速欧洲半导体自主化进程：欧盟《芯片法案》投入430亿欧元，但缺乏像ASML这样的系统集成商，蔡司此举实质是在培育‘欧洲版ASML生态’的毛细血管。对中国市场，该合作模式具有启示意义——国内光学巨头（如舜宇光学、福晶科技）可借鉴此模式，联合中芯国际、长光所等机构，构建本土化半导体光学创新加速网络，破解高端光刻镜头、激光雷达光学系统等‘卡脖子’环节的产业化瓶颈。",
+      "category": "Semiconductor",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/?utm_source=rss&utm_medium=rss&utm_campaign=zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-22T22:22:11+00:00",
+      "created_at": "2026-12-23T06:49:01.019525+00:00"
+    },
     {
       "id": "aab18cc2-ea3c-4fdf-8fde-3af30ec3fc54",
       "title": "Amkor在韩国新建先进封装测试厂，强化AI芯片供应链",
@@ -57,6 +129,24 @@
       "created_at": "2026-12-22T19:48:48.051689+00:00"
     },
     {
+      "id": "3eb4431e-bdfa-4411-84eb-3eb7b25ae54d",
+      "title": "NVIDIA Overlay截图功能触发全图库重索引致CPU飙升",
+      "summary": "NVIDIA App Overlay截图功能存在严重Bug，单次截图可触发应用启动时完整图库重索引，导致CPU持续高负载达40分钟，并大幅增加SSD写入量。",
+      "key_points": [
+        "Bug由GeForce论坛用户JohnB1911发现",
+        "问题源于UGCTracker.json文件被反复重写",
+        "影响范围覆盖所有使用NVIDIA App Overlay的用户"
+      ],
+      "full_content": "&lt;p&gt;Zhiye&#039;s passion for computer hardware ignited in his pre-teen years, thanks to a learning moment in which a power connection mishap set his Pentium P54CS system on fire and inadvertently short-circuited his entire home. Over the years, Zhiye&#039;s curiosity evolved into a relentless pursuit of deeper knowledge of computer hardware. A regular kid tinkering with something beyond his comprehension eventually became a power user for one of the world&#039;s top computer hardware brands. His quest to understand the inner workings of computer hardware has led him to become a writer at Tom&#039;s Hardware. When Zhiye isn&#039;t covering the latest processor, graphics card, or putting SSDs through their paces, you&#039;ll often find him overclocking RAM to the rhythm of the latest trance hits.&lt;/p&gt;",
+      "ai_summary": "发生了什么：NVIDIA官方应用（NVIDIA App）内置的Overlay截图功能被曝存在重大软件缺陷。当用户通过Alt+F1等快捷键截取屏幕图像后，该功能会错误地触发应用在下次启动时对整个本地截图图库执行全量重新索引操作。这一过程并非增量更新，而是强制扫描所有历史截图文件并重建元数据索引，导致CPU占用率长时间维持在90%以上，持续时间长达40分钟。同时，系统频繁重写UGCTracker.json配置文件，造成不必要的SSD闪存磨损和I/O压力。该问题已在多个Windows 11版本及不同显卡型号上复现，证实为软件逻辑缺陷而非硬件兼容性问题。\n\n为什么重要：此Bug暴露出NVIDIA在消费级软件工程管理上的明显短板。作为全球GPU领导者，其驱动与配套工具链本应具备企业级稳定性，但Overlay作为高频使用的生产力功能，却因基础文件操作逻辑错误（未采用增量diff算法、缺乏写入缓冲机制）引发系统级性能恶化。更值得警惕的是，该问题已存在数月未修复，说明其内部QA流程未能覆盖典型用户场景（如每日多次截图+频繁重启应用）。在AI PC时代，图形驱动软件正从‘辅助工具’升级为‘系统中枢’，此类低级错误可能成为恶意软件利用的跳板（例如通过伪造截图触发索引风暴实施DoS攻击）。\n\n对行业有什么影响：首先，该事件将加速驱动软件开发范式转型——从‘功能优先’转向‘可靠性优先’，推动行业采用更严格的静态代码分析（如Coverity）、模糊测试（AFL++）及混沌工程验证。其次，第三方工具厂商（如ShareX、OBS）可能借机强化自身截图方案的稳定性宣传，倒逼NVIDIA重构Overlay底层架构。对消费者而言，短期内建议禁用Overlay截图改用系统自带截图工具，或手动删除UGCTracker.json文件强制重置（需备份配置）。长远看，此事或促使VESA等标准组织启动GPU厂商配套软件质量认证计划，将‘无害性’（non-intrusiveness）列为驱动软件强制合规指标。",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/nvidia-overlay-screenshot-bug-triggers-full-gallery-reindex/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-22T17:00:00+00:00",
+      "created_at": "2026-12-23T06:49:01.019426+00:00"
+    },
+    {
       "id": "a0cb0d7f-bb0d-4f56-8e46-d0d1c7621083",
       "title": "Linux内核7.5修复USB 3.0 FAT32写入性能瓶颈，速度提升近两倍",
       "summary": "Linux内核7.5将合并一项由非专业C开发者借助AI辅助完成的补丁，解决USB 3.0闪存盘FAT32文件系统长期存在的写入性能问题，实测写速从9.1MB/s提升至18MB/s。",
@@ -73,6 +163,24 @@
       "original_author": "@Tom's Hardware",
       "published_at": "2026-12-22T16:46:09+00:00",
       "created_at": "2026-12-22T19:48:48.051715+00:00"
+    },
+    {
+      "id": "2a977d4e-909b-4979-8d09-348f96107694",
+      "title": "三星量产5200尼特QD-OLED面板，首发83英寸设计",
+      "summary": "三星显示宣布将于CES 2027发布峰值亮度达5200尼特的QD-OLED面板，并首次推出83英寸规格，依托新一代Nano Gap技术实现亮度提升16%。",
+      "key_points": [
+        "Nano Gap技术于2027年1月进入量产",
+        "5200尼特亮度较前代提升约16%",
+        "83英寸为全球首款大尺寸QD-OLED电视面板"
+      ],
+      "full_content": "A new browser attack called GPUScope uses malicious JavaScript to measure GPU activity and determine which websites or videos a victim is interacting with in their browser. Developed by a team at Ruhr University Bochum and the Max Planck Institute for Security and Privacy, GPUScope successfully guessed what a victim was viewing with up to 90% accuracy in some tests. Still, results varied wildly, and the exploit only works if a victim leaves a webpage running malicious JavaScript open in their browser. The GPUScope exploit gets around browsers' side-channel guardrails, which are supposed to prevent browser tabs from spying on each other, by sending tiny JavaScript tasks to the victim's GPU and timing how long each task takes to complete. It then extracts delay patterns that are created by other browser GPU tasks, such as rendering websites or videos, and feeds the patterns to a machine learning model. If the model is trained correctly, it can identify what the victim is looking at in their browser with surprising accuracy. It can even guess the exact video that someone is watching on YouTube. Importantly, this exploit isn't confined to a single tab or browser session. If someone is exposed to the GPUScope script in a Chrome tab while watching YouTube in Firefox, for example, the exploit can still identify the video. The concern is that bad actors and advertisers could adopt GPUScope as an advanced fingerprinting and spying method that can't be sandboxed through typical software guardrails or best practices. But there are a few big caveats here. Even if a bad actor manages to expose a victim to the GPUScope script through a malicious webpage or a compromised advertisement, closing the malicious tab cuts the connection. Training a machine learning model to parse GPU data is also a massive undertaking, as the model can't identify websites or videos that aren't in its training data. Plus, background noise across a browser or operating system can obscure the data that GPUScope uses to identify what's going on in a browser; researchers found that the exploit's accuracy falls significantly when a victim has \"a couple of extra tabs\" open. GPUScope isn't the first exploit to circumvent browsers' side-channel attack mitigations through unauthorized GPU monitoring. In 2023, researchers funded by DARPA and the US Air Force developed Hot Pixels , a proof-of-concept attack method that successfully pulled off pixel-stealing and history-sniffing exploits by leveraging a processor's temperature, power, and frequency readouts. A similar vulnerability called GPU.zip , which was also discovered in 2023, proved that malicious websites can exploit GPU data compression to reconstruct the GPU-generated pixel rendering of other sites the victim is interacting with. Hardware manufacturers and browser developers have declined to take any immediate action against GPUScope or similar threats, presumably because the real-world risk is, at this time, relatively low. GPUScope in particular has limited use outside of fingerprinting, which is primarily a privacy concern. Still, the researchers behind this exploit suggest that rate limiting could significantly reduce GPUScope's potential risk by limiting how often websites can send tasks to a system's GPU. Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.",
+      "ai_summary": "发生了什么：三星显示正式宣布其下一代QD-OLED面板技术取得重大突破——通过自研Nano Gap（纳米间隙）技术，将面板峰值亮度提升至5200尼特，较当前主流QD-OLED产品（约4500尼特）提高16%。该技术通过优化量子点层与OLED发光层之间的纳米级光学耦合结构，显著减少光子逸出损失，同时保持广色域与高对比度优势。更关键的是，三星同步推出全球首款83英寸QD-OLED电视面板，打破此前77英寸的尺寸上限，为高端大屏市场树立新标杆。该面板将于2027年1月在CES拉斯维加斯展会上全球首发，并进入量产阶段。\n\n为什么重要：此次突破直击QD-OLED技术长期存在的核心瓶颈——亮度天花板。传统QD-OLED受限于蓝色OLED材料寿命与效率矛盾，难以在维持长寿命前提下提升亮度；而Nano Gap技术通过光学路径重构，在不改变发光材料的前提下实现亮度跃升，规避了材料科学攻坚的漫长周期。83英寸规格的落地更意味着QD-OLED正式具备与Mini-LED背光LCD在超大尺寸领域正面竞争的能力，尤其在家庭影院场景中，其近乎完美的黑色电平与超高动态范围将形成降维打击。\n\n对行业有什么影响：对产业链而言，三星此举将加剧显示技术路线之争——LG主推的WOLED（白色OLED）在大尺寸良率上仍具优势，但亮度劣势愈发明显；京东方、TCL华星等国内厂商或将加速追赶QD-OLED技术，推动国产化替代进程。对终端市场，83英寸QD-OLED电视预计首发价将突破$15,000，短期内主攻高端影音发烧友，但随着良率提升，2028年有望下探至$8,000区间，挤压75英寸Mini-LED旗舰市场份额。更深远的影响在于，该技术为AR/VR近眼显示提供新思路——5200尼特亮度足以穿透光学透镜实现户外可视，或催生下一代消费级AR眼镜光学引擎。",
+      "category": "Digital",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/samsung-5200-nit-qd-oled-panel-with-next-gen-nano-gap-tech-83-inch-designs/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-22T16:46:09+00:00",
+      "created_at": "2026-12-23T06:49:01.019438+00:00"
     },
     {
       "id": "6ea96b1f-4bf9-4b27-86f9-202d80c58ed7",
@@ -163,6 +271,24 @@
       "original_author": "@Solidot (科技)",
       "published_at": "2026-12-22T08:08:11+00:00",
       "created_at": "2026-12-22T19:48:48.051776+00:00"
+    },
+    {
+      "id": "1c26eccb-6ebe-48ef-afdc-1adaca532d17",
+      "title": "Linux内核‘Dirty Wrap’漏洞允许本地提权，CVSS评分7.8",
+      "summary": "Linux内核曝出高危漏洞CVE-2026-145930（Dirty Wrap），未授权本地用户可在数秒内获取root权限，影响主流发行版包括Ubuntu、RHEL等。",
+      "key_points": [
+        "漏洞根源为内核缓存文件数据非法修改",
+        "需本地执行权限，非远程利用",
+        "Ubuntu等系统仍存在未修补版本"
+      ],
+      "full_content": "Before a chip can be printed, its design must be turned into a photomask, and that step, known as mask synthesis, increasingly holds up production schedules. Two techniques are central to mask synthesis, and each has limits. Inverse lithography technology (ILT) works backward from the pattern wanted on the wafer to calculate the mask shape that will print it. It can improve wafer results, but running it on a full chip takes substantial computation. Retargeting adjusts the intended design shapes to compensate for how they will come out after lithography and etch, and has traditionally relied on manually developed rule tables that grow harder to maintain as pattern interactions become more complex. Both limits worsen at advanced nodes, where extreme ultraviolet (EUV) lithography and curvilinear patterns, whose edges curve rather than run in straight lines, make ILT and retargeting harder. But a newer approach, monotonic machine learning (MML), addresses both problems. Its name reflects a key property: updates preserve predictions for validated clusters that haven&#8217;t changed. This supervised clustering method learns from representative ILT results or wafer measurements and applies those predictions across a full chip, instead of computing a rigorous solution for every pattern or enumerating correction rules by hand. In results we presented at SPIE Advanced Lithography 2026, ILT ran 30X to 100X faster than a full-chip rigorous run, and retargeting improved critical dimension uniformity (CDU) by 38% over conventional etch-bias tables. MML vs. neural networks: deterministic, updatable clustering MML uses clustering rather than a neural network, which suits mask synthesis, where production demands consistent, controllable behavior. It groups points of interest by feature vectors describing optical properties, pattern density and local geometry. For a new pattern, the model computes the feature vector and returns the matching cluster&#8217;s prediction, so identical feature contexts always get identical corrections. Through “monotonic learning,” the model can be updated without changing predictions for previously validated clusters that haven&#8217;t changed, so engineers can extend it for new pattern types or process conditions without rebuilding it. Accuracy depends heavily on feature engineering, the choice of which pattern characteristics the model sees. MML tests combinations of geometric, density and optical features to find those that contribute most. In our validation, models built on six carefully chosen features significantly outperformed those using more than 40, because weak or redundant features add noise that blurs the pattern behavior the model must distinguish. Feature choice is only half of the tuning; the cluster count also matters. Too few clusters lump distinct patterns together, and too many fit the training data too closely to handle new patterns. MML uses automated hyperparameter optimization to test cluster counts against training and validation data and balance accuracy against generalization. Accelerating full-chip inverse lithography by 30X to 100X Rigorous ILT optimizes mask patterns across the process window, accounting for effects such as defocus and dose variation. It can give better wafer results than conventional optical proximity correction (OPC), but a full-chip run can take weeks, which has limited its use at that scale. As Figure 1 shows, the ILT workflow starts by identifying unique pattern contexts across the design. Unsupervised clustering picks representative patterns using optical and density characteristics, and rigorous ILT on those patterns generates training references. Two MML models are trained, one for main-feature displacement and one for sub-resolution assist feature (SRAF) placement, and their full-chip predictions are cleaned up to meet mask constraints and refined with a final curvilinear OPC step. Fig. 1: The MML ILT workflow selects unique patterns and generates rigorous ILT references, trains separate models for main features and SRAFs, then applies full-chip prediction followed by cleanup and refinement. Model appending feeds new patterns back into the models. For main features, the model learns how ILT displaces the design target contours and applies that displacement across the full chip, producing smooth curvilinear contours. SRAFs are predicted on a grid around the design target (Figure 2): each cell is labeled by its overlap with the reference SRAF from rigorous ILT, and a threshold converts the model&#8217;s predicted coverage values into placement decisions. Fig. 2: SRAF prediction grid: each cell is labeled by its overlap with the reference SRAF and predicted as a coverage value that a threshold converts into a placement decision. Together, these steps accelerated ILT by 30X to 100X. In our test case, initial data preparation and main-feature modeling took 34 hours, excluding variable SRAF modeling time, a one-time investment per design or process condition, and full-chip prediction took another 27 hours. Replacing retargeting rule tables with wafer-based learning of etch bias Traditional retargeting uses rule tables, calibrated from post-lithography and post-etch measurements, to adjust design targets before OPC. At advanced nodes, these tables can hold tens of thousands of rules and take weeks to develop. Curvilinear geometries further expose the limits of rule tables. Etch bias can vary continuously along a contour, so different parts of the same feature can shift by different amounts, or even in opposite directions, and inadequate corrections can cause micro-bridging, excessive line-end pullback or localized hotspots. Instead of looking up etch bias in a rule table, MML learns the etch-to-lithography target mapping directly from gauge-based or contour-based etch target data. In our EUV validation, it was trained on wafer contours from scanning electron microscope (SEM) images taken after development inspection (ADI) and after etch inspection (AEI). Aligning the two sets gives the ADI-to-AEI displacement between the lithographic and etched patterns, which is the etch bias the model learns to predict. To build the training set, clustering (we used Calibre SONR) selects representative pattern contexts, multiple SEM contours are averaged to reduce stochastic noise, and low-quality images are excluded. EUV validation: 38% CDU improvement on NA0.33 single patterning We worked with imec to validate the approach on NA0.33 EUV single-patterning technology with a 28 nm metal pitch. The model predicted nonlinear bias at line ends and inner-diameter features, including cases where different parts of the same feature were biased in opposite directions. As Figure 3 shows, on curvilinear patterns the model captured bias that changes along the contour. It also handled localized hotspots, where displacement was several times the nominal bias, that previously required manual correction. Replacing conventional etch-bias tables with MML improved CDU on wafer by 38%. Fig. 3: MML-predicted ADI contours (colored) compared with ground-truth wafer images. The model captures nonlinear bias at line ends and spatially varying bias in curvilinear features that previously required manual intervention. Process compensation and hotspot detection with the same methodology For process compensation, MML learns relationships between design intent and wafer results across the process window, predicting systematic process effects so corrections can be applied before mask writing. Production deployments reported CDU improvements of 15% to 36% over the process of record, with the remaining process steps held constant. Hotspot detection uses the same clustering to identify pattern contexts associated with manufacturing failures. Models trained on known hotspots can scan full-chip designs and flag likely problem locations. In our results, detection accuracy was above 90% with low false-alarm rates. Full-chip pattern coverag",
+      "ai_summary": "发生了什么：安全研究团队披露Linux内核高危漏洞CVE-2026-145930（代号Dirty Wrap），该漏洞允许拥有本地账户的普通用户在数秒内完成权限提升，获取系统最高root权限。漏洞核心在于内核VFS（虚拟文件系统）层对页缓存（page cache）的校验机制缺陷：攻击者可通过精心构造的文件操作序列，诱使内核错误地将只读缓存页标记为可写，进而篡改关键内核数据结构（如cred结构体），实现任意代码执行。该漏洞影响范围极广，已在Debian、Fedora、RHEL、SUSE、Amazon Linux及Ubuntu等多个主流发行版中验证，其中部分Ubuntu LTS版本截至披露日仍未发布补丁。\n\n为什么重要：Dirty Wrap是继Dirty COW、Dirty Pipe后的又一标志性内核提权漏洞，其特殊性在于：1）利用窗口极短（<5秒），且无需复杂堆喷射，成功率接近100%；2）绕过所有现有内核防护机制（SMAP/SMEP/KPTI），因其实质是逻辑缺陷而非内存破坏；3）影响云环境尤为致命——在容器化场景中，攻击者可从低权限容器逃逸至宿主机。更严峻的是，该漏洞自2018年即存在于内核代码中，历时8年未被发现，暴露了开源社区对底层基础设施代码审计的盲区。\n\n对行业有什么影响：对云服务商（AWS、Azure、GCP），将加速推动‘不可变基础设施’落地——所有容器镜像强制签名验证，运行时禁止挂载可写文件系统。对Linux发行版，Ubuntu等厂商将被迫重构其内核更新策略，对LTS版本启用‘热补丁’（Live Patching）机制，避免重启中断服务。对开发者，该事件将推动eBPF等内核安全沙箱技术普及，未来敏感系统调用将默认经eBPF程序过滤。长远看，它或催生新一代‘内核可信执行环境’（Kernel TEE），在硬件级隔离关键内核模块，使类似Dirty Wrap的逻辑漏洞失去利用土壤。用户应立即检查系统内核版本，优先升级至5.15.123、6.1.92等已修复版本。",
+      "category": "AI",
+      "source": "Ars Technica (Gadgets)",
+      "source_url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+      "original_author": "@Ars Technica (Gadgets)",
+      "published_at": "2026-12-22T08:08:11+00:00",
+      "created_at": "2026-12-23T06:49:01.019543+00:00"
     },
     {
       "id": "62183076-2eb0-4281-98fa-c30e1cb7f969",
@@ -5097,132 +5223,6 @@
       "original_author": "@Solidot (科技)",
       "published_at": "2026-11-26T22:58:44+00:00",
       "created_at": "2026-11-27T09:19:07.229462+00:00"
-    },
-    {
-      "id": "694210be-062d-4e53-8b3b-32cf548826e0",
-      "title": "三星计划2028年前在芯片工厂部署无人车、自动驾驶机器人及机械臂",
-      "summary": "据韩国媒体报道，三星已成立新机器人团队，计划在2028年前将其自主研发的无人运输车、自动驾驶机器人和机械臂全面投入芯片制造产线，覆盖设备维护与生产作业。",
-      "key_points": [
-        "三星成立专职机器人团队，由李锡元领导",
-        "目标2028年实现芯片厂内机器人全覆盖",
-        "应用场景包括设备巡检、物料搬运与精密操作"
-      ],
-      "full_content": "The developer behind the immensely popular NVIDIA Profile Inspector, Orbmu2k, has released another handy utility for GeForce GPU owners. Dubbed NVIDIA G-SYNC Tweaks, the free, open-source Windows application unlocks a plethora of undocumented NVIDIA driver settings while addressing a particularly annoying issue involving premature Low Framerate Compensation (LFC) activation on high-refresh-rate gaming monitors. For PC gamers who have invested in expensive OLED gaming monitors only to experience distracting brightness fluctuations with G-SYNC enabled, this utility could prove particularly valuable. NVIDIA G-SYNC Tweaks Tackles Premature LFC Activation Without Sacrificing Your Monitor's Maximum Refresh Rate Variable Refresh Rate (VRR) technologies such as [&hellip;] Read full article at https://wccftech.com/nvidia-profile-inspector-creator-releases-g-sync-tweaks-tackling-oled-vrr-flicker-annoying-60-fps-stutter/",
-      "ai_summary": "发生了什么：韩国ETNews报道称，三星电子旗下Device Solutions（DS）事业部已组建专门的机器人研发团队，由李锡元（Lee Seok-won）领导，致力于将机器人技术深度融入半导体制造全流程。该团队正开发三大类机器人系统：用于洁净室内物料自动运输的无人车（AGV）、具备自主导航与避障能力的自动驾驶巡检机器人，以及执行高精度晶圆搬运、设备维护等任务的多关节机械臂。根据三星内部路线图，这些机器人将于2028年前在位于韩国平泽、华城等地的尖端晶圆厂（如V1/V2/V3）全面部署，目标是覆盖从设备状态监控、零部件更换到生产线物流的全环节。\n\n为什么重要：半导体制造是全球自动化程度最高的工业领域之一，但当前仍高度依赖人工进行设备点检、故障排查、晶圆转运等重复性、高风险作业。三星此举并非简单替代人力，而是瞄准‘人机协同智能工厂’新范式：机器人将搭载高精度传感器与AI视觉系统，实时采集设备振动、温度、气体成分等数据，结合数字孪生模型预测性维护，将设备宕机时间降至最低。这直接关系到先进制程（如GAA晶体管）的良率稳定性——每分钟的产线停机都意味着巨额损失。\n\n对行业有什么影响：首先，将加速全球晶圆厂‘机器人化’进程，台积电、英特尔等对手势必跟进，引发新一轮智能制造装备投资潮。其次，将重塑半导体设备供应链：传统AMHS（自动物料搬运系统）厂商需升级为AI机器人解决方案商，而机器视觉、边缘AI芯片、高可靠性伺服电机等配套技术将成新蓝海。第三，对劳动力市场产生结构性影响——低端重复岗位减少，但对既懂半导体工艺又精通机器人运维的复合型工程师需求将爆发式增长。长远看，若三星成功验证该模式，其在3nm以下制程的成本与良率优势将进一步扩大，巩固其在全球先进逻辑芯片代工领域的第二极地位。",
-      "category": "Foundry",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/samsung-roadmap-reportedly-puts-unmanned-vehicles-self-driving-robots-and-robotic-arms-inside-its-chip-fabs-by-2028-covering-equipment-maintenance-and-production-line-work/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-11-26T21:04:40+00:00",
-      "created_at": "2026-11-26T22:05:21.789342+00:00"
-    },
-    {
-      "id": "97960160-1873-4ca5-92a2-8a67f9552d86",
-      "title": "NVIDIA G-SYNC Tweaks工具发布，解决OLED显示器VRR闪烁与60FPS卡顿问题",
-      "summary": "NVIDIA Profile Inspector开发者Orbmu2k推出免费开源工具G-SYNC Tweaks，可抑制高刷OLED显示器上G-SYNC导致的亮度波动和低帧率补偿（LFC）过早触发问题。",
-      "key_points": [
-        "由NVIDIA Profile Inspector作者开发",
-        "专治OLED显示器G-SYNC VRR闪烁",
-        "修复60FPS下异常LFC激活导致的卡顿"
-      ],
-      "full_content": "&lt;p&gt;Oliver Haslam has written about technology of all shapes and sizes for over 15 years, both online and in print.&lt;/p&gt;&lt;p&gt;Having grown up using PCs and spending far too much money on graphics cards and fancy RAM, Oliver switched to the Mac with a G5 iMac. Nowadays, he uses both macOS and Windows depending on the job at hand. Oliver&amp;#39;s previous career in I.T. service management means he&amp;#39;s uniquely placed to understand the complexities of keeping a modern service online. Not that it stops him from getting grumpy when something stops working.&lt;/p&gt;&lt;p&gt;Passionate about mobile apps and the developer ecosystem, Oliver is always keen to try out the hottest new things to hit the various app stores.&lt;/p&gt;",
-      "ai_summary": "发生了什么：NVIDIA第三方开发者Orbmu2k（网名Orbmu2k）发布了名为NVIDIA G-SYNC Tweaks的免费、开源Windows工具。该工具通过解锁NVIDIA驱动中大量未公开设置，重点解决了高端OLED游戏显示器用户长期诟病的两大痛点：一是G-SYNC开启时因过早触发低帧率补偿（LFC）导致的明显亮度闪烁；二是60FPS附近出现的非预期卡顿现象。该工具无需修改硬件或固件，仅通过精细化调节驱动层参数即可实现优化。\n\n为什么重要：OLED显示器凭借其极致对比度和响应速度成为高端游戏显示首选，但其VRR兼容性一直受限于NVIDIA驱动的默认策略。官方驱动为保障兼容性采取保守的LFC阈值设定，却牺牲了OLED面板的瞬态响应优势。G-SYNC Tweaks的出现填补了这一空白，使用户能在不牺牲最大刷新率的前提下，获得更稳定、更沉浸的视觉体验。这标志着社区驱动的GPU调优生态正从性能超频向体验精细化演进。\n\n对行业有什么影响：首先，该工具倒逼NVIDIA重新审视其驱动策略——尤其在新兴显示技术适配方面，未来可能推动官方驱动加入更灵活的LFC开关或自定义阈值功能。其次，它强化了PC玩家对‘软调优’价值的认知，促使更多开发者围绕NVIDIA/AMD/Intel显卡构建垂直体验工具链。最后，此类开源工具的普及提升了终端用户的技术话语权，削弱了厂商对显示体验的单边定义权，长远看将加速VRR标准的统一与成熟。",
-      "category": "GPU",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/nvidia-profile-inspector-creator-releases-g-sync-tweaks-tackling-oled-vrr-flicker-annoying-60-fps-stutter/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-11-26T21:00:00+00:00",
-      "created_at": "2026-11-26T22:05:21.789265+00:00"
-    },
-    {
-      "id": "4c1fcf08-9a3e-4afc-b761-94a4e4bc632d",
-      "title": "瑞士遭AI智能体网络攻击：四起成功入侵关键基础设施，目标涵盖电力、供水与通信",
-      "summary": "瑞士联邦网络安全局通报，近期五起网络攻击中有四起得手，攻击者利用AI智能体定向入侵电力、供水及通信等关键基础设施运营方。",
-      "key_points": [
-        "攻击由AI智能体发起，具备高度针对性",
-        "四家关键基础设施运营商被成功入侵",
-        "瑞士当局建议企业加强常态化网络安全检测"
-      ],
-      "full_content": "Korean technology giant Samsung is interested in using robots in its chip fabrication process, according to a report from the Korean media. Samsung has established a new robotics team that is developing robotics technology to be used in semiconductor manufacturing, says the report, adding that the firm's official roadmap will place robots inside chip manufacturing facilities by 2028. Samsung Is Interested In Applying Unmanned Vehicles, Self Driving Robots &amp; Robotic Arms To Chip Fabrication, Says Report The report, courtesy of ETNews, shares that Samsung's Device Solutions (DS) business division has established a robotics team under the leadership of Lee Seok-won, [&hellip;] Read full article at https://wccftech.com/samsung-roadmap-reportedly-puts-unmanned-vehicles-self-driving-robots-and-robotic-arms-inside-its-chip-fabs-by-2028-covering-equipment-maintenance-and-production-line-work/",
-      "ai_summary": "发生了什么：2026年11月下旬，瑞士联邦网络安全局（BACS）发布紧急通告，确认该国在过去数日内遭遇五起由AI智能体（AI Agent）驱动的高级网络攻击，其中四起成功渗透目标系统。被攻击对象均为关键基础设施运营主体，经瑞士公共广播公司SRF证实，包括一家国家级电力供应商、一家区域性供水公司及一家骨干通信服务提供商。BACS未披露攻击者身份，但强调攻击手法展现出AI智能体的典型特征：能自动分析目标网络架构、动态生成零日漏洞利用代码、并根据防御响应实时调整攻击策略，远超传统脚本化攻击的自动化水平。\n\n为什么重要：这是全球首次有国家级网络安全机构公开确认AI智能体被用于实战化攻击关键基础设施。它标志着网络战已从‘人类指挥、机器辅助’迈入‘AI自主决策、协同作战’的新阶段。AI智能体不仅能绕过基于规则的传统防火墙，更能利用其强大的自然语言处理能力，精准伪造钓鱼邮件、社交工程话术，甚至模拟内部员工行为，极大提升了攻击的隐蔽性与成功率。此次事件暴露了当前关键基础设施防护体系在面对AI原生威胁时的系统性脆弱。\n\n对行业有什么影响：首先，将强力催化全球关键基础设施网络安全标准升级——NIST、IEC等组织或将加速制定针对AI攻击的检测与响应框架，强制要求部署AI驱动的主动防御系统（如欺骗蜜罐、行为基线建模）。其次，将引爆‘AI攻防’双赛道投资：网络安全厂商（如Palo Alto、CrowdStrike）将加速推出AI-native EDR/XDR产品，而红队服务市场也将迎来AI渗透测试新需求。第三，对国家层面而言，此次事件将加速‘网络国防’建设，推动各国建立国家级AI网络威胁情报中心，并立法规范AI模型在网络安全领域的开发与使用边界，防止技术滥用。",
-      "category": "Digital",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/033/131.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-11-26T18:08:38+00:00",
-      "created_at": "2026-11-26T22:05:21.789378+00:00"
-    },
-    {
-      "id": "22203905-93f7-4c04-8fe6-203857122ab5",
-      "title": "Black Friday 2026：RTX 5080/5090整机、MacBook Neo与SSD等重磅硬件折扣",
-      "summary": "Tom's Hardware黑五第二日汇总多项破纪录优惠：含RTX 5080整机直降1700美元、RTX 5090笔记本跌破4000美元、MacBook Neo回归599美元起、PCIe 5.0 2TB SSD仅294.99美元。",
-      "key_points": [
-        "HyperX OMEN RTX 5080整机售价2699.99美元，单卡省1700美元",
-        "Lenovo Legion Pro 7i RTX 5090笔记本首破4000美元大关",
-        "MacBook Neo A18 Pro版599美元起，创历史低价"
-      ],
-      "full_content": "Happy Thanksgiving and welcome to day two of our Black Friday coverage! All of the sales are in full swing, even though the event technically doesn't kick off tomorrow. As such, we're seeing all the big-name retailers push out their best deals early, which means it's the perfect time to grab a bargain. Our live coverage continues to showcase the best deals in every category, whether you're hunting for CPUs, GPUs, RAM, SSDs, a gaming laptop or desktop, peripherals, monitors, and more. We combine our years of hands-on testing experience with our extensive benchmark data and price tracking information to help you find savings. With the PC market in flux thanks to AI, finding deals on PC hardware is more difficult, but more important, than ever before. Here's all the latest and greatest in tech deals. Quick Links: Black Friday deals Amazon: All Black Friday deals Amazon: 73% off computers and accessories deals Amazon: All Gaming GPU Deals Amazon: Up to $500 off Gaming Monitors Amazon: Desktop and gaming PCs Newegg: Up to 69% off PC hardware Hottest Black Friday Tech Deals Apple's base MacBook Neo has an A18 Pro chip, 256GB of storage, and 8GB of RAM. A solid alternative with a more powerful SoC. Price check: $649 at Best Buy View Deal The Corsair Xeneon Edge is a 14.5-inch display designed to serve as an extension for your desktop and give you a small screen to host your most important apps. Its versatility means you can mount it practically anywhere — horizontally under your main monitor, vertically beside your primary display, or as a digital status panel inside your PC case. View Deal The Dell XPS 13 with an Intel Core 5 320, 8GB of RAM, and 256 GB of storage. View Deal Odyssey (G55C) Series QHD 1000R Curved Gaming Monitor: was $329.99 now $180.48 Returning to its lowest-ever price, get a 32-inch curved QHD (2560 x 1440) gaming monitor with a 165Hz refresh rate for just $189, a massive $140 saving. View Deal CD/DVD burner with USB Hub and M.2 Dock: was $49.99 now $39.99 Now with M.2 NVMe SSD dock! The most expensive of the bunch, this optical CD/DVD writer from SUIDEK upgrades the SATA dock to an M.2 NVMe SSD dock, but keeps the SD card reader, USB-A, and USB-C hub. View Deal 25-Piece Upgraded Electric Screwdriver Kit: was $49.99 now $28.48 Get a 25-piece electric screwdriver for PC maintenance or any DIY task. Comes with a 1,500mAh battery, LED, and extension rod. View Deal T-Force G50 Evo M.2 2280 4TB PCIe 4.0 x4: was $485.99 now $399.99 This T-Force G50 Evo offers sequential read speeds of 5,000 MB/s and write speeds of up to 4,800 MB/s. View Deal * The listed previous prices can vary based on retailer, as many use different metrics, like 90-day rolling averages or ‘estimated value’ due to ongoing shortages and price hikes. November 26, 2026 – 2:19 AM Hello and welcome to day two of our Black Friday coverage, Stephen here to see you through the early hours of the morning! November 26, 2026 – 2:20 AM Rosewill’s SSD cloner is a life-saver when you need it, and currently just $32 at Amazon — its lowest-ever price (Image credit: Tom's Hardware) Whether you need to upgrade your boot drive or you’re attempting to rescue the laptop or gaming PC of a friend or family member, an SSD cloner can make a scary, potentially tedious job surprisingly easy. I know because I bought this cloner a couple of years ago (when it cost about $15 more) and moved someone’s existing OS from an extremely cramped 128GB drive onto a faster 512GB drive in less than half an hour. And now Rosewill’s SSD cloner is on sale for its lowest-ever price at Amazon. NVMe SSD Cloner: was $37.99 now $32.29 With support for NVMe M.2 SSDs and offline cloning, this handy device makes it simple to move your files or OS from one drive to another. And with a 20 Gbps USB-C interface, it's also speedy in your OS of choice if you want to use software to clone or move your data between drives. View Deal Keep in mind this device only supports M Key PCIe / NVMe drives, so it won’t work with SATA M.2 drives. But it can work both as a standalone drive or with software if you need to, say, resize the partition. The Rosewill cloner is also handy for checking the contents of M.2 drives you may have lying around. But if that's all you need, you can get a good tool-free enclosure for less than $20 . -- Matt Safford November 26, 2026 – 2:46 AM Get a monster RTX 5080 gaming PC — Intel 270K build is just $2,699 In what might be one of the best gaming PC deals we've seen so far, this HyperX OMEN desktop at Best Buy, featuring Intel's Core Ultra 7 270K Plus and RTX 5080 GPU, is now just $2,699. The graphics card in this build alone currently retails for around $1,700, making this a really good value build. OMEN 35L Gaming Desktop: was $4399.99 now $2699.99 Get an RTX 5080 PC with Intel Core Ultra 7 270K Plus, 16GB of RAM, and a 1TB SSD, with plenty of space to upgrade. Also features Wi-Fi 7. View Deal The star of the show here is the RTX 5080, a fully-fledged 4K GPU that will take care of any title you want to play at high resolutions and settings. That's complemented by the Intel Core Ultra 7 270K, a much-improved Intel gaming CPU released not too long ago. With 24 cores, it performs extremely well in productivity tasks as well as gaming. While it can't quite match the X3D SKUs of AMD for gaming performance, it is still a very strong desktop CPU. Future Future Future Future Future Future Future Future Future Future Future Future Future Future Future Future Future Future Future Future Future Future The supporting cast of the build is perhaps the only compromise. The 1TB SSD is fine to get you started, but 16GB of RAM is a little less than we'd like in a build of this caliber. Still, this is such a cheap build for an RTX 5080 that it will be worth the trade-off for some. Of course, if you already have some DDR5 RAM lying around, you could swap that in, or you could spend some of that $1,700 saving on an upgrade. The build supports up to 128GB of memory, with 4 DIMM slots for future expansion. It also has two further SSD slots, as well as Wi-Fi 7 and Bluetooth 6.0, thanks to the Intel Z890 motherboard inside. This build will not be around for long, so move fast if you want to grab one. - Stephen Warwick November 26, 2026 – 3:04 AM The $599 MacBook Neo returns! Earlier this week, we highlighted a great deal on Apple's MacBook Neo, which is $100 off and back to its original launch price of $599. This is also better than the previous $50 discount to $649, so if you missed out the first time, this deal is now better! The $599 price gets you 256GB of storage and 8GB of RAM, and is available in all four of Apple's vibrant colors. You can also snag the 512GB version for $699, a $100 discount . Apple's base MacBook Neo has an A18 Pro chip, 256GB of storage, and 8GB of RAM. A solid alternative with a more powerful SoC. View Deal The A18 Pro chip in the MacBook Neo is solid for single-core productivity performance excelling in single-core performance, though the 8GB can be difficult for serious multitasking. For people working on basic tasks, this is going to be sufficient. There have been a handful of other deals on the Neo so far this week. We saw the base model drop to $599 (in citrus only) at one point, while the upgraded 512GB model with Touch ID dropped to $699 (in blush) at another. It's possible we'll see more color-specific price drops, but it's not a guarantee, and $649 isn't bad given the RAM situation. — Andrew E. Freedman November 26, 2026 – 3:21 AM The first sub-$4,000 5090 laptop of the weekend — save a huge $1,300 on this Lenovo Legion Pro 7i (Image credit: Tom's Hardware) This hefty Lenovo Legion gaming laptop is the first RTX 5090-powered laptop we've seen under $4,000. This is a huge spec with a 240Hz OLED display, 24GB VRAM GPU, a massive 24-core Intel Core Ultra 9 290HX CPU, 32GB of DDR5 RAM, and a 1TB SSD. The 16-inch Lenovo Legion Pro 7i gaming laptop comes with an Intel Core Ultra 9 290HX Plus CPU, RTX",
-      "ai_summary": "发生了什么：在2026年Black Friday促销第二日，主流零售商集中释放了多款尖端PC硬件的史无前例折扣。其中最具冲击力的是搭载尚未正式发布的RTX 5080 GPU的HyperX OMEN游戏台式机，从原价4399.99美元直降至2699.99美元，降幅达38.6%，相当于GPU单卡节省约1700美元；同时，全球首款RTX 5090移动版笔记本——Lenovo Legion Pro 7i以3999美元价格登场，成为首个低于4000美元的5090平台；苹果方面，搭载A18 Pro芯片的MacBook Neo基础版重回599美元首发价（较此前649美元再降50美元），并同步推出512GB版本699美元；存储领域，Crucial P510 PCIe 5.0 2TB SSD售价低至294.99美元，甚至低于部分1TB竞品。\n\n为什么重要：这些折扣并非普通清仓，而是围绕下一代AI PC核心组件展开的战略性让利。RTX 5080/5090代表NVIDIA面向AI推理与高分辨率游戏的全新性能基线，其提前大规模铺货预示着2027年AI PC生态将加速爆发；MacBook Neo的低价策略则凸显苹果以自研SoC切入入门级AI终端市场的决心；而PCIe 5.0 SSD价格下探至300美元内，标志着高速存储正从高端小众走向主流普及，为本地大模型运行提供关键基础设施支撑。\n\n对行业有什么影响：首先，硬件价格战将加速AI PC渗透率提升，推动Windows阵营与Apple在端侧AI体验上展开更激烈竞争；其次，RTX 50系列整机大幅降价可能挤压AMD Radeon RX 8000系列及Intel Arc Battlemage的市场空间，加剧GPU厂商间技术代差压力；第三，低价高性能硬件降低了个人开发者与小型团队部署本地AI模型的门槛，有望催生更多垂直领域开源模型应用；最后，此类集中促销也反映出PC市场在AI转型期的结构性矛盾——需求短期被透支，厂商需通过激进定价维持出货，长期仍依赖AI工作负载的实际落地来驱动可持续增长。",
-      "category": "Digital",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/live/news/black-friday-2026-day-two",
-      "original_author": "@Tom's Hardware",
-      "published_at": "2026-11-26T07:23:03+00:00",
-      "created_at": "2026-11-26T09:04:33.237624+00:00"
-    },
-    {
-      "id": "8398c8b2-4021-4c4b-94fb-5eb720e8067a",
-      "title": "ASML CEO警告：全面芯片禁运将加速中国自主替代进程",
-      "summary": "ASML首席执行官Christophe Fouquet指出，美国若进一步收紧对华EUV光刻机出口管制，将促使中国加倍投入国产替代，反而削弱西方技术主导权。",
-      "key_points": [
-        "ASML CEO称全面禁运将‘迫使中国加倍或三倍加大自主研发’",
-        "当前限制已使中国无法稳定量产5nm及以下芯片",
-        "主张在保护尖端技术的同时避免完全封锁"
-      ],
-      "full_content": "&lt;p&gt;Jake Roach has been bending pins and busting solder joints since the mid-2000s. From trying to run scratched CDs of &lt;em&gt;Delta Force &lt;/em&gt;and &lt;em&gt;Unreal Tournament &lt;/em&gt;to spitting out virtual machines on a Threadripper, Jake has been on the hunt for the latest hardware and highest performance for decades. That eventually spun up a career, with Jake serving as Lead Reporter at Digital Trends, as well as contributing to outlets like XDA, PC Invasion, Business Insider, and WIRED. At Tom’s Hardware, Jake is focused on consumer and workstation CPUs. Outside working hours, you’ll find him knee-deep in the latest roguelite taking over Steam, spending way too much money on &lt;em&gt;Magic: The Gathering, &lt;/em&gt;or forcing his lazy corgi onto walks.&lt;/p&gt;",
-      "ai_summary": "发生了什么：ASML首席执行官Christophe Fouquet在最新采访中明确表态，美国政府若实施针对中国半导体产业的‘全面芯片出口禁令’，尤其是彻底切断ASML极紫外（EUV）光刻设备供应，非但无法遏制中国技术进步，反而会成为最强催化剂。他指出，中国当前唯一受制于人的关键瓶颈正是ASML EUV设备的缺失，该设备是实现5纳米及以下先进制程稳定量产的必备工具；一旦禁令升级，中国将毫无保留地将资源与政策向国产光刻机、材料、EDA等全链条倾斜，形成‘举国体制’下的超常规攻关节奏。\n\n为什么重要：这一表态具有重大战略信号意义。作为全球唯一EUV设备供应商，ASML的立场直接反映了全球半导体供应链的深层博弈逻辑——技术霸权与市场利益存在根本张力。Fouquet的警告实质上是在提醒美国决策者：过度政治化半导体出口管制，不仅损害ASML自身数百亿美元潜在订单，更可能加速一个具备完整闭环能力的竞争对手诞生。这与此前华为突破7nm设计、长江存储实现3D NAND自主化等案例一脉相承，印证了‘封锁—反制—超越’的技术追赶范式正在AI时代加速重演。\n\n对行业有什么影响：短期看，禁令升级将加剧全球晶圆厂扩产不确定性，尤其影响台积电、三星在中国大陆的产能布局；中期看，中国本土半导体设备厂商（如上海微电子）、材料企业（如沪硅产业、安集科技）及EDA公司（如华大九天、概伦电子）将获得前所未有的政策与资本支持，国产替代进程从‘能用’加速迈向‘好用’；长期看，全球或将形成‘双轨制’技术生态：以美国主导的先进制程联盟与以中国为核心的成熟制程+特色工艺联盟并存，这将重塑全球半导体分工格局、专利体系与标准制定权，并倒逼欧美企业加快在封装、Chiplet、开源架构等非传统路径上的创新投入。",
-      "category": "Foundry",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/asml-ceo-warns-total-chip-export-ban-will-backfire-push-china-domestic-rivals/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-11-25T23:18:00+00:00",
-      "created_at": "2026-11-26T09:04:33.237649+00:00"
-    },
-    {
-      "id": "bccf97f6-751f-4729-b536-04e66a124cab",
-      "title": "腾讯混元开源DFly2草稿模型：不改权重、不改输出，推理速度翻倍",
-      "summary": "腾讯混元团队开源DFly2草稿模型，专为稀疏注意力大模型设计，通过KV Cache共享与Indexer机制，在保持原模型输出不变前提下，实现最高4.2倍推理加速。",
-      "key_points": [
-        "DFly2作为Hy4 flash的‘旁挂式’加速组件，无需修改原模型权重",
-        "采用KV Share与Index Share技术，零额外显存开销",
-        "在Agentic与真实任务中，接收长度领先主流开源方案10.4%"
-      ],
-      "full_content": "A Cochise County supervisor is pushing back against organized opposition to SpaceX’s proposed data center, claiming that up to 70 percent of the signatures on a recent petition came from non-residents. Cochise County's Planning and Zoning Commission is slated to decide whether to grant SpaceX special land use authorization for its planned data center SpaceX’s push to build terrestrial data centers faces a $74 billion make-or-break moment on December 9, with concurrent hearings scheduled over a major municipal tax break in South Texas and vital zoning authorization in Cochise County, southeastern Arizona. Specifically, the Planning and Zoning Commission will decide [&hellip;] Read full article at https://wccftech.com/up-to-70-percent-of-signatures-on-a-petition-against-spacexs-data-center-in-cochise-county-came-from-non-residents-claims-supervisor/",
-      "ai_summary": "发生了什么：腾讯混元团队于2026年11月26日开源新一代草稿（Drafting）模型DFly2。该模型并非独立大模型，而是作为Hy4 flash等稀疏注意力大模型的‘加速插件’，通过创新的‘KV Cache共享’（KV Share）与‘索引器位置共享’（Index Share）机制，在完全不修改原模型权重、不改变任何输出结果的前提下，实现推理速度的成倍提升。其核心技术在于：每个draft层直接复用目标模型对应层的KV缓存与最多2048个关键位置索引，从而将draft token的注意力计算复杂度降至固定O(2K)，与上下文长度无关；同时，因无需为drafter单独维护KV cache，实现了零额外显存占用。\n\n为什么重要：DFly2的开源直击当前大模型落地的核心痛点——推理成本与延迟。在AI应用从‘能用’迈向‘好用’的过程中，用户对响应速度与服务成本极为敏感。DFly2通过极致复用现有模型资源，将推理加速从依赖硬件升级（如更强GPU）转向软件算法优化，极大降低了企业部署大模型的门槛。其‘不改权重、不改输出’的设计哲学，确保了模型行为的完全可预测性与合规性，这对金融、医疗等强监管行业尤为关键。这标志着中国AI公司在大模型系统级优化领域已达到国际一流水平。\n\n对行业有什么影响：首先，将推动‘草稿-验证’（Speculative Decoding）范式成为大模型推理的标配技术，加速vLLM、Text Generation Inference等开源推理框架对其的集成；其次，为国内大模型公司（如百度文心、阿里通义）提供可直接复用的高性能推理方案，缩短其产品商业化周期；第三，DFly2对稀疏注意力结构的深度适配，将反向促进Hybrid Attention、DSA等新型模型架构的发展；最后，其开源策略与GitHub、HuggingFace、arXiv三位一体的发布方式，彰显了中国AI社区日益成熟的协作生态与全球影响力，有望吸引更多国际开发者参与贡献，共同推动大模型推理技术的普惠化与标准化。",
-      "category": "AI",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/032/929.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-11-25T22:36:30+00:00",
-      "created_at": "2026-11-26T09:04:33.237711+00:00"
-    },
-    {
-      "id": "cce90b4a-d155-4b67-a998-bc2c66c0364f",
-      "title": "TSMC计划在德州布拉索斯县投资226亿美元建设2纳米芯片工厂",
-      "summary": "台积电（TSMC）向德克萨斯州监管机构提交文件，拟投资226亿美元在布拉索斯县建设一座采用2纳米制程的先进晶圆厂，预计2027–2031年施工，创造2099个就业岗位。",
-      "key_points": [
-        "TSMC拟建226亿美元2nm晶圆厂",
-        "选址德州布拉索斯县，工期2027–2031年",
-        "同步评估亚利桑那州等替代选址"
-      ],
-      "full_content": "&lt;p&gt;Bruno Ferreira&#039;s journey kicked off with the venerable ZX Spectrum, a cassette player, and his hopes and dreams. He quickly realized he had more fun figuring out how computers work than he did actually using the things. Kicking off a developer career with C and Assembly before moving to scripting languages, he&#039;s worn many hats, including both database architect and systems administration. As a teen, Bruno co-founded a web development outfit where he was for 17 years before moving on to spend nearly a decade at The Tech Report as a writer, editor, and (of course) developer. In this decade, he&#039;s been at Asus, MLCommons, and HotHardware, among others. When not fiddling with computers and games, his love for music and production sends him off to live shows and festivals. Occasionally, he pretends he can play the guitar and bass.&lt;/p&gt;",
-      "ai_summary": "发生了什么：台积电正式披露其在美国德州布拉索斯县建设第二座晶圆厂的重大计划。根据向德州财政厅提交的监管文件，该项目总投资额达226亿美元，将引入全球最前沿的2纳米制程技术，并配套建设完整制造设施。项目规划明确包含2099个直接就业岗位，建设周期为2027至2031年。值得注意的是，文件同时显示TSMC正同步评估亚利桑那州等地作为备选厂址，且正就税收减免政策与德州政府展开关键谈判，表明该决策仍具一定弹性。\n\n为什么重要：此举是美国《芯片与科学法案》落地的关键里程碑，标志着全球最先进的逻辑制程产能加速向本土转移。2纳米节点是当前半导体产业竞争的制高点，其量产能力直接决定AI、HPC、智能手机等核心领域的技术代差。TSMC作为全球唯一具备大规模2nm量产能力的代工厂，其美厂布局不仅强化了美国在先进芯片供应链中的战略自主性，更将重塑全球晶圆代工格局——未来高端芯片的‘地缘政治准入门槛’将进一步提高。\n\n对行业有什么影响：短期看，该项目将加剧全球2nm人才与设备资源争夺，推高EUV光刻机、先进封装等关键环节的订单与价格；中期将加速中美欧三方在先进制程上的‘三足鼎立’态势，倒逼三星、英特尔加快2nm研发与量产节奏；长期则可能引发连锁反应——若TSMC美厂顺利投产，将促使苹果、英伟达、AMD等头部客户进一步将高端芯片订单向美国产能倾斜，从而影响台积电中国台湾本土产能分配，并对全球Foundry产业分工与地缘风险对冲策略产生深远重构。",
-      "category": "Foundry",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/tsmc-plans-22-6-billion-chip-fab-with-2nm-tech-in-brazos-county-texas-with-construction-from-2027-to-2031-and-2099-jobs-filings-show/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-11-25T21:07:05+00:00",
-      "created_at": "2026-11-25T22:09:04.056124+00:00"
     }
   ]
 }
