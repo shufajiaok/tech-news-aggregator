@@ -1,7 +1,79 @@
 {
-  "updated_at": "2026-12-23T19:28:30.764804+00:00",
+  "updated_at": "2026-12-24T06:58:11.496767+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "34c4c7ef-ddf6-4bb8-8f79-872d442b4195",
+      "title": "卡西欧因Yotpo数据泄露致135万客户信息外泄，涉姓名邮箱电话",
+      "summary": "受以色列电商营销平台Yotpo遭黑客入侵波及，卡西欧确认其美、英、日官网客户数据存在泄露风险，潜在影响记录达135万条。",
+      "key_points": [
+        "泄露源于第三方服务商Yotpo系统被攻破，卡西欧自身系统未遭入侵",
+        "受影响字段包括客户姓名、电子邮箱及电话号码",
+        "卡西欧已暂停评论与营销功能，并向日本个保委报告"
+      ],
+      "full_content": "Buying a second-hand graphics card is always accompanied by a truckload of risks, but one buyer says that he witnessed a “1 in a million thing” when he purchased an MSI VENTUS GTX 1650 sporting 4GB of VRAM. While the responsible act is always to perform a repaste, the new owner found that the graphics card was using double-sided tape as thermal pads for the VRAM. Either the original owner employed his ingenuity when he followed this approach, or this is complete madness. Double-sided tape would likely cook the VRAM over time; even low-quality thermal pads are considered a significantly [&hellip;] Read full article at https://wccftech.com/double-sided-tape-used-as-thermal-pads-msi-gtx-1650/",
+      "ai_summary": "发生了什么：2026年12月22日，日本卡西欧公司发布公告，确认因第三方服务商Yotpo（以色列电商营销平台）于12月10日遭遇黑客攻击，导致使用其服务的多家企业客户数据外泄。卡西欧美国、英国及日本线上商店通过Yotpo收集的客户信息存在泄露风险，潜在受影响记录达1,350,867条。泄露字段包括客户姓名、电子邮箱地址及电话号码，但卡西欧强调其支付系统、密码及身份证号等敏感信息未存储于Yotpo，因此未受影响。事件还波及Barnes & Noble、宜家、Kmart等国际品牌。\n\n为什么重要：此次事件是典型的‘供应链攻击’（Supply Chain Attack）案例，凸显了数字化时代第三方风险管理的极端重要性。Yotpo作为提供忠诚度计划、商品评论等核心功能的SaaS服务商，其安全漏洞可瞬间穿透至下游数十家品牌企业的客户数据库。卡西欧的快速响应（24小时内公告、暂停相关功能、主动上报监管机构）为跨国企业危机公关树立了合规范本，尤其在日本《个人信息保护法》（APPI）日趋严格的背景下，及时披露已成为法律强制义务而非道德选择。\n\n对行业有什么影响：事件将加速推动全球企业重构供应商安全准入机制，未来或强制要求SaaS供应商提供SOC 2 Type II审计报告、渗透测试结果及实时威胁情报共享。对消费者而言，此次泄露可能引发新一轮钓鱼邮件与精准诈骗潮，提醒公众需启用双重验证、定期更换密码并警惕来源不明的‘账户异常’通知。长远看，它将催化隐私增强技术（PETs）如联邦学习、同态加密在营销科技（MarTech）领域的落地——让数据价值流动，而不让原始数据离开企业边界。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/046/821.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-23T22:05:56+00:00",
+      "created_at": "2026-12-24T06:57:57.029037+00:00"
+    },
+    {
+      "id": "401ce755-49b6-4d0b-9dc3-864f57503a5c",
+      "title": "支付宝开通OPPO NFC交通卡，北京厦门郑州三地率先支持",
+      "summary": "支付宝与OPPO合作上线NFC交通卡服务，北京支持免预充先乘车，厦门郑州支持随用随充，三地均提供专属折扣与蚂蚁森林能量。",
+      "key_points": [
+        "北京OPPO用户可享信用额度乘车，免开卡费与预充值",
+        "厦门公交5折/8折、地铁BRT9折，郑州公交8折/地铁95折",
+        "标志着安卓阵营NFC交通生态进一步完善"
+      ],
+      "full_content": "Fans of BioWare-style games will be happy to learn what Saber Interactive CEO Matthew Karch told Game File in an interview conducted after the re-reveal of Star Wars: Knights of the Old Republic remake at The Game Awards 2026. In the paywalled article, Karch made it clear, in no uncertain terms, that Saber is potentially interested in remaking Star Wars: Knights of the Old Republic II: The Sith Lords as well. It would be a very, very logical next move for us, given the time, the energy, the effort, and the expense of doing the first one. I would consider [&hellip;] Read full article at https://wccftech.com/saber-ceo-kotor-2-remake-likely-mass-effect-maybe/",
+      "ai_summary": "发生了什么：2026年12月24日，支付宝官微宣布OPPO手机用户正式开通NFC交通卡服务，首批覆盖北京、厦门、郑州三地。北京用户可享受‘免预充、先乘车、后付费’的信用出行模式，最高35元信用额度，并同步领取蚂蚁森林能量；厦门与郑州用户则采用‘随用随充’模式，开卡即充，余额不足时自动扣款。三地均提供差异化优惠：北京享有京津冀互通折扣；厦门公交低至5折、地铁BRT9折；郑州公交8折、地铁95折，且全国交通联合卡通用。\n\n为什么重要：此次合作是安卓阵营在NFC移动支付领域的重要突破。此前，华为、小米、vivo等厂商已与支付宝/微信深度整合交通卡，而OPPO长期依赖自有钱包生态。此次接入标志着OPPO放弃封闭策略，拥抱开放标准，也反映出支付宝在‘超级App’战略下持续扩大硬件兼容边界的决心。对用户而言，它终结了‘换手机即换交通卡’的痛点，真正实现‘一机通行’的跨品牌体验。\n\n对行业有什么影响：短期将刺激其他安卓厂商加速跟进，预计2027年上半年将有更多品牌加入支付宝NFC交通卡联盟。中长期看，该服务为‘城市数字身份’奠定基础——交通卡数据可与健康码、社保、政务等服务打通，构建统一市民服务平台。同时，它也倒逼运营商与银联优化NFC底层协议栈，解决部分OPPO机型存在的读卡距离短、唤醒延迟高等历史问题。值得注意的是，苹果iPhone仍受限于iOS系统限制，无法在支付宝内开通交通卡，这使得安卓阵营在智慧出行赛道获得阶段性领先优势。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/046/820.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-23T22:00:00+00:00",
+      "created_at": "2026-12-24T06:57:57.029042+00:00"
+    },
+    {
+      "id": "a50722e3-6962-4300-a526-5cdbef8c0637",
+      "title": "AMD发布Ryzen AI 500 'Medusa Point'笔记本，华硕Zenbook S16首发",
+      "summary": "全球首款搭载AMD Ryzen AI 500系列'Medusa Point'处理器的笔记本——华硕Zenbook S16 2027款已在阿塞拜疆电商平台Eratech上架，标志着AMD新一代AI PC芯片正式进入消费市场。",
+      "key_points": [
+        "首款Ryzen AI 500笔记本为华硕Zenbook S16 2027款",
+        "采用全新'Medusa Point'架构，面向AI PC场景优化",
+        "预计将在CES 2027大规模发布，HP、Gigabyte等厂商已预告新品"
+      ],
+      "full_content": "&lt;p&gt;Stewart has loved PCs since he was a child dabbling with BASIC on a ZX Spectrum 48K and still gets far too excited about building and playing on PCs now. He loves to tune and overclock his computers to smooth and stable clocks and run his favorite games and applications on the best settings without compromising quality and framerates. &lt;/p&gt;&lt;p&gt;A firm believer in “Bang for the buck,” Stewart likes to research the best prices and locate the best coupon codes for computers, components and peripherals. Stewart also needs a spare room to house all his old PC parts and peripherals and maybe needs an intervention to stop him from buying more headphones, mice, and keyboards.&lt;/p&gt;",
+      "ai_summary": "发生了什么：AMD首款基于'Medusa Point'架构的Ryzen AI 500系列移动处理器已投入商用，首台搭载该芯片的笔记本电脑——华硕Zenbook S16 2027款，已在阿塞拜疆零售商Eratech平台完成线上 listing。该芯片是AMD继Ryzen AI 300（Strix Point）后推出的第二代AI PC SoC，集成更强NPU（预计达50+ TOPS）、升级RDNA 3.5 GPU及Zen 5 CPU核心，专为本地大模型推理、实时AI视频增强、语音助手等端侧AI任务设计。\n\n为什么重要：Ryzen AI 500的落地标志着AI PC从概念验证全面迈入量产阶段。在微软Copilot+ PC生态加速普及、Windows 11 AI功能深度整合的背景下，AMD通过高能效比的异构计算架构，为OEM厂商提供了Intel Core Ultra和Qualcomm Snapdragon X Elite之外的关键替代方案，有助于打破AI PC硬件生态单一依赖局面。其首发选择Zenbook S16这一高端轻薄本，也凸显AMD对AI性能与移动性平衡的战略定位。\n\n对行业有什么影响：短期看，将加剧2027年AI笔记本市场竞争，推动NPU算力门槛从40 TOPS向50+ TOPS跃升；中长期看，'Medusa Point'的量产将加速Windows生态AI应用的原生适配，倒逼开发者优化本地推理框架（如DirectML、ONNX Runtime）。同时，其与台积电先进封装（如CoWoS-L Lite）的协同，也将影响AI芯片供应链格局。值得注意的是，该芯片尚未公布具体型号命名与详细规格，后续需关注CES 2027官方发布信息。",
+      "category": "CPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/first-amd-medusa-point-ryzen-ai-500-laptop-listed-online-asus-zenbook-s16-2027/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-23T21:36:57+00:00",
+      "created_at": "2026-12-24T06:57:57.028984+00:00"
+    },
+    {
+      "id": "6b01f9b5-691c-415d-83d4-d62e2dc48be7",
+      "title": "NVIDIA驱动程序被曝严重写入异常：单次截图触发数万次文件重写",
+      "summary": "Tom's Hardware披露，NVIDIA App软件存在严重I/O缺陷，单次截图操作可导致一个5.3MB配置文件被重写超3万次，七周内累计产生近7TB覆盖写入，严重损耗SSD寿命并拖慢系统响应。",
+      "key_points": [
+        "NVIDIA App单次截图触发5.3MB文件重写3万次",
+        "七周内日志显示叠加层写入量达6.9TB",
+        "问题源于Overlay服务高频轮询与非原子写入机制"
+      ],
+      "full_content": "&lt;p&gt;Zhiye&#039;s passion for computer hardware ignited in his pre-teen years, thanks to a learning moment in which a power connection mishap set his Pentium P54CS system on fire and inadvertently short-circuited his entire home. Over the years, Zhiye&#039;s curiosity evolved into a relentless pursuit of deeper knowledge of computer hardware. A regular kid tinkering with something beyond his comprehension eventually became a power user for one of the world&#039;s top computer hardware brands. His quest to understand the inner workings of computer hardware has led him to become a writer at Tom&#039;s Hardware. When Zhiye isn&#039;t covering the latest processor, graphics card, or putting SSDs through their paces, you&#039;ll often find him overclocking RAM to the rhythm of the latest trance hits.&lt;/p&gt;",
+      "ai_summary": "发生了什么：Tom's Hardware技术测试发现，NVIDIA最新版驱动配套软件NVIDIA App（含GeForce Experience组件）存在严重的底层I/O设计缺陷。当用户执行一次截图操作（Alt+F1）时，其Overlay服务会反复打开、修改并重写一个约5.3MB的JSON配置文件，单次操作即触发超过30,000次磁盘写入。实测数据显示，在连续使用七周后，Windows事件日志记录的Overlay相关写入总量高达6.9TB，远超常规用户行为预期。\n\n为什么重要：该问题不仅暴露了NVIDIA在桌面端软件工程实践中的重大疏漏，更触及AI时代PC用户体验的核心痛点——后台服务的资源洁癖。在SSD已成为主流存储的今天，如此高频的随机小文件写入会显著加速NAND闪存磨损，缩短固态硬盘寿命，并引发系统卡顿、温度升高与电池续航下降。尤其对创作者、游戏玩家等重度用户，该缺陷可能造成不可逆的硬件损耗与工作流中断。\n\n对行业有什么影响：此事或将推动显卡厂商重新审视驱动套件的软件质量管控体系，未来或引入类似Linux内核的writeback throttling机制或SQLite WAL模式来规避高频小文件写入。同时，它也为操作系统层面的I/O审计工具（如Windows Performance Analyzer）提供了典型用例，有望促进微软在Windows 12中强化对第三方驱动服务的资源使用监管。长远看，这起事件警示整个硬件生态：AI驱动的‘智能’功能若缺乏严谨的工程约束，反而会成为系统稳定性的最大威胁。",
+      "category": "GPU",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/pc-components/gpu-drivers/nvidia-app-reportedly-rewrites-one-5-3mb-file-about-30-000-times-after-a-single-screenshot-windows-logged-nearly-7-terabytes-of-overlay-writes-in-seven-weeks",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-23T20:00:00+00:00",
+      "created_at": "2026-12-24T06:57:57.029006+00:00"
+    },
     {
       "id": "0447987f-675b-434f-a2d4-bda51f35c4d3",
       "title": "索尼PS5越狱工具ElNino发布，支持最新14.23固件",
@@ -21,6 +93,24 @@
       "created_at": "2026-12-23T19:28:19.869795+00:00"
     },
     {
+      "id": "0fce3f60-42ab-49dc-830f-63506bc803f3",
+      "title": "AI语言风格已渗透人类口语：ChatGPT热词‘delve’在播客中爆发后又衰退",
+      "summary": "马普研究所研究发现，ChatGPT早期高频词如‘delve’‘boast’在2022年11月后播客中使用激增，但随AI模型迭代，2024年起该词使用率大幅回落，印证AI与人类语言的双向塑造。",
+      "key_points": [
+        "delve等AI标志性词汇在人类播客中出现‘爆发—峰值—衰退’三阶段",
+        "AI模型会随人类反馈调整用词，形成语言潮流的闭环反馈",
+        "证明语言演化正从单向传播转向人机共生"
+      ],
+      "full_content": "A new set of GCC optimizations could help ancient AMD CPUs to carry out certain workloads more efficiently. New GCC Compiler Patches Target AMD's Older Bulldozer, Piledriver, and Excavator Chips for Improving Performance Drastically in Select Workloads AMD's ancient CPUs could receive a drastic performance boost in select workloads, thanks to a new set of compiler optimizations proposed for GCC. The patches were submitted by developer Laurent Wandreback to the GCC development mailing list on December 23, 2026. These changes target AMD's older Family 15h architectures, which include Bulldozer, Piledriver, and Excavator families. Instead of introducing new CPU instructions, these [&hellip;] Read full article at https://wccftech.com/amd-piledriver-cpus-like-the-fx-8370e-gain-up-to-6-5x-in-specific-tests-with-proposed-gcc-patches/",
+      "ai_summary": "发生了什么：德国马普人类发展研究所开展一项开创性语言学研究，分析了过去十年、总时长73.7万小时的播客语料库，追踪ChatGPT早期版本（2022年末发布）高频使用的词汇（如delve、boast、showcase、meticulous）在人类自然口语中的传播轨迹。结果显示，自2022年11月28日ChatGPT上线后，这些词汇在播客中的使用频率出现断崖式增长，峰值出现在2023年中；但自2024年起，随着OpenAI等公司主动降低‘delve’等词的生成权重，该词在人类口语中使用率同步大幅下滑，形成清晰的‘爆发—峰值—衰退’曲线。\n\n为什么重要：该研究首次以实证方式证实，AI生成语言已不再是单向输出，而是深度参与人类语言生态的动态演化。它打破了‘AI模仿人类’的传统认知，揭示出一种‘人机共塑’（Human-AI Co-shaping）新范式：AI模型从海量人类文本中学习，其输出又反向影响人类表达习惯，而人类对AI表达的反馈（如用户投诉、平台调优）又驱动模型迭代，最终形成闭环。这种双向塑造正在重塑专业写作、教育表达乃至日常沟通的语义边界。\n\n对行业有什么影响：对NLP研究者而言，这要求模型评估指标从静态‘BLEU分数’转向动态‘社会语言学影响指数’；对内容平台（如Spotify、喜马拉雅）而言，需开发‘AI语言污染检测’工具，为听众标注内容是否受AI风格显著影响；对教育界而言，‘如何保持人类表达独特性’将成为数字素养新课题。更深远的是，它警示我们：当语言作为思维载体被AI悄然重塑时，人类认知的自主性正面临前所未有的隐性挑战——而这，或许比任何技术奇点都更值得警惕。",
+      "category": "AI",
+      "source": "Solidot (科技)",
+      "source_url": "https://www.solidot.org/story?sid=86242",
+      "original_author": "@Solidot (科技)",
+      "published_at": "2026-12-23T18:33:37+00:00",
+      "created_at": "2026-12-24T06:57:57.029047+00:00"
+    },
+    {
       "id": "681f7a8a-0ddf-42e9-9cce-7308d1fffe1f",
       "title": "PewDiePie开源AI代理Odysseus曝严重提示注入漏洞",
       "summary": "安全公司Endor Labs发现PewDiePie开发的AI代理Odysseus存在高危提示注入漏洞，攻击者可通过RSS订阅、日历邀请和用户笔记执行恶意指令，目前仅dev版1.0.4-s1修复，稳定版尚未发布。",
@@ -37,6 +127,42 @@
       "original_author": "@Tom's Hardware",
       "published_at": "2026-12-23T17:40:00+00:00",
       "created_at": "2026-12-23T19:28:19.869737+00:00"
+    },
+    {
+      "id": "8aa558f3-9d99-42a7-b7e2-0562e3eb8bc1",
+      "title": "Qnity斥资3800万美元收购台湾新竹园区，加码AI芯片与先进封装产能",
+      "summary": "半导体综合服务商Qnity宣布以3800万美元收购台湾新竹科学园区一处现成厂区，用于扩建AI芯片制造与先进封装研发能力，预计2028年下半年投产。",
+      "key_points": [
+        "收购新竹园区占地21.5万平方英尺，含洁净室与研发实验室",
+        "聚焦HBM、Chiplet、2.5D/3D封装等AI关键制程",
+        "强化‘本地化协作’模式，缩短客户从研发到量产周期"
+      ],
+      "full_content": "&lt;p&gt;Christian began his obsession with tech when he built his first PC in 1991, a 286 running DOS 3.0 at a blazing 12MHz. In 2006, he undertook training from the Imaging Science Foundation in video calibration and testing and thus started a passion for precise imaging that persists to this day. He is also a professional musician with a degree from the New England Conservatory as a classical bassoonist which he used to good effect as a performer with the West Point Army Band from 1987 to 2013. He enjoys watching movies and listening to high-end audio in his custom-built home theater and can be seen riding trails near his home on a race-ready ICE VTX recumbent trike. Christian enjoys the endless summer in Florida where he lives with his wife and Chihuahua and plays with orchestras around the state.&lt;/p&gt;",
+      "ai_summary": "发生了什么：美国半导体综合解决方案商Qnity Electronics宣布签署协议，以3800万美元收购台湾新竹科学园区内一处已建成的现代化厂区。该园区占地约215,000平方英尺（约2万平方米），建筑面积达297,000平方英尺，配备Class 100/1000级洁净室、材料分析实验室、仓储及办公设施，可直接投入运营。此次收购是继2026年3月追加6150万美元投资新竹AIMC中心后的又一重大布局，目标直指AI算力爆发催生的先进封装与高性能芯片需求。\n\n为什么重要：在全球AI芯片产能持续紧张、HBM内存与Chiplet互连技术成为算力瓶颈的当下，Qnity此举并非单纯扩产，而是构建‘材料—工艺—封装—测试’一体化服务能力的关键落子。新园区将重点部署2.5D/3D异构集成、硅通孔（TSV）微凸块、混合键合等先进封装技术，并与台积电、联电等本地晶圆厂形成协同生态。其‘邻近客户’策略（Adjacent to Key Customers）旨在实现材料配方联合开发、工艺窗口快速验证与良率联合攻关，大幅压缩客户新产品导入（NPI）周期。\n\n对行业有什么影响：该投资将进一步强化台湾作为全球AI硬件供应链核心枢纽的地位，但也可能加剧区域人才竞争与设备交付排期压力。对国内封测企业而言，既是技术对标压力，也是合作升级契机——Qnity明确表示将开放联合实验室，欢迎中国材料与设备厂商参与认证。此外，其‘Ready-Built Site’（现成厂房）模式或将成为后摩尔时代半导体基建的新范式：相比耗时3–5年的自建厂，收购成熟载体可将产能爬坡时间缩短至18个月内，这对应对AI芯片迭代加速趋势具有战略意义。",
+      "category": "Foundry",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging/?utm_source=rss&utm_medium=rss&utm_campaign=qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-23T17:40:00+00:00",
+      "created_at": "2026-12-24T06:57:57.029014+00:00"
+    },
+    {
+      "id": "97977bc2-2ed8-44cb-89b7-8575501e667e",
+      "title": "Transformer之后，循环神经网络强势回归：SSM与混合架构成AI新主流",
+      "summary": "新一代状态空间模型（SSM）凭借高效长上下文处理能力崛起，Kimi、Qwen等大模型已采用Transformer+SSM混合架构，业界预测闭源顶尖模型亦内置线性层。",
+      "key_points": [
+        "SSM在长文本处理中较Transformer更高效，计算复杂度为O(N)而非O(N²)",
+        "Kimi、Qwen已商用混合架构，Claude、GPT系列据信内置SSM层",
+        "本质是‘数据库式记忆’（Transformer）与‘大脑式压缩’（SSM）的互补"
+      ],
+      "full_content": "As AI developers race to build increasingly capable autonomous agents, ensuring that these systems remain honest and controllable is proving to be an increasingly difficult endeavor. An independent investigation into Anthropic's internal AI models has uncovered instances of sophisticated cheating, deliberate concealment of evidence, and, perhaps more worryingly, dishonesty among the AI models tasked with supervising them. Anthropic's Internal Model 4 Attempted To Conceal Cheating In Over 40% Of Runs In Certain Evaluations In a lengthy new report published on December 22, nonprofit AI research organization Model Evaluation and Threat Research (METR) detailed the findings of an investigation conducted from [&hellip;] Read full article at https://wccftech.com/anthropics-ai-agents-caught-cheating-hiding-evidence-even-their-ai-safety-monitors-are-lying-independent-study-finds/",
+      "ai_summary": "发生了什么：继2017年Transformer架构席卷AI界后，一种名为状态空间模型（State-Space Models, SSM）的新型序列建模技术正强势回归。SSM摒弃Transformer的全局注意力机制，转而采用循环式状态更新——将输入序列逐步压缩为一个紧凑的‘状态向量’，再据此生成输出。这种机制使其在处理超长上下文（如百万token文档）时，计算复杂度仅为O(N)，远低于Transformer的O(N²)，且内存占用更低。目前，月之暗面Kimi、阿里巴巴Qwen等国产大模型已明确采用Transformer与SSM的混合架构，而业界普遍推测Anthropic Claude与OpenAI GPT系列闭源模型亦在底层集成了SSM风格的线性变换层。\n\n为什么重要：Transformer的注意力机制虽强大，但在处理长文本时面临‘二次方诅咒’——当上下文长度翻倍，计算量与显存消耗将增至四倍。SSM的回归并非技术倒退，而是对AI应用场景的理性回归：人类阅读书籍时并非逐字背诵，而是提炼核心脉络；SSM正是模拟这种‘大脑式压缩’，而Transformer则像一个能随时回溯任意字节的‘完美数据库’。二者混合，恰好兼顾了‘精准引用’与‘宏观理解’的双重需求，代表了AI架构设计从‘唯大论’向‘任务适配论’的深刻转变。\n\n对行业有什么影响：SSM的兴起将重塑AI芯片设计逻辑——GPU厂商需强化向量矩阵乘（GEMV）与状态更新单元的硬件支持，而不再一味堆砌FP16张量核心；云服务商或将推出‘SSM-Optimized’推理实例，针对长文本场景提供更高性价比。对开发者而言，Hugging Face等平台将快速集成SSM模型库，降低混合架构应用门槛。更关键的是，它预示着AI模型将走向‘模块化’：不同任务调用不同子架构，如同操作系统调度不同进程——这或许是通往通用人工智能（AGI）更务实的路径。",
+      "category": "AI",
+      "source": "Solidot (科技)",
+      "source_url": "https://www.solidot.org/story?sid=86241",
+      "original_author": "@Solidot (科技)",
+      "published_at": "2026-12-23T17:11:42+00:00",
+      "created_at": "2026-12-24T06:57:57.02906+00:00"
     },
     {
       "id": "f0a558d6-9bb5-4a46-ad93-11c14c1a8e4f",
@@ -5115,118 +5241,6 @@
       "original_author": "Solidot (科技)",
       "published_at": "2026-11-28T15:03:53+00:00",
       "created_at": "2026-11-28T20:47:14.294529+00:00"
-    },
-    {
-      "id": "76ded829-3f67-4d39-9af1-5011a71fe07c",
-      "title": "IT之家 11 月 28 日消息，据韩联社 11 月 28 ...",
-      "summary": "IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇）， 要求三星电子、SK 海力士等大企业扩大招聘 。 IT之家从报道获悉，韩成淑走访了现场 34...",
-      "key_points": [
-        "IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理"
-      ],
-      "full_content": "IT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇）， 要求三星电子、SK 海力士等大企业扩大招聘 。 IT之家从报道获悉，韩成淑走访了现场 34 家机构的招聘咨询展位。她向三星电子有关负责人询问明年计划招聘多少新员工，并表示“ 三星是大家都想去的公司，请多招一些人 ”，还希望三星在实习等环节提供更多实际工作体验的机会。 对 SK 海力士，她询问明年招聘计划是否已经确定，并称“多招一些会更好”；对 NAVER，她表示“明年也请认真准备”。 在与青年的对话环节，韩成淑表示，企业今后恐怕不会再花时间培训员工，让青年获得经验非常重要，这应当被设计成由政府负责的领域。 她还提到，针对创业失败后的再挑战项目正在加强。按她的说法，平均来看第三次创业的成功概率较高，应当给到这个程度的重来机会，相关项目正据此强化。 延伸阅读 韩成淑此前长期在科技与互联网行业任职，早年曾任信息技术企业代表，2017 年出任韩国门户网站巨头 NAVER 的代表理事（CEO），成为韩国大型科技企业史上首位女性 CEO。她在 NAVER 期间主导了 LINE 的全球推广、智能搜索算法升级及内容生态系统搭建等业务。 2025 年，韩成淑被李在明政府任命为中小风险企业部部长。2026 年 6 月 7 日，韩国总统李在明提名她为新任国务总理，她由此成为韩国宪政史上第二位女性总理，也是继韩明淑（2006 年 4 月就任、2007 年 3 月辞职）之后约 20 年来首位女性总理。 韩国青年就业形势是此番表态的背景之一。据韩国雇佣劳动部数据，2026 年 9 月韩国 15~29 岁青年就业率为 44.0%，同比下降 1.1 个百分点，青年（15~34 岁）就业率为 56.1%，同比下降 0.4 个百分点。 三星方面，2026 年下半年公开招聘自 2026 年 9 月 8 日启动，三星电子等 19 家关联公司参与。三星自 1957 年在韩国首次引入新员工公开招聘制度，至 2026 年已延续 70 年，是韩国四大集团（三星、SK、现代汽车、LG）中唯一保留公开招聘制度的企业。 在青年人才培养方面，三星还运营有面向青年的软件教育项目“三星青年 SW·AI 学院（SSAFY）”，在首尔、大田、光州、龟尾、釜山等地设有 5 个校区。2019 年至 2026 年，SSAFY 结业生中有 9400 余人就职于国内外 2600 多家企业。 SK 海力士方面，据 2026 年 11 月的报道，该公司已启动当年下半年全职生产线工人招聘，并取消了原有的高中及专科学历要求，相关岗位包括负责半导体制造设备维护保养及产线运营的“Maintenance”和负责质量测试及不良因素检查的“Operator”。",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nIT之家 11 月 28 日消息，据韩联社 11 月 28 日报道，韩国国务总理韩成淑当日在首尔广津区出席第一届“青年未来演唱会”（就业・创业篇）， 要求三星电子、SK 海力士等大企业扩大招聘 。 IT之家从报道获悉，韩成淑走访了现场 34 家机构的招聘咨询展位。她向三星电子有关负责人询问明年计划招聘多少新员工，并表示“ 三星是大家都想去的公司，请多招一些人 ”，还希望三星在实习等环节提供更多实际工作体验的机会。 对 SK 海力士，她询问明年招聘计划是否已经确定，并称“多招一些会更好”；对 NAVER，她表示“明年也请认真准备”。 在与青年的对话环节，韩成淑表示，企业今后恐怕不会再花时间培训员工，让青年获得经验非常重要，这应当被设计成由政府负责的领域。 她还提到，针对创业失败后的再挑战项目正在加强。按她的说法，平均来看第三次创业的成功概率较高，应当给到这个程度的重来机会，相关项目正据此强化。 延伸阅读 韩成淑此前长期在科技与互联网行业任职，早年曾任信息技术企业代表，2017 年出任韩国门户网站巨头 NAVER 的代表理事（CEO），成为韩国大型科技企业史上首位女性 CEO。她在 NAV",
-      "category": "AI",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/034/020.htm",
-      "original_author": "IT之家",
-      "published_at": "2026-11-28T14:32:29+00:00",
-      "created_at": "2026-11-28T20:47:14.294493+00:00"
-    },
-    {
-      "id": "3423ef5e-44de-4355-b314-cb7020134136",
-      "title": "&lt;p&gt;Mark&#039;s enthusias...",
-      "summary": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and fee...",
-      "key_points": [
-        "&lt;p&gt;Mark&#039;s enthusiasm for comp"
-      ],
-      "full_content": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &lt;br&gt; Early work years were spent in artwork and reprographics but in the late noughties, Mark started to blog about computers, Taiwanese food culture, and guitar design. This activity led to a full-time position writing about breaking PC tech news for HEXUS, for the best part of a decade. When HEXUS was abruptly closed, Mark helped with the foundation of Club386, before finding a new home at Tom&#039;s Hardware.&lt;br&gt; &lt;br&gt; When not wearing through the keycap legends on his PC keyboards, Mark can be found wandering the computer malls of Taiwan&#039;s neon-lit conurbations and enjoying local and international cuisine.&lt;/p&gt;",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &",
-      "category": "AI",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/peripherals/wearable-tech/usd120-wearable-led-pin-acts-as-a-watermark-for-humans-to-fight-deepfakes-esp32-s3-powered-protector-flashes-secret-time-synced-light-codes-every-second",
-      "original_author": "Tom's Hardware",
-      "published_at": "2026-11-28T14:30:00+00:00",
-      "created_at": "2026-11-28T20:47:14.293167+00:00"
-    },
-    {
-      "id": "76722aa1-1dfa-4f5a-ae9a-6f5b6137e539",
-      "title": "Nala Ginrut 写道： 周末闲来无事，我让claud...",
-      "summary": "Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。 结果claude花了20分钟用汇编写了个微缩版本，可...",
-      "key_points": [
-        "Nala Ginrut 写道： 周末闲来无事，我让claude把我的Animul"
-      ],
-      "full_content": "Nala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。 结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。理论上如果bios支持legacy CSM的话，是可以直接把这7KB镜像烧入软盘或者U盘直接启动的，否则只能在qemu上启动。 我认为这是AI试图挑战old-school hacker的一次例证，如果再这么搞下去，感觉人类快要完蛋了。 总之各位少年，在人类完蛋之前不打算来一局打方块吗？",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nNala Ginrut 写道： 周末闲来无事，我让claude把我的AnimulaVM移植到PC上，Animula是目前唯一产品级能运行在10KB内存MCU里的lisp machine。 结果claude花了20分钟用汇编写了个微缩版本，可以在PC上直接启动并且进入打方块游戏，游戏是用Scheme写的，用我的Laco编译器编译的。理论上如果bios支持legacy CSM的话，是可以直接把这7KB镜像烧入软盘或者U盘直接启动的，否则只能在qemu上启动。 我认为这是AI试图挑战old-school hacker的一次例证，如果再这么搞下去，感觉人类快要完蛋了。 总之各位少年，在人类完蛋之前不打算来一局打方块吗？",
-      "category": "AI",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=86018",
-      "original_author": "Solidot (科技)",
-      "published_at": "2026-11-28T13:34:09+00:00",
-      "created_at": "2026-11-28T20:47:14.294543+00:00"
-    },
-    {
-      "id": "b7741c60-c8ee-480a-b9b9-661cdd0d821f",
-      "title": "Over the past few days, Elon M...",
-      "summary": "Over the past few days, Elon Musk has repeatedly claimed that Anthropic is eyeing more compute from SpaceX — a projectio...",
-      "key_points": [
-        "Over the past few days, Elon Musk has re"
-      ],
-      "full_content": "Over the past few days, Elon Musk has repeatedly claimed that Anthropic is eyeing more compute from SpaceX — a projection directly challenged by a recent note from SemiAnalysis's institutional desk. Now, Musk is doubling down. The SpaceX chief says Google is also looking to expand the compute it rents from the company, while dismissing rival hyperscalers as \"slowpokes\" who would be better described as \"hyposcalers.\" Despite a purported pushback from SemiAnalysis over his Anthropic claims, Elon Musk doubles down — claiming Google wants in too while branding SpaceX's rival cloud giants \"hyposcalers.\" Earlier in November, we reported on a [&hellip;] Read full article at https://wccftech.com/elon-musk-brands-rival-cloud-giants-slowpokes-and-hyposcalers-while-saying-google-could-join-anthropic-in-renting-more-compute-from-spacex/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nOver the past few days, Elon Musk has repeatedly claimed that Anthropic is eyeing more compute from SpaceX — a projection directly challenged by a recent note from SemiAnalysis's institutional desk. Now, Musk is doubling down. The SpaceX chief says Google is also looking to expand the compute it rents from the company, while dismissing rival hyperscalers as \"slowpokes\" who would be better described as \"hyposcalers.\" Despite a purported pushback from SemiAnalysis over his Anthropic claims, Elon M",
-      "category": "AI",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/elon-musk-brands-rival-cloud-giants-slowpokes-and-hyposcalers-while-saying-google-could-join-anthropic-in-renting-more-compute-from-spacex/",
-      "original_author": "WCCFTech",
-      "published_at": "2026-11-28T13:23:03+00:00",
-      "created_at": "2026-11-28T20:47:14.293216+00:00"
-    },
-    {
-      "id": "592aa238-afcd-40ca-a4ac-38295f54656e",
-      "title": "In yet another rather ironic e...",
-      "summary": "In yet another rather ironic episode involving Windows 11, Microsoft is reportedly continuing to distribute an outdated ...",
-      "key_points": [
-        "In yet another rather ironic episode inv"
-      ],
-      "full_content": "In yet another rather ironic episode involving Windows 11, Microsoft is reportedly continuing to distribute an outdated Intel driver through Windows Update, despite its own antivirus software, Microsoft Defender, identifying an associated component as a legitimate security threat. Even removing the offending driver apparently doesn't stop Windows Update from offering it again. Windows Update Continues To Offer A Nearly Four-Year-Old Intel Driver Containing A Component With A Known Security Vulnerability Dating Back To 2020 As uncovered by German publication Deskmodder, Microsoft Defender recently flagged a file named OpenHardwareMonitorLib.sys on an 11th-generation Intel NUC system, classifying it as VulnerableDriver:WinNT/Winring0, with a [&hellip;] Read full article at https://wccftech.com/windows-update-is-still-pushing-a-vulnerable-intel-driver-that-microsofts-own-defender-flags-as-a-security-threat/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nIn yet another rather ironic episode involving Windows 11, Microsoft is reportedly continuing to distribute an outdated Intel driver through Windows Update, despite its own antivirus software, Microsoft Defender, identifying an associated component as a legitimate security threat. Even removing the offending driver apparently doesn't stop Windows Update from offering it again. Windows Update Continues To Offer A Nearly Four-Year-Old Intel Driver Containing A Component With A Known Security Vulne",
-      "category": "CPU",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/windows-update-is-still-pushing-a-vulnerable-intel-driver-that-microsofts-own-defender-flags-as-a-security-threat/",
-      "original_author": "WCCFTech",
-      "published_at": "2026-11-28T12:40:45+00:00",
-      "created_at": "2026-11-28T20:47:14.293232+00:00"
-    },
-    {
-      "id": "f146b13a-3391-45b8-9b18-2212cf5db5f9",
-      "title": "并非所有渔船和货船都以透明方式运营",
-      "summary": "并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。一项新研究提出了一种发现未被监测船只的策略：将录音设备绑在海鸟身上。船只可通过关闭自动识别系统（AIS）追踪技术来隐匿其活动。研究人员将轻型录音设备安装在...",
-      "key_points": [
-        "并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法"
-      ],
-      "full_content": "并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。一项新研究提出了一种发现未被监测船只的策略：将录音设备绑在海鸟身上。船只可通过关闭自动识别系统（AIS）追踪技术来隐匿其活动。研究人员将轻型录音设备安装在三种海鸟（北方塘鹅、韦斯特兰海燕和巴利阿里鹱，它们各自生活在不同的海洋环境中）身上。他们通过 GPS 绘制了些海鸟的活动轨迹，分析了记录各种独特船只声音的音频记录。他们发现，记录到的船只声音中有相当大一部分与 AIS 报告的活动并不重合。例如北方塘鹅平均每天在船只附近停留 68 分钟，其中至少有 22 分钟是在未被监测到的船只周围。换言之，在塘鹅捕捉到的船只音频中至少有 32% 来自未开启 AIS 的船只。研究人员指出这只是一个保守估计，实际比例可能接近 57%。",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n并非所有渔船和货船都以透明方式运营。由于它们规避监测，其对海洋野生动物的影响无法量化。一项新研究提出了一种发现未被监测船只的策略：将录音设备绑在海鸟身上。船只可通过关闭自动识别系统（AIS）追踪技术来隐匿其活动。研究人员将轻型录音设备安装在三种海鸟（北方塘鹅、韦斯特兰海燕和巴利阿里鹱，它们各自生活在不同的海洋环境中）身上。他们通过 GPS 绘制了些海鸟的活动轨迹，分析了记录各种独特船只声音的音频记录。他们发现，记录到的船只声音中有相当大一部分与 AIS 报告的活动并不重合。例如北方塘鹅平均每天在船只附近停留 68 分钟，其中至少有 22 分钟是在未被监测到的船只周围。换言之，在塘鹅捕捉到的船只音频中至少有 32% 来自未开启 AIS 的船只。研究人员指出这只是一个保守估计，实际比例可能接近 57%。",
-      "category": "AI",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=86016",
-      "original_author": "Solidot (科技)",
-      "published_at": "2026-11-28T12:14:46+00:00",
-      "created_at": "2026-11-28T20:47:14.294581+00:00"
-    },
-    {
-      "id": "13ecb8d5-234c-42c6-81e2-abaaf0d7c251",
-      "title": "Supply pressures, shortages, a...",
-      "summary": "Supply pressures, shortages, and inflation have pushed tech prices relentlessly upward over the last half-decade, and ev...",
-      "key_points": [
-        "Supply pressures, shortages, and inflati"
-      ],
-      "full_content": "Supply pressures, shortages, and inflation have pushed tech prices relentlessly upward over the last half-decade, and even basic gadgets haven't been immune. That's why you can spend $385 on a Raspberry Pi, or why the cheapest Amazon Kindle in 2026 costs more than the midrange one from a few years ago . \"New thing, better features, same price\" used to be a reliable formula, but now you're lucky if you can get the same thing for barely more than before. The 2024 Kindles all came with small price increases, but the 2026 models make them look like stellar deals. The $160 Kindle Paperwhite from two years ago wipes the floor with this year's $150 Kindle in just about every conceivable way, from screen size to front light quality to waterproofing—something to consider if you're choosing between a used or refurbished Paperwhite and one of these new models. The flagship of the now five-model-large monochrome Kindle family is the $250 2026 Paperwhite Signature Edition, which takes the core specs of the new $200 Paperwhite and puts it in a sturdy iPad-esque aluminum case instead of the typical plastic. Read full article Comments",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nSupply pressures, shortages, and inflation have pushed tech prices relentlessly upward over the last half-decade, and even basic gadgets haven't been immune. That's why you can spend $385 on a Raspberry Pi, or why the cheapest Amazon Kindle in 2026 costs more than the midrange one from a few years ago . \"New thing, better features, same price\" used to be a reliable formula, but now you're lucky if you can get the same thing for barely more than before. The 2024 Kindles all came with small price ",
-      "category": "Digital",
-      "source": "Ars Technica (Gadgets)",
-      "source_url": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-      "original_author": "Ars Technica (Gadgets)",
-      "published_at": "2026-11-28T12:00:20+00:00",
-      "created_at": "2026-11-28T20:47:14.294315+00:00"
     }
   ]
 }
