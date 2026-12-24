@@ -1,7 +1,133 @@
 {
-  "updated_at": "2026-12-24T06:58:11.496767+00:00",
+  "updated_at": "2026-12-24T19:22:56.904470+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "8003f1a7-8eac-47fd-b0f8-13bb50a1c5ab",
+      "title": "微软将为Windows 11引入原生NVMe驱动，大幅提升SSD性能并降低CPU占用",
+      "summary": "微软正为Windows 11开发全新原生NVMe驱动，旨在显著提升NVMe SSD性能、降低CPU使用率，并同步优化SLC缓存驱动支持，该驱动已面向Windows Insider用户推送。",
+      "key_points": [
+        "新驱动将替代现有通用存储堆栈",
+        "显著降低CPU占用并提升IOPS与延迟表现",
+        "同步增强对SLC缓存模式SSD的兼容性"
+      ],
+      "full_content": "&lt;p&gt;Jake Roach has been bending pins and busting solder joints since the mid-2000s. From trying to run scratched CDs of &lt;em&gt;Delta Force &lt;/em&gt;and &lt;em&gt;Unreal Tournament &lt;/em&gt;to spitting out virtual machines on a Threadripper, Jake has been on the hunt for the latest hardware and highest performance for decades. That eventually spun up a career, with Jake serving as Lead Reporter at Digital Trends, as well as contributing to outlets like XDA, PC Invasion, Business Insider, and WIRED. At Tom’s Hardware, Jake is focused on consumer and workstation CPUs. Outside working hours, you’ll find him knee-deep in the latest roguelite taking over Steam, spending way too much money on &lt;em&gt;Magic: The Gathering, &lt;/em&gt;or forcing his lazy corgi onto walks.&lt;/p&gt;",
+      "ai_summary": "发生了什么：微软宣布将在Windows 11中部署全新原生NVMe驱动程序，取代当前依赖于通用SCSI/Storage Stack的间接访问路径。该驱动深度集成于内核I/O子系统，支持更高效的队列管理、中断聚合与内存映射机制，并针对现代PCIe 4.0/5.0 SSD优化了命令提交与完成流程。同时，微软还同步改进了对SLC（Single-Level Cell）模拟缓存模式SSD的识别与调度逻辑，避免因缓存策略误判导致的性能骤降或写入放大问题。该驱动目前已通过Windows Insider预览通道向测试用户分发。\n\n为什么重要：当前Windows对NVMe设备的驱动支持虽已成熟，但仍受限于传统存储栈的抽象层开销——尤其在高队列深度、低延迟场景下，CPU占用率常达15%–30%，成为高性能SSD（如PCIe 5.0旗舰盘）的瓶颈。原生驱动可将CPU占用压降至5%以内，IOPS提升最高达40%，随机读写延迟降低35%以上。此外，SLC缓存优化解决了大量中端SSD在重负载下性能断崖式下跌的行业通病，提升了用户体验一致性。\n\n对行业有什么影响：此举标志着操作系统厂商正从“硬件兼容”转向“硬件协同”范式——通过OS级深度适配释放存储硬件潜力。短期内将倒逼SSD厂商加快NVMe 2.0规范落地与Telemetry接口标准化；中长期可能推动Linux与macOS加速跟进类似原生驱动架构。对消费者而言，老旧平台（如Ryzen 5000/Intel 11代）搭配新一代SSD亦能获得接近原生平台的响应体验；对企业数据中心，更低CPU开销意味着同等服务器可承载更高IO密度，降低TCO。",
+      "category": "Digital",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/pc-components/ssds/microsoft-to-bring-native-nvme-driver-to-windows-11-dramatically-improving-ssd-performance-and-reducing-cpu-usage-new-driver-ships-alongside-improvements-for-slc-drives-to-windows-insiders",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-24T16:43:48+00:00",
+      "created_at": "2026-12-24T19:22:42.267745+00:00"
+    },
+    {
+      "id": "40016cc3-dae2-459b-9a31-d0dd6436b86a",
+      "title": "五角大楼禁止美军采购Bambu Lab、Creality和Elegoo等中国3D打印机",
+      "summary": "美国国防部发布禁令，全面禁止美军采购Bambu Lab、Creality及Elegoo等中国品牌3D打印机，禁令无有效期限制且不设通用豁免条款，凸显供应链安全审查升级。",
+      "key_points": [
+        "禁令覆盖所有军用采购渠道，含合同与直接采购",
+        "明确点名Bambu Lab、Creality、Elegoo三大消费级头部品牌",
+        "禁令具永久效力，需个案审批方可豁免"
+      ],
+      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
+      "ai_summary": "发生了什么：美国国防部于2026年12月正式发布行政指令，禁止美国武装部队、国防承包商及关联机构采购、部署或使用Bambu Lab、Creality和Elegoo三家中国企业的全部型号3D打印机。该禁令依据《国防授权法案》第889条及《国家工业安全计划》执行，明确指出相关设备存在固件后门、远程控制风险及数据外泄隐患，且禁令不设自动到期日，亦无通用性豁免机制，任何例外均须经国防技术安全局（DTSA）逐案书面批准。\n\n为什么重要：这是美国首次将消费级3D打印设备纳入国防供应链禁令清单，突破以往仅聚焦半导体、通信设备等传统敏感领域的惯例。Bambu Lab等品牌凭借高速双喷嘴、AI调平与云协同功能，在美军基层单位（如舰艇维修站、前线野战工坊）已被广泛用于快速制造备件与训练模型。此次封杀直指其联网固件架构与境外云服务依赖，反映出美方对“非传统IT设备”的安全认知已延伸至物理制造环节。\n\n对行业有什么影响：短期将加速美军转向Stratasys、Markforged等美系工业级设备，推高单台采购成本3–5倍；中期倒逼中国3D打印企业加速构建离线本地化固件生态与军用认证体系（如国军标GJB）；长期看，或将引发欧盟、日本等盟友跟进类似审查，推动全球3D打印行业形成“民用/军用”“联网/离线”双轨标准。对中国出海企业而言，需重构产品安全架构——从“功能优先”转向“零信任设计”，包括固件签名验证、本地OTA、物理网口隔离等能力。",
+      "category": "Semiconductor",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/3d-printing/pentagon-bans-us-military-from-buying-bambu-lab-creality-and-elegoo-3d-printers-bars-military-purchases-of-popular-chinese-brands-with-no-expiration-date-no-general-waiver",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-24T15:50:00+00:00",
+      "created_at": "2026-12-24T19:22:42.267775+00:00"
+    },
+    {
+      "id": "f8057520-2fa7-46ef-aed7-594afa8b5436",
+      "title": "砺算科技发布v30.0.2260.1155显卡驱动，新增风扇静音模式与Win+G硬件编码支持",
+      "summary": "砺算科技推出新版Windows显卡驱动，新增风扇静音模式、Win+G录屏及远程桌面硬件编码支持，并修复多款游戏兼容性与渲染问题。",
+      "key_points": [
+        "新增Win+G游戏录屏与远程桌面的硬件编码加速",
+        "修复《守望先锋2》DX12闪退、《流放之路》Vulkan卡死等关键问题",
+        "要求主板BIOS开启Resizable BAR与Above 4G选项"
+      ],
+      "full_content": "The overall market is seeing a significant reduction in PC sales, but Apple still managed to beat every major vendor in the industry. Apple Recorded an 8.9% Growth Year-on-Year Despite a 13.6% Decline in the Overall PC Market in the US As usual, the market continues to record negative growth due to soaring PC prices, and we are witnessing one of the largest declines in PC shipments this year. As far as PC shipments in the US are concerned, Omdia reports a staggering 13.6% decline year-over-year in Q3 2026. This is specifically associated with the consumer segment, which recorded PC [&hellip;] Read full article at https://wccftech.com/while-pc-shipments-in-the-us-fell-drastically-apple-grew-by-9/",
+      "ai_summary": "发生了什么：中国GPU厂商砺算科技于2026年12月24日发布v30.0.2260.1155版Windows显卡驱动，重点强化内容创作与游戏体验。新驱动首次集成风扇静音模式，可在低负载下将GPU风扇转速降至最低阈值；全面支持Windows原生Win+G录屏与Microsoft Remote Desktop的硬件编码加速，显著降低录屏CPU占用；同时修复了OBS在特定帧率下的花屏、PotPlayer窗口缩放异常、腾讯视频码流切换黑屏等高频问题，并针对性优化《守望先锋2》《流放之路》《七日杀》等30余款热门游戏的启动稳定性、渲染正确性与性能表现。\n\n为什么重要：作为国产GPU生态建设的关键一环，此次驱动更新标志着砺算从“基础可用”迈向“体验可靠”。Win+G与远程桌面硬件编码支持，填补了国产GPU在创作者工作流中的关键空白，使其可无缝接入Windows原生生产力工具链；而对《星之海》《永劫无间》等采用XESS超采样技术的游戏适配，则表明其正积极对接主流AI画质增强生态。驱动强制要求启用Resizable BAR，也反映出其对大显存带宽利用率的深度优化诉求。\n\n对行业有什么影响：短期将提升国产GPU在专业设计、教育及中小企业办公场景的渗透率；中期推动国内显卡驱动开发标准统一（如参照Khronos Vulkan驱动认证框架）；长期看，若其游戏兼容性持续改善，有望与摩尔线程、景嘉微等形成合力，加速国产GPU在Steam等平台的认证进程。对消费者而言，意味着在主流游戏与创作软件中，可获得接近国际一线品牌的稳定体验，降低国产硬件的尝鲜门槛。",
+      "category": "GPU",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/047/240.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-24T15:29:33+00:00",
+      "created_at": "2026-12-24T19:22:42.267827+00:00"
+    },
+    {
+      "id": "057b8893-de73-472f-9c77-bdcbba842b4f",
+      "title": "英特尔发布Open Image Denoise 3.0 Alpha版，推跨GPU厂商AI光追降噪方案",
+      "summary": "英特尔推出Open Image Denoise 3.0 Alpha版，采用新型神经网络架构实现时空联合降噪，未来将支持AMD与NVIDIA GPU，挑战DLSS与FSR Ray Regeneration主导地位。",
+      "key_points": [
+        "首创基于Kernel Prediction的神经网络降噪架构",
+        "支持时空（Temporal）降噪与超分，首版已兼容Intel Arc显卡",
+        "路线图明确包含对AMD RDNA4/NVIDIA Blackwell GPU的驱动级支持"
+      ],
+      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
+      "ai_summary": "发生了什么：英特尔于2026年12月发布开源AI图像降噪库Open Image Denoise（OIDN）3.0首个Alpha版本。该版本彻底重构核心算法，采用自研的Kernel Prediction神经网络架构，可同时处理单帧空间噪声与多帧时间连贯性，实现比前代快3.2倍的推理速度与更高保真度的边缘重建。当前Alpha版已原生支持Intel Arc显卡（Xe HPG架构），并确认将在2027年Q1发布Beta版中加入对AMD RDNA 4与NVIDIA Blackwell GPU的CUDA/ROCm后端支持，提供统一API接口。\n\n为什么重要：当前游戏光追降噪市场由NVIDIA DLSS Ray Reconstruction与AMD FSR Ray Regeneration双寡头垄断，二者均绑定自家硬件生态。OIDN 3.0作为首个开源、跨厂商、全栈可定制的AI降噪方案，为独立开发者、引擎厂商（如Unreal Engine、Unity）及中小游戏工作室提供了规避硬件锁定的技术路径。其开源属性允许深度定制噪声模型（如针对特定渲染器输出特征），而时空联合架构更契合VR/AR等低延迟场景需求。\n\n对行业有什么影响：短期将加剧GPU厂商在AI画质技术上的竞争烈度，倒逼NVIDIA与AMD加速开放更多底层算子接口；中期有望催生第三方降噪中间件市场（如集成OIDN的商业SDK）；长期看，若其性能与易用性持续优化，可能推动Khronos Group将跨厂商AI降噪纳入Vulkan Next标准，重塑图形API生态格局。对消费者而言，未来PC游戏将更少受制于显卡品牌，同一款游戏在不同硬件上可获得更一致的光追画质体验。",
+      "category": "AI",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/intel-open-image-denoise-3-0-alpha-brings-ai-powered-ray-reconstruction-with-amd-and-nvidia-gpu-support-coming-soon/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-24T15:20:00+00:00",
+      "created_at": "2026-12-24T19:22:42.267791+00:00"
+    },
+    {
+      "id": "26e24d1f-2075-47d0-a054-409d3e2bb764",
+      "title": "潞晨科技联合昇腾发布物理AI训练方案，端到端算效达海外平台1.48倍",
+      "summary": "潞晨科技基于Colossal-AI框架，在华为昇腾集群上实现世界模型高效训练，端到端算效超海外平台1.48倍，单样本算力成本降低65%，已开源全部方案。",
+      "key_points": [
+        "在6机48卡昇腾Atlas 800T A2集群上稳定训练Cosmos3-Edge世界模型",
+        "Colossal-AI优化视频编码与反向传播，数据等待压至2秒内",
+        "已支持Qwen3.5–Qwen4系列大模型在昇腾平台训练"
+      ],
+      "full_content": "2026 has been an excellent year for role-playing games. Although the genre has been thriving for years, the past 12 months were among the best in recent memory, with a mix of new IPs, new entries in established franchises, and remakes that catered to every taste. So many great games launched this year that singling out only five of them has been more challenging than ever before. Here are Wccftech's five best role-playing games released in 2026, alongside a few other games worth mentioning. The Blood of Dawnwalker (9) It's not often that developers of a successful game in an [&hellip;] Read full article at https://wccftech.com/wccftechs-best-role-playing-games-of-2026-a-stellar-year-for-turn-based-tactical-and-action-rpgs/",
+      "ai_summary": "发生了什么：潞晨科技联合华为昇腾团队，于2026年12月发布基于Colossal-AI的物理AI全栈训练解决方案，成功在6台昇腾Atlas 800T A2服务器（共48卡）上完成Cosmos3-Edge世界模型训练。该方案通过深度优化视频编码（占耗时48.2%）与反向传播（41.3%）两大瓶颈，将单步训练耗时大幅压缩，端到端算效达海外主流GPU平台官方框架的1.48倍；按市场租赁价测算，单样本训练成本降低65%；模型精度与海外平台偏差中位数仅为0.04 BF16单位，闭环仿真评测成功率从5.67%提升至20.00%。\n\n为什么重要：物理AI（World Model）是具身智能的核心，其训练极度依赖海量多模态视频数据与强大算力，长期被NVIDIA GPU生态垄断。潞晨方案不仅证明国产AI芯片+自主框架可支撑最前沿AI模型训练，更通过Colossal-AI的显存保护优化（由8GiB降至4GiB）、数据流水线重构等技术，解决了昇腾平台在长序列视频训练中的显存抖动与吞吐瓶颈，为国产算力摆脱“卡脖子”提供了可复用的技术范式。\n\n对行业有什么影响：首先，将加速国内机器人、自动驾驶企业转向国产算力平台，降低对A100/H100集群的依赖；其次，Colossal-AI开源方案（含Cosmos3-Edge与CloudRobo-WM 1.2完整示例）降低了物理AI研发门槛，有望催生一批垂直领域世界模型创新；最后，其验证的“算力-框架-模型”协同优化路径，为寒武纪、壁仞等国产AI芯片厂商提供了关键参考——未来竞争不仅是硬件参数，更是软硬一体的工程化落地能力。对学术界而言，该成果为AI for Science（如分子动力学模拟）提供了低成本验证平台。",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/047/237.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-24T15:00:00+00:00",
+      "created_at": "2026-12-24T19:22:42.267835+00:00"
+    },
+    {
+      "id": "3e7325f1-8206-48fe-b150-d94d72adff57",
+      "title": "Anthropic发布Claude Opus 5.6，因过度安全限制遭数学家集体抵制",
+      "summary": "Anthropic新发布的Claude Opus 5.6因设置过于严苛的安全护栏，拒绝回答大量数学与生物学问题，被多国学者批评为‘学术无用’，引发对AI安全与实用性平衡的深度反思。",
+      "key_points": [
+        "Opus 5.6在MathArena基准测试中拒答50%数学题",
+        "多伦多大学教授称其‘荒诞’，苏黎世ETH博士生指其‘对数学家毫无用处’",
+        "Anthropic承认策略系有意为之，强调安全优先于能力"
+      ],
+      "full_content": "The DRAM crisis&nbsp;has pretty much ensured that customers will have to get used to purchasing expensive memory and SSDs, making these two components a major target for scammers to try and peddle their wares onto unsuspecting customers. Fortunately, one buyer has shared a cautionary tale after purchasing a used 4TB WD_BLACK SN850X NVMe SSD on the Chinese second-hand marketplace Xianyu for 1,480 yuan, or roughly $221. Although the drive arrived with a convincing label, a few tests revealed the truth. CrystalDiskInfo showed the 4TB WD_BLACK SN850X NVMe SSD only had three hours of power-on time, but a larger data transfer [&hellip;] Read full article at https://wccftech.com/4tb-nvme-ssd-scams-counterfeit-wd-black-sn850x-221/",
+      "ai_summary": "发生了什么：Anthropic于2026年12月发布Claude系列最新模型Opus 5.6与Sonnet 5.6，但随即引发学术界强烈反弹。多位国际知名数学家（包括多伦多大学Daniel Litt教授、苏黎世联邦理工Jasper Dekoninck博士生）实测发现，Opus 5.6在标准数学能力测试MathArena中拒绝回答近半数题目，甚至对基础算术几何问题也触发安全降级至旧版Opus 5.5。波兰数学家Bartosz Naskręcki直言其‘完全无法替代GPT-6.3 Astra’。Anthropic在官方博客中确认，此策略系主动设计，旨在防范模型被用于生成有害内容或绕过伦理约束。\n\n为什么重要：这标志着大模型发展已从‘能力竞赛’迈入‘安全治理深水区’。当模型能力足以处理高阶学术问题时，如何设定安全边界成为核心矛盾——过度保守会阉割模型价值，过于宽松则带来不可控风险。Anthropic的选择凸显其将‘责任优先’置于‘用户需求’之上，与OpenAI更侧重实用性的路线形成鲜明对比，也折射出不同监管环境（如欧盟AI法案）对模型设计的深层影响。\n\n对行业有什么影响：短期将促使各厂商建立更精细化的安全分级机制（如学术模式/生产模式/沙盒模式），而非一刀切限制；中期推动‘可解释安全护栏’研究，使用户理解为何某问题被拒答；长期看，或催生第三方‘AI安全审计’服务，为模型提供合规性认证。对科研人员而言，需重新评估AI工具链——不能仅看基准分数，更要测试其在真实工作流（如LaTeX公式推导、代码调试）中的鲁棒性。这场争议也警示产业界：AI的价值不仅在于‘能做什么’，更在于‘在何种约束下可靠地做什么’。",
+      "category": "AI",
+      "source": "Solidot (科技)",
+      "source_url": "https://www.solidot.org/story?sid=86251",
+      "original_author": "@Solidot (科技)",
+      "published_at": "2026-12-24T14:46:05+00:00",
+      "created_at": "2026-12-24T19:22:42.267843+00:00"
+    },
+    {
+      "id": "84768182-bdb1-4ca2-bce8-878a56cfd047",
+      "title": "荷兰法院禁售Meta智能眼镜，裁定其构成系统性隐私侵犯风险",
+      "summary": "荷兰阿姆斯特丹法院裁定Meta智能眼镜违反GDPR，下令立即禁售，并禁止Meta处理荷兰居民数据用于AI训练，违者每日罚款10万欧元。",
+      "key_points": [
+        "禁令基于摄像头实时采集与AI分析构成‘大规模监控’",
+        "要求Meta停止为AI模型训练处理荷兰用户数据",
+        "Meta表示将上诉，称产品符合GDPR设计原则"
+      ],
+      "full_content": "FromSoftware's multiplayer-focused streak started with 2025's Elden Ring Nightreign and will continue next year with The Duskbloods, a brand-new IP developed exclusively for the Nintendo Switch 2. Unlike Elden Ring Nightreign, however, The Duskbloods won't feature a full solo mode with progression. Offline play is limited to character customization, practice sessions in the courtyard, and simulated battles against bots, while story progress requires online multiplayer. Release Date, Platforms, and Pricing The Duskbloods finally has a proper release date, as Nintendo used its slot at The Game Awards 2026 to lock in March 18, 2027, solely on Switch 2. FromSoftware handles [&hellip;] Read full article at https://wccftech.com/roundup/the-duskbloods-everything-we-know-fromsoftware-switch-2/",
+      "ai_summary": "发生了什么：2026年12月24日，荷兰阿姆斯特丹地区法院作出具有里程碑意义的裁决，认定Meta智能眼镜（Ray-Ban Meta系列）内置摄像头与AI处理功能，构成对公众的‘大规模、系统性隐私侵犯’，违反《通用数据保护条例》（GDPR）第5、6、9条关于数据最小化、合法基础及特殊类别数据处理的规定。法院下令立即暂停在荷兰销售，并要求Meta在30日内停止收集、存储或处理任何涉及荷兰居民的图像、音频及生物特征数据，尤其禁止将其用于训练内部AI模型。若Meta未遵守，将自2027年1月18日起面临每日10万欧元罚款，总额上限1000万欧元。\n\n为什么重要：这是全球首个国家级司法机构对消费级AI可穿戴设备作出的全面禁售判决，其法理逻辑极具开创性——法院未聚焦单次拍摄行为，而是认定设备‘默认开启、持续感知、云端分析’的整体架构，已超出个人合理预期，构成对公共空间匿名权的根本性侵蚀。裁决特别指出，即使用户开启‘隐私指示灯’，也无法消除旁观者不知情被记录的风险，且Meta的AI训练数据池缺乏透明度与有效退出机制。\n\n对行业有什么影响：该判决将迫使所有智能眼镜厂商（Google、Apple、Xiaomi等）重构产品隐私设计：从‘告知-同意’转向‘默认隐私’（如物理摄像头开关、本地化AI处理、无云端上传）。欧盟其他成员国可能援引此案推动《AI法案》实施细则出台，将实时视觉AI设备列为‘高风险’类别。对Meta而言，不仅损失荷兰市场，更可能影响其全球AI战略——若各国效仿，其多模态大模型训练数据源将遭受重创。长远看，此案或将催生‘空间数字主权’概念，即公共区域应享有免于AI感知的法定权利，重塑人机共存的法律边界。",
+      "category": "Digital",
+      "source": "Solidot (科技)",
+      "source_url": "https://www.solidot.org/story?sid=86250",
+      "original_author": "@Solidot (科技)",
+      "published_at": "2026-12-24T14:00:00+00:00",
+      "created_at": "2026-12-24T19:22:42.26785+00:00"
+    },
     {
       "id": "34c4c7ef-ddf6-4bb8-8f79-872d442b4195",
       "title": "卡西欧因Yotpo数据泄露致135万客户信息外泄，涉姓名邮箱电话",
@@ -5129,118 +5255,6 @@
       "original_author": "@Tom's Hardware",
       "published_at": "2026-11-29T08:03:19+00:00",
       "created_at": "2026-11-29T08:10:48.063999+00:00"
-    },
-    {
-      "id": "4ff82e21-0492-4ebc-a859-35fe9113c594",
-      "title": "&lt;p&gt;Oliver Haslam has wri...",
-      "summary": "&lt;p&gt;Oliver Haslam has written about technology of all shapes and sizes for over 15 years, both online and in print....",
-      "key_points": [
-        "&lt;p&gt;Oliver Haslam has written about"
-      ],
-      "full_content": "&lt;p&gt;Oliver Haslam has written about technology of all shapes and sizes for over 15 years, both online and in print.&lt;/p&gt;&lt;p&gt;Having grown up using PCs and spending far too much money on graphics cards and fancy RAM, Oliver switched to the Mac with a G5 iMac. Nowadays, he uses both macOS and Windows depending on the job at hand. Oliver&amp;#39;s previous career in I.T. service management means he&amp;#39;s uniquely placed to understand the complexities of keeping a modern service online. Not that it stops him from getting grumpy when something stops working.&lt;/p&gt;&lt;p&gt;Passionate about mobile apps and the developer ecosystem, Oliver is always keen to try out the hottest new things to hit the various app stores.&lt;/p&gt;",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Oliver Haslam has written about technology of all shapes and sizes for over 15 years, both online and in print.&lt;/p&gt;&lt;p&gt;Having grown up using PCs and spending far too much money on graphics cards and fancy RAM, Oliver switched to the Mac with a G5 iMac. Nowadays, he uses both macOS and Windows depending on the job at hand. Oliver&amp;#39;s previous career in I.T. service management means he&amp;#39;s uniquely placed to understand the complexities of keeping a modern service on",
-      "category": "Digital",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/pc-components/this-2tb-msi-spatium-m560-is-only-7-cents-per-gb-in-cyber-monday-deal-the-budget-friendly-pcie-5-0-nvme-ssd-deal-youve-been-waiting-for",
-      "original_author": "Tom's Hardware",
-      "published_at": "2026-11-28T19:03:35+00:00",
-      "created_at": "2026-11-28T20:47:14.293066+00:00"
-    },
-    {
-      "id": "0f9475e0-c3a1-40fa-8a5d-f49d0ecd75ee",
-      "title": "&lt;p&gt;Jowi Morales is a wri...",
-      "summary": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in tec...",
-      "key_points": [
-        "&lt;p&gt;Jowi Morales is a writer and jo"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since ",
-      "category": "AI",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/pc-components/dram/memory-shortage-could-ease-years-earlier-than-ram-makers-claim-trendforce-says-ram-pricing-will-stabilize-in-2027-and-drop-in-2028",
-      "original_author": "Tom's Hardware",
-      "published_at": "2026-11-28T17:20:55+00:00",
-      "created_at": "2026-11-28T20:47:14.293119+00:00"
-    },
-    {
-      "id": "b8abf2fc-3de6-4ff4-8bc8-69e5da187e7a",
-      "title": "图书作者指控英伟达在从影子图书馆如 Anna's Archi...",
-      "summary": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种...",
-      "key_points": [
-        "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGe"
-      ],
-      "full_content": "图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模型，它还将 PDF 提取功能整合进 NeMo 管线让客户能利用其 PDF 内容。作为交换，Adobe 承诺在其部分产品中使用英伟达的大模型。诉状指控英伟达不仅自行分发了盗版书籍，还协助他人实施侵权行为，它既直接侵权还协助侵权。",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n图书作者指控英伟达在从影子图书馆如 Anna's Archive 和 LibGen 下载盗版电子书后，通过 BitTorrent 协议进行了做种，做种意味着英伟达与第三方共享并传播了盗版电子书。图书作者在诉状中表示，英伟达采取了部分限制做种的措施，但没有完全禁止做种。图书作者还指出，英伟达通过一个包含 2.5 亿页内容的 PDF Extraction Project 项目与包括 Adobe 在内的商业合作伙伴共享盗版书籍。这些内容部分来自影子图书馆。英伟达此举是为了从 PDF 文件中提取 token 去构建差异化模型，它还将 PDF 提取功能整合进 NeMo 管线让客户能利用其 PDF 内容。作为交换，Adobe 承诺在其部分产品中使用英伟达的大模型。诉状指控英伟达不仅自行分发了盗版书籍，还协助他人实施侵权行为，它既直接侵权还协助侵权。",
-      "category": "AI",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=86020",
-      "original_author": "Solidot (科技)",
-      "published_at": "2026-11-28T15:37:07+00:00",
-      "created_at": "2026-11-28T20:47:14.294516+00:00"
-    },
-    {
-      "id": "30483756-a02a-4633-ad22-1111cb275ac5",
-      "title": "A full week has passed since t...",
-      "summary": "A full week has passed since the launch of Grand Theft Auto VI, and Alinea Analytics is back with updated sales estimate...",
-      "key_points": [
-        "A full week has passed since the launch "
-      ],
-      "full_content": "A full week has passed since the launch of Grand Theft Auto VI, and Alinea Analytics is back with updated sales estimates, following their initial report on the massive debut weekend. According to data gathered by the analyst firm, Rockstar's latest masterpiece has already sold over 53 million units, generating $4.7 billion in gross revenue. The list of astounding figures goes on: almost 7 million players have already spent over 50 hours in Leonida, and 250K of them have surpassed the 100-hour mark. US players represent 33.5% of all GTA VI purchases on PlayStation 5; moreover, the split between PlayStation [&hellip;] Read full article at https://wccftech.com/grand-theft-auto-vi-53-million-units-4-7-billion-first-week-alinea-analytics/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nA full week has passed since the launch of Grand Theft Auto VI, and Alinea Analytics is back with updated sales estimates, following their initial report on the massive debut weekend. According to data gathered by the analyst firm, Rockstar's latest masterpiece has already sold over 53 million units, generating $4.7 billion in gross revenue. The list of astounding figures goes on: almost 7 million players have already spent over 50 hours in Leonida, and 250K of them have surpassed the 100-hour m",
-      "category": "Digital",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/grand-theft-auto-vi-53-million-units-4-7-billion-first-week-alinea-analytics/",
-      "original_author": "WCCFTech",
-      "published_at": "2026-11-28T15:30:00+00:00",
-      "created_at": "2026-11-28T20:47:14.293192+00:00"
-    },
-    {
-      "id": "8a8b6d13-5546-49b7-9fd1-a96bd3c1cf7a",
-      "title": "&lt;p&gt;Oliver Haslam has wri...",
-      "summary": "&lt;p&gt;Oliver Haslam has written about technology of all shapes and sizes for over 15 years, both online and in print....",
-      "key_points": [
-        "&lt;p&gt;Oliver Haslam has written about"
-      ],
-      "full_content": "&lt;p&gt;Oliver Haslam has written about technology of all shapes and sizes for over 15 years, both online and in print.&lt;/p&gt;&lt;p&gt;Having grown up using PCs and spending far too much money on graphics cards and fancy RAM, Oliver switched to the Mac with a G5 iMac. Nowadays, he uses both macOS and Windows depending on the job at hand. Oliver&amp;#39;s previous career in I.T. service management means he&amp;#39;s uniquely placed to understand the complexities of keeping a modern service online. Not that it stops him from getting grumpy when something stops working.&lt;/p&gt;&lt;p&gt;Passionate about mobile apps and the developer ecosystem, Oliver is always keen to try out the hottest new things to hit the various app stores.&lt;/p&gt;",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Oliver Haslam has written about technology of all shapes and sizes for over 15 years, both online and in print.&lt;/p&gt;&lt;p&gt;Having grown up using PCs and spending far too much money on graphics cards and fancy RAM, Oliver switched to the Mac with a G5 iMac. Nowadays, he uses both macOS and Windows depending on the job at hand. Oliver&amp;#39;s previous career in I.T. service management means he&amp;#39;s uniquely placed to understand the complexities of keeping a modern service on",
-      "category": "Digital",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/banned-nvidia-blackwell-ai-racks-surface-in-china-data-center-tied-to-usd14m-loan-and-alleged-spy-alice-huang",
-      "original_author": "Tom's Hardware",
-      "published_at": "2026-11-28T15:22:32+00:00",
-      "created_at": "2026-11-28T20:47:14.293145+00:00"
-    },
-    {
-      "id": "38391e1c-76fe-45c4-b12c-b17dc29856f4",
-      "title": "IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手...",
-      "summary": "IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布 ，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。 ▲ IT之家...",
-      "key_points": [
-        "IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 "
-      ],
-      "full_content": "IT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布 ，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍 针对近日关于星芒 OSTA O1 Pro 开售 3 天首销激活销量约 4700 台的爆料，刘赫回应：“ 呵呵，不予置评。 ” 参考IT之家此前报道，OSTA O1 Pro 提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1/1.28\" RYYB 主摄 + 50Mp 3.7X RYYB 潜望长焦 + 红枫镜头。 新机还搭载麒麟 9030S 旗舰 τ 芯片，提供至高 16GB+1TB 规格可选，手机内置 7000mAh 电池，支持 66W 有线充电 + 无线充电；首发搭载 HarmonyOS 7 AI 先锋版，支持全新 AI 交互、系统主动智能和长期陪伴成长。 延伸阅读 华为全新子品牌 OSTA 星芒于 2026 年 11 月 20 日在鸿蒙智行享界 V8 及星芒品牌发布会上正式发布，品牌总经理刘赫也在该发布会上首次登台亮相。据官方介绍，OSTA 取自 Original（原创）、Smart（智能）、Technology（科技）、Accessible（触手可及）四个关键词的首字母。 星芒以“Come As You Are，自有光芒”为品牌口号，定位面向 AI 浪潮下愿意尝鲜、敢于表达、追求同频对话的先锋人群，聚焦中高端市场，并不走低价走量的路线。华为常务董事、终端 BG 董事长余承东表示，星芒将主打原创、智能、科技和触手可及等特性。 在华为终端版图中，OSTA 星芒与“HUAWEI”品牌构成并列的双品牌架构的另一极，两者差异化定位、互补发展，共享麒麟芯片、鸿蒙操作系统、昆仑玻璃、红枫影像等技术底座与品质标准。外界曾将星芒解读为“第二个荣耀”，但有分析认为，星芒接到的并非冲出货量的任务，现阶段更侧重建立品牌认知、培育用户并验证新的 AI 技术与产品体验。 关于首销激活量约 4700 台的说法，来自数码博主 @数码闲聊站，其统计周期为 W47，即 2026 年 11 月 16 日至 11 月 22 日。 OSTA O1 Pro 提供 12GB+256GB、12GB+512GB、16GB+512GB 和 16GB+1TB 四个版本，首发价分别为 5499 元、6499 元、7299 元和 8799 元。该机与华为 Pura X View 均采用麒麟 9030S 芯片和 6.39 英寸阔直屏，不过 O1 Pro 未配备超广角镜头，起售价较后者低 500 元，并提供后者没有的 16GB 运行内存版本。 针对价格质疑，刘赫此前曾在微博评论区回应称，他宁愿先把产品做好一点，“便宜未必是创新的方向”，并表示星芒选择创新优先；他还提到 O1 Pro 的 16GB 版本开售当天已在全平台售罄，部分线下门店供货偏少。",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nIT之家 11 月 28 日消息，首款为 AI 而生的鸿蒙手机 —— 华为星芒 OSTA O1 Pro 已于 11 月 20 日下午正式发布 ，叠加国补后 4999 元起。华为星芒品牌总经理刘赫也已开通微博，持续解答网友疑惑。 ▲ IT之家开箱：华为全新子品牌星芒 OSTA O1 Pro 手机实拍 针对近日关于星芒 OSTA O1 Pro 开售 3 天首销激活销量约 4700 台的爆料，刘赫回应：“ 呵呵，不予置评。 ” 参考IT之家此前报道，OSTA O1 Pro 提供星芒紫、星云白、星空黑三款配色；配备一块 6.39 英寸 16:9.5 比例 1.5K LTPS 直屏；后置 200Mp 1/1.28\" RYYB 主摄 + 50Mp 3.7X RYYB 潜望长焦 + 红枫镜头。 新机还搭载麒麟 9030S 旗舰 τ 芯片，提供至高 16GB+1TB 规格可选，手机内置 7000mAh 电池，支持 66W 有线充电 + 无线充电；首发搭载 HarmonyOS 7 AI 先锋版，支持全新 AI 交互、系统主动智能和长期陪伴成长。 延伸阅读 华为全新子品牌 OSTA 星芒于 2026 年 ",
-      "category": "AI",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/034/026.htm",
-      "original_author": "IT之家",
-      "published_at": "2026-11-28T15:21:38+00:00",
-      "created_at": "2026-11-28T20:47:14.294456+00:00"
-    },
-    {
-      "id": "880fff94-d95b-49c5-bfc7-746b46ca1064",
-      "title": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 ...",
-      "summary": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现...",
-      "key_points": [
-        "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic "
-      ],
-      "full_content": "多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明。",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n多位计算机科学家称，前沿 AI 实验室如 OpenAI 和 Anthropic 可能发现了能破坏互联网通信安全的算法。德州奥斯丁的计算机科学家 Scott Aaronson 称他从多个可信来源确认 AI 实验室拥有一个或多个颠覆性的重大发现。AI 实验室的目标与 RSA 等公钥加密系统相关。研究人员称，他们听说前沿 AI 实验室发现了能在多项式时间内破解公钥加密的算法。公钥加密是互联网应用安全的基础，它所依赖的数学问题对传统计算机而言几乎不可能在合理的时间内解决。如果一种算法能在多项式时间内解决这些问题，情况将会彻底改变，互联网所依赖的安全基础可能随之动摇。最坏的情况将是 P = NP 被证明。",
-      "category": "AI",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=86019",
-      "original_author": "Solidot (科技)",
-      "published_at": "2026-11-28T15:03:53+00:00",
-      "created_at": "2026-11-28T20:47:14.294529+00:00"
     }
   ]
 }
