@@ -1,7 +1,43 @@
 {
-  "updated_at": "2026-12-25T19:10:51.259258+00:00",
+  "updated_at": "2026-12-26T06:56:14.403356+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "ecd9cb09-63c9-4c6e-9447-b0fa60fa6b05",
+      "title": "SIA就美国国会通过多项半导体出口管制法案发表声明：支持但呼吁精准实施",
+      "summary": "美国半导体行业协会（SIA）肯定《芯片安全法》《AI OVERWATCH法》等出口管制立法，同时强调需与产业界协作确保措施精准、可预测、与盟友协调。",
+      "key_points": [
+        "SIA支持出口管制立法维护国家安全",
+        "呼吁避免过度限制损害美国产业竞争力",
+        "强调需与盟友协同、保持政策可预测性"
+      ],
+      "full_content": "Microsoft's increasingly stringent Windows 11 hardware requirements haven't stopped enthusiasts from finding ingenious ways to breathe new life into decades-old PCs. The latest example comes courtesy of WinPOPBit 1.1, an open-source utility that reportedly enables even the earliest x86-64 processors from 2003 to run Windows 11 26H2 and newer builds. WinPOPBit 1.1 Brings Windows 11 26H2 and 27H2 to Ancient AMD and Intel CPUs by Working Around Missing CPU Instructions As demonstrated by Bob Pony on X, Microsoft's Windows 11 27H2 Insider Build 29728 can run on a system equipped with a Socket 754 AMD Athlon 64 processor and an [&hellip;] Read full article at https://wccftech.com/windows-11-26h2-can-now-run-on-23-year-old-amd-athlon-64-cpus-thanks-to-winpopbit-1-1/",
+      "ai_summary": "发生了什么：美国半导体行业协会（SIA）就国会近期通过的《芯片安全法》《AI OVERWATCH法》《MATCH法》等一系列半导体出口管制法案发表正式声明。SIA肯定立法在保护美国国家安全、防止尖端芯片技术被用于军事目的方面的必要性，但也明确指出部分条款存在‘过度宽泛、缺乏技术细节、未充分协调盟友’等问题，可能对美国半导体企业的全球市场份额、研发投入回报及供应链韧性造成反向冲击。\n\n为什么重要：SIA作为代表英特尔、AMD、英伟达、高通、美光等几乎所有美国头部半导体企业的行业协会，其立场具有风向标意义。此次声明并非简单反对管制，而是提出‘建设性参与框架’：要求管制清单基于具体技术参数（如算力、互联带宽、精度）而非模糊概念；要求审批流程透明化、时限明确化；要求与日本、荷兰、韩国等关键盟友同步更新管制政策，避免美国企业单方面让出市场。这反映出美国半导体产业界正试图在‘国家安全’与‘商业生存’之间寻找动态平衡点。\n\n对行业有什么影响：第一，将推动美国商务部工业与安全局（BIS）在最终规则制定中增加‘技术咨询委员会’（TAC）机制，吸纳产业专家参与阈值设定；第二，加速全球半导体供应链‘三轨化’：高端（美/荷/日联盟）、中端（中韩台自主生态）、基础（全球通用制程），中国企业将更坚定推进28nm及以上成熟制程的设备、材料、EDA全面国产替代；第三，倒逼中国半导体企业提升‘合规竞争力’——建立符合国际标准的出口管制合规体系（如EAR分类、许可证申请、内部审计），以争取在非敏感技术领域继续与美企合作。这场博弈的本质，已从‘能否买到设备’升级为‘能否被信任参与全球技术治理’。",
+      "category": "Semiconductor",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation/",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-25T21:01:16+00:00",
+      "created_at": "2026-12-26T06:56:06.964694+00:00"
+    },
+    {
+      "id": "53dcb395-1ee3-4177-a086-151becda0d98",
+      "title": "小米18首销10天激活15.6万台，日均销量略超华为Mate X8",
+      "summary": "数码博主爆料显示，小米18开售10天累计激活销量15.6万台，日均约1.56万台；华为Mate X8开售17天达20.1万台，日均约1.18万台，小米短期动销更快。",
+      "key_points": [
+        "小米18首销10天激活15.6万台",
+        "华为Mate X8首销17天激活20.1万台",
+        "小米日均销量（1.56万）高于华为（1.18万）"
+      ],
+      "full_content": "An NVMe SSD from a household name like Samsung ensures reliability and longevity for the buyer, which is why these often come stamped with a premium. Unfortunately, one user reports that Windows issued a drive failure warning after his 1TB 980 PRO’s SSD health dropped to just 0 percent, operating at just 55°C and 129,361GB of total host writes. While any solid-state drive is prone to malfunction at any stage, there’s a possibility that the 980 PRO’s failure could stem from buggy firmware. It’s not just the 980 PRO that prematurely failed due to buggy firmware, but the 990 PRO [&hellip;] Read full article at https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware/",
+      "ai_summary": "发生了什么：微博知名数码博主‘数码闲聊站’于2026年12月26日发布数据，对比两款旗舰机型市场表现：小米18于12月10日发布并同步开售，截至12月20日（10天）累计用户激活量为15.6万台；华为Mate X8（文中代号‘X8’）于11月24日发布、12月4日开售，截至12月20日（17天）激活量为20.1万台。经换算，小米18日均激活约1.56万台，华为Mate X8日均约1.18万台，前者短期动销速率更高。\n\n为什么重要：‘累计激活销量’是比厂商出货量更真实的终端销售指标，反映消费者实际购买与开机意愿。小米18起售价5499元，定位高性能直板旗舰；华为Mate X8为万元级折叠屏（12999元起），两者客群本不重叠。但小米在低价位段展现出更强的渠道渗透力与用户转化效率，侧面印证其线下门店扩张、AI影像功能营销及‘性价比旗舰’心智的持续强化。而华为虽总量更高，但日均销量被稀释，或反映折叠屏仍处‘尝鲜期’，用户决策周期更长、换机门槛更高。\n\n对行业有什么影响：第一，加剧安卓阵营旗舰‘性能军备竞赛’——小米以骁龙8 Gen4+LPDDR5X+UFS 4.1组合主打极致性能，倒逼vivo、OPPO加速自研影像芯片与散热技术落地；第二，凸显折叠屏商业化仍需突破：华为虽技术领先，但需通过软件生态（如鸿蒙PC协同）、内容适配（视频/游戏分屏）、耐用性教育降低用户顾虑；第三，反映中国手机市场‘双轨分化’深化：2000–6000元档靠硬参数与AI功能驱动快速换机，8000元以上档靠形态创新与品牌溢价驱动慢周期消费。这对供应链厂商意味着——中低端SoC与屏幕需求稳中有升，高端铰链、UTG玻璃、小型化电池将成新战场。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/047/873.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-25T19:56:41+00:00",
+      "created_at": "2026-12-26T06:56:06.964699+00:00"
+    },
     {
       "id": "24554524-611b-42ef-b35d-13ce4450c3ff",
       "title": "iQOO 16R中屏性能旗舰曝光：6.59英寸185Hz屏+9100mAh电池",
@@ -37,6 +73,24 @@
       "original_author": "@Semiconductor Digest",
       "published_at": "2026-12-25T16:54:23+00:00",
       "created_at": "2026-12-25T19:10:33.644874+00:00"
+    },
+    {
+      "id": "274b7525-11cd-4c97-9551-e241fe956af5",
+      "title": "Gigaphoton升级Fabscape平台，支持激光数据实时接入AI故障检测系统",
+      "summary": "Gigaphoton发布Fabscape 15版，可提取光刻机曝光过程中的激光数据并实时推送至客户FDC系统，助力AI驱动的良率提升。",
+      "key_points": [
+        "Fabscape 15支持曝光级激光数据提取",
+        "通过SECS插件直连客户FDC系统",
+        "为AI模型训练提供高分辨率、分析就绪数据"
+      ],
+      "full_content": "The controversy surrounding Anthropic's increasingly restrictive AI safeguards is heating up. A Stanford University researcher has accused Claude Opus of silently removing critical information from a scientific training dataset, allegedly over biosafety concerns, without informing the researchers working on the project. Claude Opus Allegedly Removed Entire Protein Sequences From An AI Training Dataset Without Notifying Researchers In a viral post on X that has already amassed over 1.6 million views at the time of writing, Stanford computer science PhD student Fang Wu revealed that his team discovered troubling behavior while developing Proteo-R2, a foundation model specializing in protein reasoning. According [&hellip;] Read full article at https://wccftech.com/anthropics-claude-opus-accused-of-silently-removing-scientific-training-data-over-alleged-biosafety-concerns-stanford-researcher-warns/",
+      "ai_summary": "发生了什么：光刻光源厂商Gigaphoton发布Fabscape软件平台第15版，核心升级是实现‘曝光级激光数据’（Exposure-Level Laser Data）的实时提取与结构化处理。新版本能从光刻机在每片晶圆曝光过程中采集的原始激光运行数据中，精准分离出与当前曝光shot直接相关的参数（如能量稳定性、脉冲波形、波长漂移），并经标准化清洗后，通过SECS/GEM协议实时推送至客户现有的故障检测与分类（FDC）系统。下一步，Gigaphoton正开发‘单次曝光快照’（Per-Shot Snapshot）功能，将数据粒度从‘每秒’提升至‘每次曝光’，为AI模型提供前所未有的高分辨率输入。\n\n为什么重要：半导体制造正从‘经验驱动’迈向‘数据驱动’，而数据质量决定AI效能上限。过去，FDC系统主要依赖设备PLC日志与传感器粗粒度读数，缺失关键工艺扰动源——光源波动。Fabscape 15首次将光刻这一最昂贵工序的‘心脏数据’数字化、实时化、API化，使AI不仅能识别‘某台光刻机异常’，更能精确定位‘第3274次曝光时能量下降0.8%导致局部CD偏差’，从而将良率分析从‘相关性’推向‘因果性’。\n\n对行业有什么影响：第一，将重塑光刻机厂商商业模式——从‘卖硬件’转向‘卖数据洞察服务’，Gigaphoton可基于Fabscape数据提供光源健康度预测、工艺窗口优化建议等增值服务；第二，倒逼FDC与APC（先进过程控制）系统厂商升级数据管道，支持毫秒级流式处理与多源异构数据融合（如激光数据+腔体压力+晶圆图像）；第三，为晶圆厂建立‘数字孪生光刻单元’奠定基础：通过激光数据+物理模型+AI仿真，虚拟复现每一次曝光的光场分布，实现缺陷根因的100%可追溯。这标志着半导体智能制造正从‘被动报警’迈入‘主动处方’时代。",
+      "category": "Foundry",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/gigaphoton-enhances-laser-data-delivery-capabilities-of-fabscape/",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-25T16:54:23+00:00",
+      "created_at": "2026-12-26T06:56:06.964708+00:00"
     },
     {
       "id": "0c933af1-2758-4c1d-9087-fbdb9879f759",
@@ -91,6 +145,24 @@
       "original_author": "@WCCFTech",
       "published_at": "2026-12-25T15:00:00+00:00",
       "created_at": "2026-12-25T19:10:33.644841+00:00"
+    },
+    {
+      "id": "064d9d2b-8603-411b-9dcd-0d41b29d6723",
+      "title": "三星980 Pro SSD健康度归零故障，疑因固件缺陷致 prematurely 失效",
+      "summary": "用户报告三星1TB 980 PRO SSD在仅写入129TB、温度正常（55°C）情况下健康度骤降至0%，疑似由固件Bug引发早期失效，990 PRO亦有类似案例。",
+      "key_points": [
+        "三星980 PRO SSD健康度突降至0%",
+        "总写入量仅129TB，远低于标称耐久值",
+        "业界怀疑系固件缺陷导致非预期失效"
+      ],
+      "full_content": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &lt;br&gt; Early work years were spent in artwork and reprographics but in the late noughties, Mark started to blog about computers, Taiwanese food culture, and guitar design. This activity led to a full-time position writing about breaking PC tech news for HEXUS, for the best part of a decade. When HEXUS was abruptly closed, Mark helped with the foundation of Club386, before finding a new home at Tom&#039;s Hardware.&lt;br&gt; &lt;br&gt; When not wearing through the keycap legends on his PC keyboards, Mark can be found wandering the computer malls of Taiwan&#039;s neon-lit conurbations and enjoying local and international cuisine.&lt;/p&gt;",
+      "ai_summary": "发生了什么：一名用户在WCCFTech报道中披露，其使用的三星1TB 980 PRO NVMe固态硬盘在运行过程中被Windows系统触发‘驱动器故障警告’，CrystalDiskInfo等工具显示SSD健康度（Health）为0%，SMART数据显示总主机写入量（Host Writes）仅为129,361GB（约129TB），工作温度稳定在55°C。该型号官方标称耐久度为600TBW（Terabytes Written），实际使用量不足标称值的22%，属显著提前失效。报道指出，同类问题亦出现在更新的990 PRO型号上，初步指向固件层面存在未公开的稳定性缺陷。\n\n为什么重要：三星980 PRO曾是消费级PCIe 3.0 SSD标杆产品，以其高性能与可靠性广受信赖。此次集中性早期失效事件若属实，不仅损害消费者信心，更暴露了NVMe SSD在固件算法（如磨损均衡、坏块管理、电源故障恢复）等‘软实力’环节的脆弱性。在数据中心与AI工作站日益依赖NVMe作为缓存/本地存储的今天，固件缺陷可能引发比硬件故障更隐蔽、更难复现的系统级崩溃风险，尤其在断电、高负载、长时间运行等边缘场景下。\n\n对行业有什么影响：首先，将推动SSD厂商加强固件灰盒测试与长期压力验证，尤其是针对不同主控（三星自研 vs Phison/Eldor）与NAND颗粒组合的兼容性；其次，加速行业对‘可验证固件更新（Verified Firmware Updates）’与‘固件安全启动（Secure Boot for Firmware）’标准的采纳，防止恶意或错误固件注入；第三，促使终端用户与IT采购部门在选型时更重视第三方固件版本追踪（如Firmware Revision History）与社区故障报告（如Reddit r/SSD），而非仅依赖理论MTBF参数。长远看，这起事件或成为NVMe SSD从‘黑盒存储’迈向‘可审计、可验证、可维护’基础设施的关键转折点。",
+      "category": "Semiconductor",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/samsung-980-pro-1tb-0-percent-health-129tb-buggy-firmware/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-25T15:00:00+00:00",
+      "created_at": "2026-12-26T06:56:06.964672+00:00"
     },
     {
       "id": "beb56c5e-a5cb-47ec-9e7d-1d911f5ecdc7",
@@ -5183,78 +5255,6 @@
       "original_author": "@WCCFTech",
       "published_at": "2026-12-02T17:00:00+00:00",
       "created_at": "2026-12-03T05:12:18.580909+00:00"
-    },
-    {
-      "id": "1417a95c-1490-4bce-a7fa-1b6043f8580e",
-      "title": "Xbox GDK更新支持AMD FSR 4，开发者可灵活选择INT8模型平衡画质与性能",
-      "summary": "Xbox Game Development Kit正式集成AMD FSR 4机器学习超分技术，提供Full INT8与Lite INT8双模型选项，让开发者可根据游戏需求在GPU性能与视觉质量间自由取舍。",
-      "key_points": [
-        "FSR 4支持Full INT8与Lite INT8两种模型，后者体积减半、计算需求更低",
-        "GDK更新使Xbox Series X|S开发者可原生调用FSR 4，无需额外集成",
-        "Rockstar已在其Xbox版《GTA VI》中应用FSR 4"
-      ],
-      "full_content": "Undead Labs has announced today that, following its return to independence from Xbox, State of Decay 3 will launch in early access on March 2, 2027 (for Steam and Microsoft Store on PC; console versions will come with version 1.0), published by Secret Mode. Founded in 2020 and publicly launched in March 2021, Secret Mode began as Sumo Group's publishing arm. After Tencent acquired Sumo in 2022, Secret Mode became a fully independent publisher in March 2025, following its purchase by private equity firm Emona Capital. Its breakout releases include the cozy puzzle game A Little to the Left and [&hellip;] Read full article at https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027/",
-      "ai_summary": "发生了什么：微软Xbox首席技术官Scott Van Vliet宣布Game Development Kit（GDK）正式集成AMD最新FSR 4机器学习超分技术。此次集成并非简单封装，而是提供了两种优化模型：Full INT8模型提供最高画质与精度，适用于对视觉表现要求严苛的3A大作；Lite INT8模型则在保持核心算法的前提下，将模型体积压缩至不足前者一半，所需GPU算力显著降低，更适合Xbox Series S等性能受限平台。开发者可在GDK中直接调用任一模型，根据目标帧率、分辨率与画质预算动态选择，实现‘一引擎、多配置’的高效开发。据悉，Rockstar Games已在Xbox Series S版《GTA VI》中率先应用该技术，验证其在复杂开放世界场景下的稳定性。\n\n为什么重要：FSR 4的GDK原生集成，标志着主机游戏超分技术从‘厂商附加功能’进化为‘平台级基础设施’。此前，FSR 3等技术需开发者自行集成SDK并适配，存在兼容性风险与开发成本。而GDK级支持意味着FSR 4已成为Xbox平台的标准能力，所有通过Xbox认证的游戏均可无缝启用，极大降低了技术采纳门槛。更重要的是，双模型策略体现了微软对主机硬件多样性的务实认知——Series X与Series S性能差距悬殊，统一强制Full INT8将牺牲S版体验，而Lite模型则确保次世代画质普惠所有玩家，巩固Xbox‘全玩家覆盖’的生态定位。\n\n对行业有什么影响：对AMD，此举是FSR生态的重大胜利，使其技术深度绑定Xbox平台，与NVIDIA DLSS形成差异化竞争（DLSS更侧重PC高端市场）；对游戏开发商，FSR 4降低跨平台开发复杂度，同一套超分逻辑可适配Xbox与PC，加速3A大作多平台同步发售；对玩家，尤其是Series S用户，Lite INT8模型将显著提升《GTA VI》等大型游戏的帧率稳定性，让次世代体验不再局限于高端硬件。长远看，主机平台对机器学习超分的标准化，将加速AI图形技术从‘炫技演示’走向‘基础设施’，为未来神经渲染、AI生成内容（AIGC）在主机端的普及铺平道路。",
-      "category": "GPU",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/xbox-series-x-s-shader-performance-gains-mesa-aco-compiler/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-12-02T16:48:25+00:00",
-      "created_at": "2026-12-03T05:12:18.580913+00:00"
-    },
-    {
-      "id": "5c1653a4-a0a9-49b3-be6e-645649f33dfd",
-      "title": "现代汽车启用30年来韩国首座新建电动车工厂，年产能20万辆并推广AI智能范本",
-      "summary": "现代汽车耗资20亿美元在蔚山建成全新电动车工厂，年产能20万辆，集成AI与机器人技术，将作为智能工厂范本推广至全球生产基地。",
-      "key_points": [
-        "现代蔚山新厂为韩国30年来首座新建整车厂，投资20亿美元",
-        "工厂集成AI与机器人，将作为全球生产基地智能升级范本",
-        "投产车型含Genesis GV90，助力现代韩国本土年产能破200万辆"
-      ],
-      "full_content": "Undead Labs has announced today that, following its return to independence from Xbox, State of Decay 3 will launch in early access on March 2, 2027 (for Steam and Microsoft Store on PC; console versions will come with version 1.0), published by Secret Mode. Founded in 2020 and publicly launched in March 2021, Secret Mode began as Sumo Group's publishing arm. After Tencent acquired Sumo in 2022, Secret Mode became a fully independent publisher in March 2025, following its purchase by private equity firm Emona Capital. Its breakout releases include the cozy puzzle game A Little to the Left and [&hellip;] Read full article at https://wccftech.com/state-of-decay-3-secret-mode-pc-early-access-march-2027/",
-      "ai_summary": "发生了什么：现代汽车于2026年12月正式启用其在韩国蔚山建设的全新电动汽车专属工厂。这是现代自1996年以来在韩国境内建造的首座全新整车厂，总投资额达20亿美元（约合133.5亿元人民币），占地55万平方米，最大年产能20万辆纯电车型，首期投产车型包括全新豪华电动SUV Genesis GV90。该工厂被明确定义为‘标杆智能工厂’，全面部署AI驱动的生产调度、视觉质检、预测性维护及协作机器人系统，并将作为技术范本向现代全球其他生产基地推广。新厂启用后，现代在韩国本土的整车年产能将突破200万辆。\n\n为什么重要：在全球电动车市场增速放缓、中国车企强势出海、欧美贸易壁垒加高的多重压力下，现代此举绝非简单产能扩张，而是战略级的‘技术主权’宣言。该工厂是蔚山老厂区数万亿韩元智能化改造计划的核心，旨在通过AI与自动化技术，对冲人力成本上升、罢工风险及供应链波动等传统制造业痛点。其‘AI工厂即服务’（Factory-as-a-Service）的推广模式，将现代从汽车制造商升级为智能制造解决方案提供商，开辟第二增长曲线。\n\n对行业有什么影响：首先，该工厂将加剧全球电动车制造领域的‘智能化军备竞赛’，倒逼比亚迪、特斯拉等对手加速AI工厂建设；其次，对半导体产业而言，工厂对工业AI芯片（如NVIDIA Jetson Orin）、机器视觉传感器、车规级MCU及实时操作系统（RTOS）的需求将爆发式增长；第三，韩国政府同步推出的4400亿韩元零部件电动化转型补贴，将加速本土半导体与功率器件厂商（如Key Foundry、Powerchip）切入现代供应链；最后，该案例为中国车企出海提供了新思路——从单纯产品出口，转向‘智能工厂整体解决方案’输出，提升全球价值链地位。",
-      "category": "Digital",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/036/239.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-12-02T16:48:25+00:00",
-      "created_at": "2026-12-03T05:36:13.916553+00:00"
-    },
-    {
-      "id": "56679816-246f-40dd-9629-13f72b535f32",
-      "title": "Qnity斥资8.4亿美元收购Meridian电子业务，强化AI芯片封装材料布局",
-      "summary": "Qnity以8.4亿美元现金收购Meridian电子业务，获得光学级导电/导热胶等关键封装材料技术，切入AI数据中心、半导体设备、航空航天等高增长领域，补强其Interconnect Solutions板块。",
-      "key_points": [
-        "收购标的专注环氧基光学/导电/导热胶，支撑高速数据传输与热管理",
-        "目标市场覆盖AI数据中心、半导体设备、航空航天，2026年营收预计1亿美元",
-        "交易预计2027年Q1完成，将立即增厚Qnity毛利率与EPS"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "发生了什么：Qnity Electronics于2026年12月宣布以8.4亿美元现金收购Meridian Adhesives集团旗下电子业务，该业务是全球领先的高性能电子胶粘剂供应商，核心产品包括光学级环氧胶（用于光模块耦合）、电导性胶（用于芯片互连）及热界面材料（TIM）。此次收购直接服务于AI时代对先进封装的爆发性需求——随着Chiplet、2.5D/3D封装普及，传统焊料无法满足微米级精度、低应力、高导热等要求，而Meridian的特种胶粘剂已成为HBM堆叠、CoWoS-L基板、光引擎集成等关键工艺的‘隐形冠军’材料。交易完成后，Qnity Interconnect Solutions板块将新增热管理与先进封装两大高增长平台，服务客户涵盖英伟达、AMD、台积电等头部半导体企业。\n\n为什么重要：这起并购精准卡位半导体后摩尔时代的‘材料瓶颈’。在晶体管微缩趋近物理极限的当下，先进封装已成为提升算力的核心路径，而封装材料的性能直接决定芯片良率、功耗与可靠性。Meridian产品已通过台积电‘卓越技术开发与生产支持奖’认证，证明其技术实力与供应链地位。对Qnity而言，此举不仅拓展了$1.2B服务市场，更使其从‘连接器供应商’升级为‘系统级热与信号完整性解决方案商’，客户黏性从硬件采购延伸至工艺联合开发，形成97%的五年客户留存率护城河。\n\n对行业有什么影响：对上游材料商，此次收购将加剧特种电子化学品领域的整合趋势，日本住友电木、德国汉高、美国杜邦等巨头或加速并购补强；对中游封测厂（如日月光、矽品），Qnity的材料+工艺协同能力将提升其Chiplet集成服务附加值；对下游AI芯片公司，更可靠的国产替代材料有望缓解HBM封装良率焦虑，加速GB200等新一代GPU的量产爬坡。长远看，材料—设计—制造—封装的垂直协同，将成为AI芯片竞争的新维度，单纯比拼晶体管数量的时代正在落幕。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/qnity-to-acquire-meridian-electronics-business-for-840-million/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-12-02T16:30:00+00:00",
-      "created_at": "2026-12-03T05:12:18.580891+00:00"
-    },
-    {
-      "id": "c6aeaec5-6b4b-4e48-9227-549434ccf078",
-      "title": "尼康发布Z70 APS-C旗舰相机：4100万像素+120张/秒连拍+8K60p RAW内录",
-      "summary": "尼康Z70是首款搭载4100万像素背照式CMOS与EXPEED 7引擎的APS-C相机，支持120张/秒高速连拍、8K60p RAW视频内录、5轴机身防抖及120fps高刷EVF，售价13999元。",
-      "key_points": [
-        "4100万像素APS-C传感器，最高120张/秒连拍（690万像素JPEG）",
-        "首款支持8K60p RAW内录的APS-C机型，支持ProRes RAW/H.265",
-        "配备5轴IBIS，防抖补偿达7.5档，EVF刷新率达120fps"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "发生了什么：尼康于2026年12月3日正式发布Z70无反相机，定位为Z系列APS-C画幅旗舰。该机搭载全新4100万像素背照式CMOS传感器，配合EXPEED 7图像处理器，实现APS-C机型中最高的有效像素与最快的连拍性能（电子快门下120张/秒，输出约690万像素JPEG；全像素RAW+JPEG达17张/秒，缓存超1000张）。视频方面，Z70成为全球首款支持机内8K/60p 12bit RAW录制的APS-C相机，同时提供超采样4K/60p与4K/120p，并支持N-RAW、ProRes RAW、ProRes 422及H.265等多种编码格式。机身集成5轴机身防抖（IBIS），补偿效果达7.5档，配备120fps高刷新率电子取景器（EVF）及双CFexpress Type-B卡槽。\n\n为什么重要：Z70的发布标志着APS-C画幅相机正式迈入‘高性能全能型’新纪元。它打破了APS-C与全画幅在分辨率、连拍、视频规格上的传统界限，将原本属于高端全画幅机型（如Z9）的核心技术下放，极大提升了APS-C系统的生产力上限。尤其在视频创作领域，8K RAW内录能力使Z70成为预算有限但追求专业画质内容创作者的理想选择，填补了中端市场高规格视频机型的空白。其强大的自动对焦系统（493点，支持人/动物识别与自定义追踪参数）与操作逻辑（旋转多功能选择器、Fn3一键数字增距）也显著提升了专业工作流效率。\n\n对行业有什么影响：Z70将加剧APS-C市场的高端化竞争，迫使佳能、索尼等厂商加速更新RF-S与E卡口APS-C产品线；其成功将验证‘高像素+高速+高规格视频’三位一体的产品策略，引导行业从单纯参数比拼转向综合体验优化；对消费者而言，它大幅降低了专业影像创作的门槛，使更多摄影爱好者与独立视频团队能以合理成本获得接近全画幅旗舰的性能；此外，Z70对CFexpress Type-B卡的深度支持，也将进一步推动高速存储生态的普及与价格下探。",
-      "category": "Digital",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/036/240.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-12-02T16:30:00+00:00",
-      "created_at": "2026-12-03T05:36:13.916508+00:00"
     }
   ]
 }
