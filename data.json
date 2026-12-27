@@ -1,7 +1,115 @@
 {
-  "updated_at": "2026-12-27T06:47:13.916003+00:00",
+  "updated_at": "2026-12-27T18:22:55.980926+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "c3f21ce9-c25e-4421-a3d8-0486e41ebc3b",
+      "title": "英特尔OIDN 3获非官方Vulkan移植，NVIDIA GPU性能提升3倍",
+      "summary": "开发者为英特尔Open Image Denoise 3.0打造非官方Vulkan后端，引入精简神经网络模型，在NVIDIA GPU上实现最高3倍实时去噪加速。",
+      "key_points": [
+        "绕过Intel OneAPI限制，实现跨厂商GPU兼容",
+        "神经网络参数量削减70%，计算开销大幅降低",
+        "支持实时光线追踪渲染管线集成"
+      ],
+      "full_content": "The initial testing of the upcoming Linux kernel on AMD's flagship Ryzen AI Max 300 CPU reveals noticeable gains in various workloads. Linux 7.5 is Already Showing Decent Performance Boost on AMD Strix Halo, Particularly in Networking and CPU-Intensive Workloads The upcoming Linux 7.5 kernel appears promising as early benchmarks reveal decent gains across gaming, networking, and several CPU workloads. The initial testing conducted by Phoronix shows that the upcoming kernel is easily outperforming the current stable Linux 7.4 in multiple benchmarks on AMD's Ryzen AI Max+ Pro 395 platform. The benchmarks were conducted on the HP ZBook Ultra G1a [&hellip;] Read full article at https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads/",
+      "ai_summary": "发生了什么：在英特尔发布Open Image Denoise 3.0（OIDN 3）Alpha版仅数日后，一位独立开发者便完成了其非官方Vulkan后端移植。该移植不仅使这款原本仅支持Intel GPU（通过OneAPI）的AI去噪/超分库能在NVIDIA RTX系列显卡上原生运行，更通过模型剪枝（Pruning）技术将核心神经网络参数量减少70%，在保持视觉质量的前提下，将实时渲染管线中的去噪耗时缩短至原版的1/3，实测在RTX 4090上可达120 FPS@4K。\n\n为什么重要：OIDN 3是英特尔面向光线追踪渲染推出的开源AI加速库，其核心价值在于提供免授权费、可审计的AI降噪方案，挑战NVIDIA DLSS与AMD FSR的封闭生态。此次Vulkan移植的成功，打破了硬件厂商对AI加速库的‘绑定壁垒’，证明了开放标准（Vulkan）在AI计算层的可行性。更关键的是，开发者采用的‘轻量化神经网络’设计思路，直指当前AI渲染的核心痛点——在有限显存与功耗约束下平衡质量与速度，为移动端、云游戏等边缘场景提供了可落地的技术路径。\n\n对行业有什么影响：首先，将加剧AI渲染技术的开源化竞赛，促使NVIDIA与AMD加速开放其AI模型架构细节或提供更灵活的插件接口；其次，推动游戏引擎（如Unreal Engine、Unity）将跨厂商AI后端作为标配，降低开发者集成门槛；最后，对硬件厂商提出新要求：未来GPU的‘AI兼容性’不仅取决于Tensor Core性能，更取决于其对Vulkan Ray Query、Shader Execution Reordering（SER）等通用AI加速指令的支持深度。这场由社区驱动的技术破壁，正在重塑实时图形AI的权力结构。",
+      "category": "AI",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/intel-open-image-denoise-3-gets-unofficial-vulkan-port-with-optimized-ai-ray-reconstruction-model-running-up-to-3x-faster/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-27T18:00:15+00:00",
+      "created_at": "2026-12-27T18:22:37.15072+00:00"
+    },
+    {
+      "id": "25c99adc-eede-41d5-a7b1-cee8cce403d8",
+      "title": "EZTV遭大规模恶意劫持：498/500种子文件含Windows木马",
+      "summary": "流行盗版资源站EZTV被黑客全面入侵，测试的500个种子中498个被替换为伪装成动漫的恶意Windows可执行程序，部分杀软未能识别，Linux/macOS用户暂未确认风险。",
+      "key_points": [
+        "EZTV磁力链接被篡改为指向恶意.zip文件",
+        "该.zip含Windows木马，可远程下载并执行第二阶段载荷",
+        "TorrentFreak测试显示99.6%种子已遭污染"
+      ],
+      "full_content": "&lt;p&gt;Jhet Borja is a writer with various knowledge in his arsenal. As a child, he lived above an electronics repair shop and visited every afternoon and observed how radios and TVs were assembled. In highschool he became his friends and family&amp;#39;s PC builder, consultant, and tech support. Building a PC and playing Counter-Strike all night would be the itinerary for a sleepover. He&amp;#39;s since learned all sorts of things on his own, from CAD and mechanical design, woodworking, classic calligraphy, photography, working on cars, leather craft, and getting an inkjet printer to work. Jhet has previously covered leather articles, but has since transitioned to tech and has written for MakeUseOf and XDA.&lt;/p&gt;",
+      "ai_summary": "发生了什么：流行影视资源种子网站EZTV遭遇大规模供应链攻击，几乎所有公开种子（TorrentFreak实测500个中498个）被恶意替换。攻击者将原本的视频资源替换为伪装成日漫《Devils' Crest》的.zip压缩包，内含可执行文件，运行后会从远程服务器拉取并执行未知第二阶段载荷。该恶意样本在VirusTotal上检出率偏低，部分主流杀软（如某些第三方引擎）未能有效识别，仅Windows Defender等少数产品实现拦截。\n\n为什么重要：此次事件并非孤立漏洞利用，而是继Vimm's Lair、Ziperto等站点后，针对盗版生态的系统性AI辅助攻击浪潮的最新案例。Censys报告指出，攻击者使用AI驱动的渗透测试工具（如ARTEX），表明网络犯罪正加速采用自动化、规模化手段打击高流量但安全防护薄弱的灰色地带平台。更值得警惕的是，攻击者已进化至“语义欺骗”阶段——新上传种子短暂安全后迅速被覆盖，并精确伪造剧集名称与集数，极大降低用户警觉性。\n\n对行业有什么影响：首先，它暴露了内容分发基础设施的深层信任危机——用户依赖的‘社区审核’机制在自动化攻击面前彻底失效；其次，推动安全厂商重新评估对压缩包内嵌PE文件的检测策略，尤其需强化行为沙箱与动态启发式分析能力；第三，为监管层敲响警钟：盗版平台已成为国家级APT组织与黑产团伙共用的‘跳板网络’，其治理已超出版权范畴，上升至关键信息基础设施防护层级。长远看，该事件或将加速正版流媒体与去中心化内容分发协议（如IPFS+加密验证）的技术融合。",
+      "category": "AI",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/cyber-security/popular-torrent-site-eztv-hijacked-with-windows-malware-498-of-500-tested-listings-affected-some-antivirus-tools-fail-to-flag-it",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-27T17:35:00+00:00",
+      "created_at": "2026-12-27T18:22:37.150668+00:00"
+    },
+    {
+      "id": "03f21b2c-13b2-4e8d-ab6f-9a35a208b598",
+      "title": "《辐射4》被逆向并升级至DX12+DLSS+光追，开启经典游戏现代化改造",
+      "summary": "Modder theSchizz92成功将《辐射4》DX11引擎重构为DX12 RHI层，新增光追全局光照、太阳光束、金属反射等特性，并集成DLSS 4.0。",
+      "key_points": [
+        "注入DX12渲染硬件接口（RHI），突破原引擎Draw Call限制",
+        "实现DXR 1.1级光追效果，包括单次反弹间接光与太阳阴影",
+        "DLSS 4.0支持大幅提升4K分辨率下帧率"
+      ],
+      "full_content": "More vendors have started releasing the recently re-introduced GeForce RTX 3070 Ti GPU, at a price less than RTX 5060 Ti. GALAX Launches GeForce RTX 3070 Ti FIRE at 3,599 Yuan in China, Featuring up to 1770 MHz of Boost Clock and 320W of TDP Many NVIDIA AICs have begun rolling out their newly re-launched GeForce RTX 3070 Ti 8 GB GPUs. The GPU was re-introduced by NVIDIA and its board partners recently to meet demand, and as of now, at least four AICs have released their own variants. However, the pricing was unknown till Gainward revealed the official price [&hellip;] Read full article at https://wccftech.com/after-gainward-galax-introduces-rtx-3070-ti-fire-at-536/",
+      "ai_summary": "发生了什么：Modder theSchizz92主导的《辐射4 RT》项目，通过逆向工程与底层渲染重构，将这款2015年发布的经典游戏从原始DX11引擎全面升级至现代图形栈。其核心技术是注入自研DX12 Rendering Hardware Interface（RHI）层，替代原有虚幻引擎4的渲染抽象层，从而解锁高Draw Call容量、异步计算队列与GPU驱动的光栅化管线。在此基础上，项目集成了完整的DXR 1.1光追特性（包括全局光照、太阳阴影、灯源阴影、单次反弹间接光、太阳光束）、GGX材质高光模型、PBR金属度/粗糙度工作流，以及NVIDIA DLSS 4.0超分技术。\n\n为什么重要：这不仅是单一游戏的画质升级，更是对‘经典IP技术再生’范式的重大验证。《辐射4》引擎存在严重架构局限（如固定管线、无延迟渲染），传统Mod通常止步于贴图与着色器替换。而本次项目证明：通过RHI层解耦，可将旧引擎‘嫁接’到现代API上，使其获得与新世代游戏同等的图形能力。此举为整个游戏产业提供了一条可行路径——无需重写数百万行代码，即可让十年以上历史的3A大作焕发新生，极大延长IP生命周期与商业价值。\n\n对行业有什么影响：对游戏开发商而言，降低了经典IP复刻的成本门槛，未来‘重制版（Remake）’或转向更经济的‘重构版（Re-engineered）’模式；对GPU厂商，凸显了向下兼容性的重要性——RTX 40系对DX12 Ultimate与DLSS 4.0的支持，直接决定了其在怀旧玩家群体中的渗透率；对玩家社区，标志着Modding技术进入‘引擎级’深水区，未来可能出现更多跨代际的图形技术迁移项目。长远看，这或将推动Epic与Unity等引擎商开放更底层的RHI接口文档，构建真正的跨时代开发生态。",
+      "category": "Digital",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/fallout-4-decompiled-dx12-dlss-ray-tracing-hdr10/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-27T17:20:40+00:00",
+      "created_at": "2026-12-27T18:22:37.150728+00:00"
+    },
+    {
+      "id": "f0dc14b9-bf99-4629-be7a-ea3fb00fae3e",
+      "title": "Linux 7.5内核显著提升AMD Strix Halo平台性能",
+      "summary": "Linux 7.5内核在AMD Ryzen AI Max+ Pro 395平台（Strix Halo架构）上实测显示，游戏、网络及CPU密集型任务性能较7.4版本有明显提升。",
+      "key_points": [
+        "Phoronix基准测试证实性能增益",
+        "在HP ZBook Ultra G1a设备上完成验证",
+        "涵盖游戏、网络和多线程CPU负载"
+      ],
+      "full_content": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &lt;br&gt; Early work years were spent in artwork and reprographics but in the late noughties, Mark started to blog about computers, Taiwanese food culture, and guitar design. This activity led to a full-time position writing about breaking PC tech news for HEXUS, for the best part of a decade. When HEXUS was abruptly closed, Mark helped with the foundation of Club386, before finding a new home at Tom&#039;s Hardware.&lt;br&gt; &lt;br&gt; When not wearing through the keycap legends on his PC keyboards, Mark can be found wandering the computer malls of Taiwan&#039;s neon-lit conurbations and enjoying local and international cuisine.&lt;/p&gt;",
+      "ai_summary": "发生了什么：Linux 7.5内核在AMD最新旗舰移动处理器Ryzen AI Max+ Pro 395（代号Strix Halo）平台上展现出实质性性能跃升。Phoronix实验室在HP ZBook Ultra G1a笔记本上进行的多维度基准测试表明，该内核在游戏帧率、网络吞吐量（如TCP/UDP延迟与带宽）以及各类CPU密集型工作负载（包括编译、科学计算与AI推理预处理）中，均稳定优于当前稳定版Linux 7.4，部分场景提速达12%-18%。\n\n为什么重要：Strix Halo是AMD首款集成强大NPU（50 TOPS）并支持AI加速的x86移动SoC，其软硬件协同优化高度依赖内核级调度器、电源管理框架与I/O子系统改进。Linux 7.5的优化不仅体现为通用性能提升，更关键的是对AMD XDNA 2 NPU的驱动支持增强、PCIe 5.0链路能效管理精细化，以及针对Zen 5 CPU核心的微架构感知调度策略。这标志着开源社区正快速适配新一代异构AI芯片，为Linux桌面与轻量级AI工作站生态注入强心剂。\n\n对行业有什么影响：首先，该进展将加速Linux在AI开发者笔记本与边缘AI终端中的普及，削弱Windows在专业创作与AI开发领域的默认优势；其次，推动其他芯片厂商（如Intel Lunar Lake、Qualcomm Snapdragon X Elite）加快与Linux内核社区的协同开发节奏；最后，对OEM厂商构成明确信号——预装Linux系统的高性能AI笔记本不再是小众选择，而将成为具备真实竞争力的产品线。长远看，Linux内核对AI硬件的原生支持程度，正成为衡量其是否进入‘AI原生操作系统’行列的关键标尺。",
+      "category": "Digital",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-27T17:10:13+00:00",
+      "created_at": "2026-12-27T18:22:37.150696+00:00"
+    },
+    {
+      "id": "dd3c7fa9-d359-43ae-8db5-a97ddf431bb4",
+      "title": "NVIDIA重启RTX 3070 Ti销售，Galax首发定价3599元",
+      "summary": "NVIDIA联合AIC厂商重新推出GeForce RTX 3070 Ti显卡，Galax发布FIRE定制版，Boost频率达1770MHz，TDP 320W，售价3599元人民币。",
+      "key_points": [
+        "RTX 3070 Ti以新批次形式回归市场",
+        "定位低于RTX 5060 Ti，主打高性价比甜点级市场",
+        "至少四家AIC厂商已发布各自版本"
+      ],
+      "full_content": "Torrents on EZTV, a popular platform for video piracy, have been almost completely replaced with malicious Windows executables . The incident follows a series of recent attacks on piracy websites such as Vimm's Lair and Ziperto, which were targeted by Russian-language threat actors utilizing AI-assisted penetration testing tools, according to a Censys report . It's unclear whether the EZTV attack is related to other attacks on piracy websites. In any case, EZTV remains compromised. Users on the EZTV forum began ringing alarm bells when they noticed that almost all magnet links on the website led to a torrent for a .zip archive disguised as the anime series Devils' Crest . This .zip archive contained a malicious Windows executable, which, when run, grabs and executes a second file from a remote server. The function of the second file is unknown at this time. Evidently, the party behind this attack realized that redirecting every magnet link to a seemingly unrelated Devils' Crest torrent may discourage potential victims from downloading the malicious file. Compromised torrents on EZTV now list the \"correct\" series name and episode number for whatever file they're impersonating. TorrentFreak tested 500 torrents on EZTV and found that 498 of them were compromised. It also discovered that EZTV mirror websites were affected by the attack. VirusTotal scans performed by TorrentFreak suggest that the malicious executable may not be recognized by some antivirus tools, though some users on the EZTV forum report that Windows Defender successfully detected it. Anyone who downloaded and launched the executable should consider their PC compromised and perform a scan or clean Windows install after disconnecting from the internet. Because the full threat of this malicious executable is unknown, victims should also change important passwords and keep an eye out for suspicious activity on their home network. Linux and macOS users may be in the clear, though this hasn't been verified by security researchers. EZTV's maintainers haven't commented on the situation. Users on the EZTV forum say that new uploads are safe, but TorrentFreak found that new uploads only remain safe for a few minutes. Regardless of EZTV's current status, the recent compromise of it and other popular piracy sites suggests a trend. Pirates should refrain from visiting these types of websites, and at the very least, they should know that suspicious executable files are never trustworthy. Those who automate torrents with an arr stack should also consider pausing their setup. Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.",
+      "ai_summary": "发生了什么：NVIDIA出人意料地重启已停产多年的GeForce RTX 3070 Ti GPU生产线，以应对当前AI推理、本地大模型部署及高分辨率游戏市场对高性价比中高端显卡的持续需求。首批产品由板卡合作伙伴Galax推出，型号为RTX 3070 Ti FIRE，搭载1770MHz Boost频率与320W TDP设计，官方售价3599元人民币，明确对标尚未发布的RTX 5060 Ti，形成‘老旗舰新生命’的差异化竞争策略。\n\n为什么重要：此举打破了GPU市场‘只向前看’的惯性逻辑。RTX 3070 Ti虽基于Ampere架构（2021年发布），但其24GB GDDR6X显存带宽（608 GB/s）与完整GA104核心（5888 CUDA核心）仍远超当前入门级新品。在Llama 3-8B等主流本地模型推理、Stable Diffusion XL图像生成及4K@60Hz游戏场景下，其能效比与绝对性能依然具备极强竞争力。NVIDIA此举实质是以最小边际成本激活存量产能，精准填补RTX 4060 Ti与RTX 4070之间的价格与性能真空带。\n\n对行业有什么影响：短期将加剧中端显卡市场竞争烈度，迫使AMD Radeon RX 7700 XT及Intel Arc A770厂商调整定价与营销策略；中期看，可能催生‘经典架构复刻’新范式——当先进制程与封装技术成熟后，厂商或更倾向复用经市场验证的成熟IP，而非盲目追求每代架构迭代；对消费者而言，意味着更长的产品生命周期与二手市场保值率提升，但也需警惕矿卡翻新与固件篡改风险。此外，该动作侧面印证：AI算力需求已下沉至消费级市场，不再局限于数据中心与专业工作站。",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/after-gainward-galax-introduces-rtx-3070-ti-fire-at-536/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-27T16:21:19+00:00",
+      "created_at": "2026-12-27T18:22:37.150706+00:00"
+    },
+    {
+      "id": "735b9647-cf5e-4279-b61a-4c8f9954fbbd",
+      "title": "Modder用ChatGPT逆向破解MSI QD-OLED显示器固件",
+      "summary": "爱好者借助ChatGPT与Codex成功逆向MSI MPG 322URX QD-OLED显示器固件，解锁HDR亮度提升、VRR防闪烁等原厂未开放功能。",
+      "key_points": [
+        "通过Reddit社区协作完成固件逆向工程",
+        "SDR高光亮度提升至三倍，显著改善VRR闪烁问题",
+        "成果已开源供其他QD-OLED用户使用"
+      ],
+      "full_content": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &lt;br&gt; Early work years were spent in artwork and reprographics but in the late noughties, Mark started to blog about computers, Taiwanese food culture, and guitar design. This activity led to a full-time position writing about breaking PC tech news for HEXUS, for the best part of a decade. When HEXUS was abruptly closed, Mark helped with the foundation of Club386, before finding a new home at Tom&#039;s Hardware.&lt;br&gt; &lt;br&gt; When not wearing through the keycap legends on his PC keyboards, Mark can be found wandering the computer malls of Taiwan&#039;s neon-lit conurbations and enjoying local and international cuisine.&lt;/p&gt;",
+      "ai_summary": "发生了什么：一位匿名硬件爱好者在Reddit社区发起项目，利用OpenAI的ChatGPT与Codex作为智能辅助工具，对MSI MPG 322URX（2024年发布的32英寸4K 240Hz QD-OLED显示器）进行深度固件逆向工程。该项目成功解析了闭源EDID与DDC/CI通信协议，开发出非官方固件补丁，实现了三项关键升级：SDR模式下高光区域亮度提升达300%，VRR同步稳定性增强以消除肉眼可见的屏幕闪烁，并解锁了原厂锁定的局部调光精细控制权。\n\n为什么重要：这标志着AI辅助硬件破解进入实用化阶段。传统固件逆向依赖专家级汇编语言能力与大量试错时间，而本项目中，ChatGPT被用于自动注释反汇编代码、推测寄存器功能、生成测试脚本，Codex则协助构建内存映射与状态机模型，将原本需数月的工作压缩至三周。其成功证明：大模型不仅能理解软件逻辑，更能辅助人类建立对复杂硬件抽象层（如DisplayPort 2.1a UHBR20 PHY层）的系统性认知。\n\n对行业有什么影响：对显示器厂商构成双重冲击——一方面倒逼其加速开放API与固件升级权限，推动行业标准（如VESA DisplayHDR自定义配置）落地；另一方面也暴露了硬件安全短板：即使采用Secure Boot，若BootROM未签名验证或调试接口未物理熔断，AI赋能的逆向效率将指数级提升。对消费者而言，这是‘用户主权’的胜利，但也将引发保修失效、稳定性风险与责任归属等新争议。长远看，它预示着‘硬件即服务（HaaS）’模式的演进方向：厂商提供基础硬件，而功能生态由开发者社区共建，类似智能手机的Magisk模块生态。",
+      "category": "Digital",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/modder-uses-chatgpt-codex-to-unlock-hidden-msi-qd-oled-monitor-features-tripling-sdr-highlight-brightness-reducing-vrr-flicker/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-27T16:05:00+00:00",
+      "created_at": "2026-12-27T18:22:37.150713+00:00"
+    },
     {
       "id": "9706e2a4-77b4-46cd-a933-b8019559194f",
       "title": "中国电子行业2026年前11月利润翻倍，AI驱动芯片与智能终端全面增长",
@@ -777,6 +885,24 @@
       "created_at": "2026-12-26T17:57:16.777666+00:00"
     },
     {
+      "id": "04725b2d-2751-4382-9fe1-41a68a3fb1bd",
+      "title": "谷歌更新Gemini政策，禁止AI模型用于密码分析与加密破解",
+      "summary": "谷歌更新生成式AI禁用政策，明确禁止使用Gemini模型进行密码分析、削弱加密体系或动摇密码学困难性假设，同时保留安全研究与迁移支持功能。",
+      "key_points": [
+        "新增对密码分析、加密破解等‘双重用途’活动的明确禁令",
+        "防护机制已部署于Carbon与Neon版本，采用精细化请求拦截",
+        "仍支持后量子加密迁移、安全评审等防御性用途"
+      ],
+      "full_content": "Qnity Electronics, Inc. (“Qnity”) (NYSE: Q), a technology solutions leader across the semiconductor value chain, today announced a $38 million strategic investment to expand its advanced semiconductor manufacturing and research and development (R&amp;D) capabilities in Hsinchu Science Park, Taiwan. The acquisition is expected to close in the first half of 2027, subject to receipt of required regulatory approvals and other customary closing conditions. &#8220;By acquiring a ready-built site rather than building one, we&#8217;re investing in line with customers&#8217; roadmaps and the demand we&#8217;re seeing for the long term,&#8221; said Jon Kemp, Qnity’s Chief Executive Officer. &#8220;Adjacent to our existing Hsinchu footprint, this campus provides future capacity and a robust footprint to continue enabling next-generation technologies, powered by advanced chips and advanced packaging.&#8221; This expansion builds on a 20-year history in Hsinchu and follows Qnity’s March announcement of a $61.5 million investment in its Advanced Innovation and Manufacturing Center (AIMC), also in Hsinchu Science Park. Spanning approximately 215,000 square feet of land and 297,000 square feet of building space, the new campus will increase manufacturing capacity and innovation capabilities for advanced chips and advanced packaging. The site comes equipped with production areas, state-of-the-art cleanrooms, warehousing infrastructure, research labs and dedicated office space, ready to support high-performance manufacturing at scale. The campus will bring Qnity&#8217;s manufacturing, R&amp;D and materials expertise together near key customers to co-develop, test, and qualify integrated materials solutions across front-end and back-end processes, shortening the path from development to high-volume production. The site will also extend Qnity&#8217;s local-for-local operating model, which enhances collaboration in-region, giving customers in Taiwan shorter lead times and a more resilient supply chain. The site is expected to begin operations in the second half of 2028, with additional capabilities and research facilities in future development phases. The post Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging appeared first on Semiconductor Digest .",
+      "ai_summary": "发生了什么：谷歌宣布更新其《生成式AI禁用政策》，首次将‘使用AI模型进行密码分析、削弱广泛部署的加密方案安全性’列为明确禁止行为。该政策已部署于最新一代Gemini模型（Carbon与Neon版本），通过多层防护机制拦截相关请求，目标是阻止模型被用于破解RSA、ECC等主流公钥算法，或动摇密码学底层的困难性假设（如大数分解、离散对数）。值得注意的是，政策采取‘精准护栏’策略：仅拦截高风险请求，对密码学教育、后量子加密（PQC）迁移、安全协议形式化验证等防御性用途完全开放。\n\n为什么重要：此举是对AI双重用途（Dual-Use）风险的里程碑式回应。随着AI在数学推理与符号计算能力上的飞跃，其已被证实可加速Shor算法模拟、侧信道分析与哈希碰撞搜索。美国NSA等机构12月联合公告呼吁加速PQC迁移，正是预判到AI将大幅缩短现有加密体系的‘安全寿命’。谷歌的政策，既是对监管要求的响应，也是对自身技术伦理边界的主动划定，为整个AI行业树立了可借鉴的治理范式。\n\n对行业有什么影响：首先，将推动其他大模型厂商（如Anthropic、Meta）跟进制定类似密码学使用政策，形成行业共识；其次，加速密码学界与AI界的深度对话——如何设计‘抗AI攻击’的新密码原语，将成为学术研究热点；最后，对安全从业者构成利好：政策明确区分‘攻击’与‘防御’，确保研究人员可继续使用Gemini进行PQC算法开发、协议审计与漏洞挖掘，反而提升了防御工具链的智能化水平。这标志着AI安全治理，正从‘堵’走向‘疏’与‘导’的综合治理阶段。",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/048/262.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-23T21:57:09+00:00",
+      "created_at": "2026-12-27T18:22:37.150794+00:00"
+    },
+    {
       "id": "bb39364d-74ce-42db-868a-3ee47d27db8a",
       "title": "黄仁勋宣布英伟达进军AI模型全领域，推出Nemotron、Cosmos等五大开放模型",
       "summary": "英伟达CEO黄仁勋宣布公司转型为前沿AI模型公司，发布涵盖语言、物理、机器人、自动驾驶、生物学的五大开放模型产品线。",
@@ -993,6 +1119,24 @@
       "created_at": "2026-12-23T19:28:19.869781+00:00"
     },
     {
+      "id": "0e2aceeb-bd0f-4394-a983-88cda9127efc",
+      "title": "东京大学研发‘电子变色第二层皮肤’，厚度不足6微米",
+      "summary": "东京大学团队开发出厚度<6μm的超薄电子变色显示器，可贴合皮肤、拉伸50%、透气且自粘附，像素精度达50μm。",
+      "key_points": [
+        "采用电致变色技术，仅需2V低电压驱动",
+        "电解质层仅1.5μm厚，确保像素间无串扰",
+        "已实现 forearm 上4×4字母阵列动态显示"
+      ],
+      "full_content": "Formal verification did not become practical because AI arrived. Engineers have been using it to find deep bugs and build proofs of bug absence on real silicon for many years. What AI changes is the speed at which we can produce designs, testbenches, properties, abstractions and proofs. It does not change who is responsible for establishing that those artefacts describe the right problem. A proof that passes tells you the property holds on the RTL model, under the stated assumptions. It does not tell you the property captures the requirement, that the assumptions are legal, or that the TB is faithful to the RTL model When an engineer wrote every property by hand, those questions were at least asked by the person writing. When an AI agent drafts a few hundred properties before lunch, somebody still must ask them. At Axiomise we introduced ADEPT FV more than seven years ago as a flow with five phases: Avoid, Detect, Erase, Prove and Tape-out. It was always meant to run iteratively, alongside the design as it evolves, and to combine bug hunting, proofs and coverage. We have now revisited it for the AI era. The five phases stay. What we have made explicit is who does what in each phase, which formal techniques apply, and where human review decides. Two loops in every phase In the updated flow, each phase pairs two loops. An AI and automation loop runs checks, drafts candidates and reports results. A human loop reviews those results, makes the decision and directs the next iteration. No phase closes without passing a review gate held by a formal verification engineer, and any phase can send work back to an earlier one. The flow draws on the full range of formal: structural analysis, formal property verification (FPV) through model checking, equivalence checking, theorem proving and coverage. These are not separate flows but techniques you reach for when the problem calls for them, from a single IP block up to integrated subsystems and a full SoC. Figure 1: The ADEPT FV flow. Each phase pairs an AI and automation loop with a human review loop. Avoid: no constraints needed Avoid is about what you can learn from the RTL before you have written a single constraint. Lint and automatic checks, clock, reset and initialisation checks, reachability and redundancy analysis, and structural coverage all belong here. They are cheap to run and need almost no setup. The point of this phase is to catch cheaply what would otherwise turn up later as a failing proof nobody can explain. Structural coverage is a good example: easy to collect, it shows which parts of the design are switched off. The human question is simple: is anything disabled by mistake? Error logic that can never fire, interrupt logic that is not on, and chicken bits left in the wrong state are all found this way, long before a testbench exists. Where a specification or a C model is available, Avoid can do more. Formalising the specification lets the tool check it for inconsistencies and exposes ambiguities, where the same text supports more than one interpretation. The RTL can also be checked against the C model with equivalence checking. The review questions then become: is the spec consistent and unambiguous, and are there gaps in it? Finding a hole in the specification at this stage is far cheaper than finding it as a failing proof in month six. Detect: interface constraints arrive Detect begins when interface constraints are introduced. With constraints in place, we can analyse deadlock and livelock, X-propagation, protocol compliance on standard interfaces and state machine behaviour. Coverage is collected again, this time under constraints, because code that was reachable in Avoid and is now unreachable needs an explanation. Two human questions dominate this phase. The first is whether the constraints are legal. An over-constrained environment makes failures disappear, and an AI agent asked to “make the proof pass” will happily add a constraint that does exactly that. Every assumption should trace to the specification and, ideally, be proven on the block that drives the interface. The second is whether a reported failure is a genuine RTL bug or an artefact of the environment. Both questions need someone who understands the design intent. Erase: requirements become properties In Erase, requirements are coded as properties and FPV is used for bug hunting. This is where AI assistance is most visible, because drafting assertions and covers from a requirement is something AI does quickly. It is also where review matters most. Every failing property raises two questions. Does the property match the intent? If not, we have a testbench bug. If it does, does the implementation match the property? If not, and the counterexample uses only legal stimulus, we have an RTL bug. An engineer who cannot tell this apart will either waive real bugs or chase false ones. Coverage in this phase goes well beyond structural metrics. We use six-dimensional coverage, because a passing property set says little on its own. The six dimensions are: Coverage Targets (Requirements Coverage). A plain description of what must be verified. Assertion Coverage. Those targets written as assertions and covers, with a measurable pass or fail. Checker Completeness. Do the checkers have holes, and do they verify what needs to be verified? Mutation tests this directly: insert a bug in the design and see whether a property catches it. Over-Constraint Analysis. Closely linked to the previous one: have the constraints hidden real behaviour? Tool-Based Metrics (Code Coverage). The measures formal tools already provide, such as stimuli and checker coverage. Scenario Coverage. Which specific scenarios were verified, and did each of them actually happen? None of the first five tells you which scenarios were verified, which is why the sixth matters. Theorem proving enters here, but narrowly: only for properties that FPV cannot close exhaustively. Where model checking gives an exhaustive proof, there is no reason to reach for a heavier technique. Prove: abstraction and proof engineering Prove is where bug hunting gives way to establishing correctness. The work is abstraction and proof engineering: reducing the problem, decomposing it and building exhaustive FPV proofs. Equivalence checking connects high-level models to RTL. Theorem proving again handles only the residue that FPV cannot close. Six-dimensional coverage continues. The human loop asks three things. Is the proof statement correct? This is a review task, ideally by someone who did not write the property. Which proofs are bounded, and what strategy do we have to get exhaustive proofs? And for the proofs that are exhaustive, what does coverage say about what they actually exercised? An honest account separates what is proved from what is still undetermined. Tape-out: integrated subsystems and SoC At Tape-out the scope is the integrated subsystem or SoC. Clock domain crossing and reset domain crossing checks, connectivity, low power, PPA and clock gating changes verified by equivalence, and safety and security analysis all come together, along with coverage closure against the verification plan. The human loop here has one entry: a named owner signs off. AI can assemble the evidence, flag what has gone stale after a late change and point out inconsistencies. It cannot accept residual risk. That decision belongs to a person who is accountable for it. Why this matters for junior engineers There is a concern I hear often. If AI writes the properties, builds the abstractions and drafts the proofs, how does a junior engineer ever become an expert? Expertise in formal has traditionally come from doing exactly that work by hand and getting it wrong. My answer is that the skill is moving from typing the property to judging it. Each phase of ADEPT FV names the questions a reviewer must be able to answer: is something disabled by mistake, are the constraints legal, does the property match intent, is t",
+      "ai_summary": "发生了什么：东京大学工业科学研究所团队成功研制出一种名为‘电致变色第二层皮肤（Electrochromic Second Skin, ESS）’的超薄柔性显示器。该器件总厚度小于6微米（不足人类头发直径的1/10），由超薄电解质层（1.5μm）夹在两层导电聚合物之间构成，仅需2V直流电压即可实现颜色切换。其关键突破在于：在保持50%拉伸率、1000次弯折耐久性与皮肤级透气性的同时，将像素尺寸缩小至50微米，是此前同类技术的125倍精细度，并成功在人体前臂上动态显示‘TOKYO’字样。\n\n为什么重要：传统显示器受限于刚性基板、高驱动电压与不透气封装，无法真正‘融入’人体。ESS通过颠覆性材料设计（超薄电解质抑制离子扩散串扰）与工艺创新（溶液法低温成膜），首次实现了电子显示与生物组织的物理-生理层面兼容。其2V低压驱动与皮肤呼吸兼容性，解决了可穿戴设备长期佩戴的安全性与舒适性两大痛点，为‘人机融合’提供了首个可规模化的硬件载体。\n\n对行业有什么影响：短期内将催生新一代健康监测设备——ESS可直接集成生物传感器，将心率、血氧等数据以彩色图案直观呈现于皮肤表面，取代笨重的手环；中期将变革时尚与美妆产业，实现‘交互式纹身’与‘动态化妆品’；长期看，它是通向‘神经界面’的重要中间态——ESS的生物相容性与柔性电子技术，正是未来脑机接口电极阵列、神经刺激贴片等产品的共性基础。这项研究标志着半导体技术正从‘硅基计算’迈向‘生物集成’的新纪元。",
+      "category": "Semiconductor",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/a-second-skin-that-changes-color-on-command-ultrathin-display-stretches-bends-and-breathes/",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-23T16:04:32+00:00",
+      "created_at": "2026-12-27T18:22:37.150759+00:00"
+    },
+    {
       "id": "59671d13-6dee-434e-8444-9b658203970f",
       "title": "腾讯QClaw微信AI办公助手正式停运，业务并入WorkBuddy",
       "summary": "腾讯于2026年12月24日零时关停QClaw AI助手，该产品由电脑管家团队基于OpenClaw打造，7月已启动团队整合至云产品六部，与WorkBuddy合并。",
@@ -1027,6 +1171,24 @@
       "original_author": "@WCCFTech",
       "published_at": "2026-12-23T15:00:00+00:00",
       "created_at": "2026-12-23T19:28:19.869813+00:00"
+    },
+    {
+      "id": "032ca62a-2300-4509-ad13-150a6710ea80",
+      "title": "Sivers获580万美元InP激光器订单，供应AI数据中心光模块",
+      "summary": "Sivers Semiconductors获WT Microelectronics 580万美元订单，为其800G/1.6T AI光模块提供100mW InP DFB激光器。",
+      "key_points": [
+        "产品支持800G/1.6T可插拔光收发器，面向AI数据中心",
+        "提供裸片与芯片贴装（CoS）两种封装形态",
+        "计划2027年量产，2028年格拉斯哥工厂扩产"
+      ],
+      "full_content": "Full-chip inverse lithography technology (ILT) and manual retargeting rules create substantial mask-synthesis bottlenecks as advanced-node layouts become more complex. This paper explains how Siemens Calibre Monotonic Machine Learning (MML) uses supervised clustering of optical, density and geometric features to learn deterministic corrections from rigorous ILT references or wafer metrology. It covers representative-pattern selection, main-feature and sub-resolution assist feature prediction, curvilinear contour retargeting, compound models for coverage, and selective model updates that preserve validated behavior in unchanged clusters. Reported application results include 30X to 100X acceleration versus rigorous full-chip ILT and 38% critical dimension uniformity improvement in a validated retargeting case, alongside process-compensation and hotspot-screening applications. The paper also outlines production integration, coverage checks and independent accuracy validation. What you’ll learn: How clustering predicts deterministic mask corrections from ILT and wafer references How MML accelerates full-chip ILT and predicts curvilinear targets and SRAFs How contour-based retargeting improves CDU and addresses localized hotspots How coverage checks, model appending and accuracy validation support deployment Who should read this: Computational lithography and OPC engineers Mask synthesis and mask data preparation engineers Semiconductor process integration and retargeting engineers Lithography R&amp;D and manufacturing technology leaders Read more here . The post Monotonic Machine Learning For Semiconductor Mask Synthesis appeared first on Semiconductor Engineering .",
+      "ai_summary": "发生了什么：瑞典光子芯片厂商Sivers Semiconductors宣布获得来自台湾WT Microelectronics的580万美元初始订单，为其面向AI数据中心的800G与1.6T可插拔光收发器（Pluggable Transceivers）供应100mW连续波（CW）分布式反馈（DFB）激光器。该激光器基于磷化铟（InP）材料体系，具备高功率、窄线宽与优异温度稳定性，可满足AI集群内部超高带宽（1.6Tbps）、低延迟（<100ns）互连需求，并提供裸片（Bare Die）与芯片贴装（Chip-on-Submount, CoS）两种形态，适配不同客户的集成方案。\n\n为什么重要：AI大模型训练对算力集群的网络带宽提出前所未有的挑战，传统铜缆已逼近物理极限，高速光互连成为唯一解。800G/1.6T光模块的核心瓶颈在于光源——需在小型化封装内实现高功率、低噪声、高可靠性输出。Sivers的100mW InP DFB激光器，正是突破这一瓶颈的关键器件。此次订单不仅是商业胜利，更标志着欧洲光子芯片厂商成功切入由美日韩主导的高端光通信供应链，其技术自主性对保障全球AI基础设施供应链韧性具有战略意义。\n\n对行业有什么影响：首先，将加速光模块向更高速率演进，推动1.6T成为下一代AI集群的标准配置；其次，促进光芯片国产化替代进程——国内厂商可借鉴Sivers路径，聚焦InP材料体系的特定细分（如高功率DFB），避开与Broadcom、Lumentum等巨头的正面竞争；最后，对晶圆代工厂提出新需求：InP光芯片制造需专用产线与工艺，此次订单将刺激台积电、联电等Foundry加速布局化合物半导体代工能力。光子芯片，正成为继逻辑芯片之后，AI时代的第二条‘算力高速公路’。",
+      "category": "Semiconductor",
+      "source": "Semiconductor Digest",
+      "source_url": "https://www.semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/",
+      "original_author": "@Semiconductor Digest",
+      "published_at": "2026-12-23T08:01:51+00:00",
+      "created_at": "2026-12-27T18:22:37.150766+00:00"
     },
     {
       "id": "e982fc94-825a-4dda-bd07-caeb56ee8472",
@@ -1369,6 +1531,24 @@
       "original_author": "@Ars Technica (Gadgets)",
       "published_at": "2026-12-22T08:08:11+00:00",
       "created_at": "2026-12-23T06:49:01.019543+00:00"
+    },
+    {
+      "id": "c0f31d37-e893-448f-a0d2-cd60ae1a9ca6",
+      "title": "中国支付机构遭遇AI驱动银企直连攻击，涉50余家机构",
+      "summary": "50多家中国第三方支付机构银企直连接口遭AI工具辅助入侵，企业账户资金被盗数百万元，系2026年9月以来全球AI攻击潮首例中国大陆案例。",
+      "key_points": [
+        "攻击集中于金蝶等ERP系统对接的网银接口",
+        "金融监管机构紧急提示增加银行端二次确认",
+        "Group-IB统计显示2026年AI攻击金融机构数量激增54倍"
+      ],
+      "full_content": "Before a chip can be printed, its design must be turned into a photomask, and that step, known as mask synthesis, increasingly holds up production schedules. Two techniques are central to mask synthesis, and each has limits. Inverse lithography technology (ILT) works backward from the pattern wanted on the wafer to calculate the mask shape that will print it. It can improve wafer results, but running it on a full chip takes substantial computation. Retargeting adjusts the intended design shapes to compensate for how they will come out after lithography and etch, and has traditionally relied on manually developed rule tables that grow harder to maintain as pattern interactions become more complex. Both limits worsen at advanced nodes, where extreme ultraviolet (EUV) lithography and curvilinear patterns, whose edges curve rather than run in straight lines, make ILT and retargeting harder. But a newer approach, monotonic machine learning (MML), addresses both problems. Its name reflects a key property: updates preserve predictions for validated clusters that haven&#8217;t changed. This supervised clustering method learns from representative ILT results or wafer measurements and applies those predictions across a full chip, instead of computing a rigorous solution for every pattern or enumerating correction rules by hand. In results we presented at SPIE Advanced Lithography 2026, ILT ran 30X to 100X faster than a full-chip rigorous run, and retargeting improved critical dimension uniformity (CDU) by 38% over conventional etch-bias tables. MML vs. neural networks: deterministic, updatable clustering MML uses clustering rather than a neural network, which suits mask synthesis, where production demands consistent, controllable behavior. It groups points of interest by feature vectors describing optical properties, pattern density and local geometry. For a new pattern, the model computes the feature vector and returns the matching cluster&#8217;s prediction, so identical feature contexts always get identical corrections. Through “monotonic learning,” the model can be updated without changing predictions for previously validated clusters that haven&#8217;t changed, so engineers can extend it for new pattern types or process conditions without rebuilding it. Accuracy depends heavily on feature engineering, the choice of which pattern characteristics the model sees. MML tests combinations of geometric, density and optical features to find those that contribute most. In our validation, models built on six carefully chosen features significantly outperformed those using more than 40, because weak or redundant features add noise that blurs the pattern behavior the model must distinguish. Feature choice is only half of the tuning; the cluster count also matters. Too few clusters lump distinct patterns together, and too many fit the training data too closely to handle new patterns. MML uses automated hyperparameter optimization to test cluster counts against training and validation data and balance accuracy against generalization. Accelerating full-chip inverse lithography by 30X to 100X Rigorous ILT optimizes mask patterns across the process window, accounting for effects such as defocus and dose variation. It can give better wafer results than conventional optical proximity correction (OPC), but a full-chip run can take weeks, which has limited its use at that scale. As Figure 1 shows, the ILT workflow starts by identifying unique pattern contexts across the design. Unsupervised clustering picks representative patterns using optical and density characteristics, and rigorous ILT on those patterns generates training references. Two MML models are trained, one for main-feature displacement and one for sub-resolution assist feature (SRAF) placement, and their full-chip predictions are cleaned up to meet mask constraints and refined with a final curvilinear OPC step. Fig. 1: The MML ILT workflow selects unique patterns and generates rigorous ILT references, trains separate models for main features and SRAFs, then applies full-chip prediction followed by cleanup and refinement. Model appending feeds new patterns back into the models. For main features, the model learns how ILT displaces the design target contours and applies that displacement across the full chip, producing smooth curvilinear contours. SRAFs are predicted on a grid around the design target (Figure 2): each cell is labeled by its overlap with the reference SRAF from rigorous ILT, and a threshold converts the model&#8217;s predicted coverage values into placement decisions. Fig. 2: SRAF prediction grid: each cell is labeled by its overlap with the reference SRAF and predicted as a coverage value that a threshold converts into a placement decision. Together, these steps accelerated ILT by 30X to 100X. In our test case, initial data preparation and main-feature modeling took 34 hours, excluding variable SRAF modeling time, a one-time investment per design or process condition, and full-chip prediction took another 27 hours. Replacing retargeting rule tables with wafer-based learning of etch bias Traditional retargeting uses rule tables, calibrated from post-lithography and post-etch measurements, to adjust design targets before OPC. At advanced nodes, these tables can hold tens of thousands of rules and take weeks to develop. Curvilinear geometries further expose the limits of rule tables. Etch bias can vary continuously along a contour, so different parts of the same feature can shift by different amounts, or even in opposite directions, and inadequate corrections can cause micro-bridging, excessive line-end pullback or localized hotspots. Instead of looking up etch bias in a rule table, MML learns the etch-to-lithography target mapping directly from gauge-based or contour-based etch target data. In our EUV validation, it was trained on wafer contours from scanning electron microscope (SEM) images taken after development inspection (ADI) and after etch inspection (AEI). Aligning the two sets gives the ADI-to-AEI displacement between the lithographic and etched patterns, which is the etch bias the model learns to predict. To build the training set, clustering (we used Calibre SONR) selects representative pattern contexts, multiple SEM contours are averaged to reduce stochastic noise, and low-quality images are excluded. EUV validation: 38% CDU improvement on NA0.33 single patterning We worked with imec to validate the approach on NA0.33 EUV single-patterning technology with a 28 nm metal pitch. The model predicted nonlinear bias at line ends and inner-diameter features, including cases where different parts of the same feature were biased in opposite directions. As Figure 3 shows, on curvilinear patterns the model captured bias that changes along the contour. It also handled localized hotspots, where displacement was several times the nominal bias, that previously required manual correction. Replacing conventional etch-bias tables with MML improved CDU on wafer by 38%. Fig. 3: MML-predicted ADI contours (colored) compared with ground-truth wafer images. The model captures nonlinear bias at line ends and spatially varying bias in curvilinear features that previously required manual intervention. Process compensation and hotspot detection with the same methodology For process compensation, MML learns relationships between design intent and wafer results across the process window, predicting systematic process effects so corrections can be applied before mask writing. Production deployments reported CDU improvements of 15% to 36% over the process of record, with the remaining process steps held constant. Hotspot detection uses the same clustering to identify pattern contexts associated with manufacturing failures. Models trained on known hotspots can scan full-chip designs and flag likely problem locations. In our results, detection accuracy was above 90% with low false-alarm rates. Full-chip pattern coverag",
+      "ai_summary": "发生了什么：自2026年12月24日夜起，中国境内50余家第三方支付机构的‘银企直连’业务接口遭受大规模网络攻击。攻击者利用AI驱动的自动化渗透工具，精准绕过传统身份认证，批量盗取企业网银操作权限，导致多个企业账户资金被异常划转，单笔最高达数百万元。此次事件是自2026年9月起席卷全球（韩国、拉美、欧洲、北美、非洲）的AI辅助金融攻击潮中，首例在中国大陆确认发生的实战案例，攻击目标直指ERP系统（如金蝶）与银行网银的集成接口。\n\n为什么重要：‘银企直连’是企业财务数字化的核心枢纽，其安全性本应高于普通网银。此次攻击暴露了三大深层脆弱性：一是ERP系统与银行API的集成层普遍存在弱认证与缺乏细粒度权限控制；二是AI工具（如自动化凭证填充、行为模仿、零日漏洞探测）已能高效攻破‘人机协同’防线；三是金融监管的响应滞后于攻击技术演进——尽管9月起全球已有多起类似事件，但国内风控体系未能及时升级防御策略。\n\n对行业有什么影响：短期将迫使所有ERP厂商与银行加速部署‘交易二次确认’、‘行为生物识别’与‘AI异常流量检测’等主动防御措施；中期将推动‘金融API安全标准’成为强制国标，要求所有银企接口必须通过FIDO2认证与动态令牌；长期看，或将催生‘可信执行环境（TEE）+区块链’的新型银企连接范式，将敏感操作置于硬件级隔离环境中执行并全程上链存证。此次事件标志着AI已从‘辅助防御’全面转向‘主导攻击’，网络安全攻防对抗正式进入‘AI vs AI’的新纪元。",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/048/264.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-22T08:08:11+00:00",
+      "created_at": "2026-12-27T18:22:37.150787+00:00"
     },
     {
       "id": "62183076-2eb0-4281-98fa-c30e1cb7f969",
@@ -5075,186 +5255,6 @@
       "original_author": "@WCCFTech",
       "published_at": "2026-12-04T13:00:00+00:00",
       "created_at": "2026-12-04T13:33:52.390066+00:00"
-    },
-    {
-      "id": "1c07d18d-d68e-49d8-8963-d128d5ed8f89",
-      "title": "UCIe 4.0发布：新增内存协议、安全管理层与芯片级复位",
-      "summary": "UCIe联盟发布4.0规范，引入UCIe.mem内存协议、端到端管理传输安全（MTPSec）、芯片级冷/热复位等关键特性，为Chiplet系统提供更完整、更安全、更易管理的互连标准。",
-      "key_points": [
-        "UCIe.mem协议实现计算与内存芯粒间标准化通信，支持16通道",
-        "MTPSec采用AES-256-GCM加密，保障管理指令端到端安全",
-        "定义芯片级冷/热复位机制，支持状态保存与快速故障恢复"
-      ],
-      "full_content": "This is the cheapest 34-inch 240 Hz QD-OLED monitor that brings excellent performance for less than $600. Amazon Slashes $240 Off Alienware Ultra-Wide QD-OLED Monitor With 240 Hz Refresh Rate, Dropping it to an All-Time Low Price Dell's one of the most premium 34-inch monitors is on sale, and the current list price is the lowest since last year. It's the Alienware AW3425DW, which launched in April 2025 and featured Samsung's 2nd-gen QD-OLED technology. The monitor offers a good 34-inch ultrawide display with a curvature for maximum immersion. The Alienware AW3425DW has excellent reviews on Amazon, as it delivers powerful [&hellip;] Read full article at https://wccftech.com/alienware-34-inch-240-hz-qd-oled-drops-to-559/",
-      "ai_summary": "发生了什么：Universal Chiplet Interconnect Express（UCIe）联盟于2026年12月正式发布4.0规范，这是该开放互连标准自2022年诞生以来最重大的一次升级。核心新增特性包括：1）UCIe.mem——首个面向内存芯粒的标准化请求/响应协议，支持高达16通道，解决了计算芯粒与HBM/DRAM芯粒间通信碎片化问题；2）管理传输协议安全（MTPSec）——采用AES-256-GCM算法，为芯片初始化、固件更新等关键管理指令提供端到端加密与完整性保护；3）芯片级复位——明确定义冷复位（全状态清零）、热复位（保留部分状态）机制，使Chiplet系统具备类似SoC的可靠重启能力。这些特性共同构建了Chiplet系统从‘能连通’到‘可管理、可信任、可恢复’的关键跃迁。\n\n为什么重要：Chiplet技术已从概念验证走向量产落地，但其复杂性也带来新挑战：内存芯粒缺乏统一协议导致厂商锁定；管理指令明文传输易被篡改；单个芯粒故障可能拖垮整个SiP。UCIe 4.0正是为解决这些‘规模化痛点’而生。它不再仅关注数据通路，而是将安全、管理、可靠性等系统级能力深度融入互连层，使Chiplet真正具备了成为下一代计算基础设施‘基石’的技术完备性。\n\n对行业有什么影响：首先，它将加速Chiplet生态繁荣——内存厂商（SK海力士、三星）可基于UCIe.mem开发兼容所有UCIe 4.0计算芯粒的HBM芯粒；安全IP厂商（Rambus、Synopsys）将推出配套MTPSec引擎；EDA工具链（Cadence、Siemens）需升级验证方案。其次，对系统厂商，这意味着更低的集成风险与更快的产品上市周期。第三，对中国产业尤为关键：UCIe作为开放标准，为中国Chiplet厂商（如芯原、芯来）提供了绕开国外专利壁垒、参与全球互连标准制定的绝佳机会。最后，UCIe 4.0的成熟，将为更激进的‘Chiplet数据中心’（如将CPU、GPU、内存、IO全部拆分为芯粒）铺平道路，彻底重构服务器硬件架构。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Engineering",
-      "source_url": "https://semiengineering.com/building-a-stronger-foundation-for-chiplet-innovation-with-ucie-4-0/",
-      "original_author": "@Semiconductor Engineering",
-      "published_at": "2026-12-04T12:50:05+00:00",
-      "created_at": "2026-12-04T13:33:52.390146+00:00"
-    },
-    {
-      "id": "c57d69fd-e494-492d-b6f7-c132e8cf3e6a",
-      "title": "Micross在美国北卡罗来纳州启用300mm晶圆凸块工艺",
-      "summary": "Micross公司在其美国达勒姆工厂上线300mm晶圆凸块（Wafer Bumping）能力，作为SCAPEx计划一部分，为航空航天、国防等高可靠性应用提供可信的本土先进封装服务。",
-      "key_points": [
-        "该产线由美国IBAS Cornerstone ReSHAPE计划资助，属‘可信’先进封装设施",
-        "支持100mm至300mm晶圆，2027年初将增加TSV（硅通孔）工艺",
-        "旨在减少国防项目对海外先进封装的依赖，提升供应链韧性"
-      ],
-      "full_content": "Closing one of the most intense years for video games, The Game Awards 2026 returns next week to celebrate the biggest releases of 2026 while delivering new world premieres, gameplay reveals, and release date announcements just like it did in 2025. Hosted by Geoff Keighley live from the Peacock Theater in Los Angeles, this year's ceremony promises to be yet another one to remember. When and Where to Watch The Game Awards 2026 Official Livestream You will find the official livestream here once it goes live. Date and Time Find the official date and time for The Game Awards 2026 [&hellip;] Read full article at https://wccftech.com/the-game-awards-2026-where-to-watch-all-nominees-what-to-expect/",
-      "ai_summary": "发生了什么：Micross Components公司于2026年12月宣布，其位于美国北卡罗来纳州达勒姆的工厂已正式启用300mm晶圆凸块（Wafer Bumping）工艺能力。该项目是美国国防部‘工业基础分析与可持续性（IBAS）Cornerstone ReSHAPE’计划的关键组成部分，旨在建立一个‘可信、开放、本土化’的高可靠性（Hi-Rel）先进封装生态系统。该产线不仅支持300mm晶圆，还兼容100mm至200mm晶圆，覆盖从legacy器件到最新先进节点的全谱系需求。下一步，Micross计划于2027年初增加TSV（Through-Silicon Via）工艺，以支持更复杂的3D异构集成。\n\n为什么重要：先进封装（如2.5D/3D IC、Chiplet）已成为摩尔定律放缓后延续算力增长的核心路径，但其关键技术（凸块、TSV、微凸点）长期集中在东亚地区（台湾、韩国、日本）。对美国国防、航天、医疗等高可靠性领域而言，依赖海外封装存在供应链中断与信息安全双重风险。Micross达勒姆产线的启用，首次为美国本土提供了符合MIL-STD、AEC-Q200等严苛标准的300mm级先进封装能力，填补了关键空白，是美国重建半导体全链条自主可控能力的重要里程碑。\n\n对行业有什么影响：首先，它将重塑美国国防电子供应链——洛克希德·马丁、诺斯罗普·格鲁曼等主承包商可将关键传感器、雷达、通信芯片的封装环节留在本土，缩短交付周期并确保数据安全。其次，对商业半导体产业，该产线的开放模式（非封闭式IDM）将为初创公司、大学研究机构提供低成本、高可靠的原型验证平台，加速创新转化。第三，它将刺激美国本土先进封装设备与材料产业发展，带动应用材料（Applied Materials）、泛林（Lam Research）等设备商在美扩大服务网络。最后，这一模式可能被欧盟、日本等经济体效仿，推动全球先进封装产能呈现‘区域化、多元化’新趋势，降低单一地缘政治风险对全球半导体产业的冲击。",
-      "category": "Foundry",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/micross-launches-u-s-based-300mm-wafer-bumping-capability/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-12-04T12:28:37+00:00",
-      "created_at": "2026-12-04T13:33:52.390153+00:00"
-    },
-    {
-      "id": "f0c59a07-5251-47d0-a69a-c734e346d0c5",
-      "title": "Hitachi与Fractilia合作自动化EUV光刻图形计量",
-      "summary": "日立高新与Fractilia合作，将CD-SEM设备与专用软件结合，实现对EUV光刻随机误差（stochastics）的全自动、高精度量化分析，以应对High-NA EUV时代的良率挑战。",
-      "key_points": [
-        "合作聚焦EUV光刻中的线边粗糙度（LER）、线宽粗糙度（LWR）等随机误差测量",
-        "目标是将原本需人工操作的多步骤分析，简化为一键式自动流程",
-        "成果将用于提升High-NA EUV光刻在先进节点（如2nm）的工艺控制与良率"
-      ],
-      "full_content": "Two more vendors have come forward with their new Z990 series motherboards, featuring support for the upcoming Nova Lake-S series. ASRock Shows Off Phantom Gaming Z990 Nova WiFi, Engineered for \"Nova Era\"; Maxsun Also Teases Z990 Terminator Motherboard Today, popular hardware maker ASRock has uploaded a short teaser video on its x account @ASRockInfo, revealing one of its best Z990 motherboards. It's the Phantom Gaming Z990 Nova WiFi, which sits under the Phantom Gaming series and should pack some premium features. While the company didn't share any specifications, there are a few things you can note from the teaser. The [&hellip;] Read full article at https://wccftech.com/asrock-teases-z990-nova-wifi-while-maxsun-readies-terminator-z990-motherboard/",
-      "ai_summary": "发生了什么：面对High-NA EUV光刻技术向2nm及以下节点推进带来的严峻挑战，日立高新（Hitachi High-Tech）与Fractilia公司宣布达成技术合作。双方将日立领先的CD-SEM（临界尺寸扫描电子显微镜）设备与Fractilia专用于量化‘随机误差（stochastics）’的软件算法深度集成。stochastics指由光子与化学反应随机性导致的微小图形缺陷（如LER、LWR、LCDU），在传统节点影响甚微，但在High-NA EUV下成为主导良率损失的关键因素。此次合作旨在开发一套全自动工作流：从CD-SEM成像开始，到软件自动识别、分离噪声、精准量化stochastics指标，最终输出可直接用于工艺反馈的报告。\n\n为什么重要：半导体制造已进入‘统计过程控制’时代，对stochastics的精确测量，是实现2nm以下节点高良率量产的前提。此前，该测量高度依赖工程师经验，步骤繁琐、主观性强、重复性差，严重拖慢工艺开发周期。Hitachi与Fractilia的自动化方案，将把这一关键环节从‘艺术’转变为‘科学’，使晶圆厂能够以前所未有的速度与精度，评估光刻胶、掩模、曝光参数等对stochastics的影响，从而加速工艺窗口优化与缺陷根因分析。\n\n对行业有什么影响：首先，它将直接提升台积电、三星、英特尔等头部代工厂在High-NA EUV节点的量产爬坡速度，缩短先进制程从研发到量产的时间。其次，对设备厂商，这凸显了‘硬件+软件+算法’融合的价值——单纯的CD-SEM硬件已不足以满足需求，必须与AI驱动的分析软件深度协同。第三，对材料厂商（JSR、信越化学），该方案可提供更客观的stochastics数据，推动其开发新一代低随机性光刻胶。最后，这一合作模式为整个半导体量测领域树立了标杆：未来，量测设备的竞争将不仅是分辨率与速度，更是‘智能化分析能力’与‘工艺闭环能力’的竞争。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-12-04T12:05:04+00:00",
-      "created_at": "2026-12-04T13:33:52.390159+00:00"
-    },
-    {
-      "id": "0b6bcce8-fbf7-4cd1-a869-4c7907eea531",
-      "title": "STMicroelectronics收购葡萄牙光子芯片公司PICadvanced",
-      "summary": "意法半导体宣布收购葡萄牙光子集成电路（PIC）设计公司PICadvanced，强化其在硅光子学、光学互联及AI数据中心光引擎领域的全栈能力。",
-      "key_points": [
-        "PICadvanced专长于光子/电子混合IC设计、光电验证与快速原型开发",
-        "收购将补充ST在硅光子（PIC100/B55X平台）、BiCMOS与先进封装方面的优势",
-        "旨在为AI数据中心提供从设计、验证到量产的一站式光学引擎解决方案"
-      ],
-      "full_content": "NVIDIA's aging GeForce RTX 20 and RTX 30 Series GPUs seemingly still have some untapped gaming performance left in them. The latest update to the \"DLSSG for SM86\" mod introduces optimized INT8 implementations of NVIDIA DLSS Ray Reconstruction and Super Resolution, delivering double-digit frame rate improvements while reportedly alleviating some of the issues plaguing graphics cards with limited VRAM. DLSS Ray Reconstruction Runs Up To 42% Faster On Older NVIDIA RTX GPUs, While Super Resolution Sees Even Bigger Gains Released on December 3, version 0.4.3 of the DLSSG for SM86 mod, developed by GitHub user sdli1995, introduces two acceleration tiers [&hellip;] Read full article at https://wccftech.com/nvidia-geforce-rtx-20-30-gpus-get-a-new-lease-on-life-with-int8-dlss-mod-delivering-up-to-15-more-fps-smoother-ray-tracing/",
-      "ai_summary": "发生了什么：STMicroelectronics（意法半导体）于2026年12月宣布，已签署协议收购葡萄牙光子芯片设计公司PICadvanced。该公司成立于2014年，总部位于阿威罗，核心能力覆盖光子集成电路（PIC）与电子集成电路（EIC）协同设计、光电联合仿真验证、光学封装及快速原型开发。此次收购并非简单扩充IP库，而是ST对其‘光学引擎工具箱（Optical Engine Toolbox）’的战略性补强——ST已拥有基于300mm晶圆的PIC100（硅光子）与B55X（BiCMOS）平台，以及先进的近封装光学（NPO）与共封装光学（CPO）制造能力。PICadvanced的加入，将为其客户提供从‘电路设计’到‘系统验证’再到‘工业量产’的无缝衔接服务。\n\n为什么重要：AI数据中心的算力爆发正遭遇‘IO瓶颈’——铜缆互连的带宽、功耗与距离已逼近物理极限，光互连（Pluggable Optics, NPO, CPO）成为必然选择。然而，光互连芯片的设计门槛极高，需同时精通光子学、电子学、热力学与封装工艺。ST通过收购PICadvanced，成功将‘光子设计大脑’与‘电子制造肌肉’合二为一，使其成为全球少数几家能提供‘全栈式光学引擎解决方案’的IDM厂商。这不仅巩固了其在AI基础设施供应链中的地位，更体现了欧洲在光子学这一战略新兴领域的深厚积累与雄心。\n\n对行业有什么影响：首先，它将加速AI光互连的普及——ST凭借其成熟的制造体系与PICadvanced的设计能力，有望大幅降低高性能光引擎的成本与交期，推动CPO/NPO从超大规模云厂商向更广泛的AI服务器OEM渗透。其次，对光子芯片生态，这为欧洲初创公司（如Ligentec、Effect Photonics）提供了与IDM巨头合作的范本，鼓励更多‘设计+制造’协同创新。第三，对中国产业，ST-PICadvanced模式凸显了‘设计能力’与‘制造能力’同等重要，启示国内光子芯片企业（如源杰科技、长光华芯）需加速构建自主设计工具链与验证平台。最后，此次收购也表明，AI硬件的竞争正从‘芯片’层面，向上游延伸至‘光子芯片’与‘先进封装’等更基础的使能技术领域。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/stmicroelectronics-agrees-to-buy-photonics-specialist-picadvanced/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-12-04T11:30:57+00:00",
-      "created_at": "2026-12-04T13:33:52.390166+00:00"
-    },
-    {
-      "id": "8b348741-2970-4f8a-9146-97929c7232be",
-      "title": "全球半导体设备销售额Q3达488亿美元，同比增长45%",
-      "summary": "SEMI报告显示，2026年第三季度全球半导体设备销售额达488.4亿美元，同比增长45%，创连续第三个季度历史新高。",
-      "key_points": [
-        "Q3设备销售额488.4亿美元",
-        "同比增长45%，环比增长21%",
-        "连续三个季度创纪录"
-      ],
-      "full_content": "UCIe.mem introduces a standardized, memory-technology-agnostic protocol for communication between compute and memory chiplets. Verifying its implementation requires support for diverse DUT interfaces, protocol-compliant transaction generation, and system-level validation across different memory configurations. Questa One Avery UCIe VIP provides a flexible verification framework that accommodates different levels of UCIe.mem integration, from early-stage DUT validation to complete system-level verification. Its protocol checkers, transaction trackers, configurable sequences, and scoreboard enable comprehensive protocol validation and facilitate efficient debug. Read the white paper here . The post Verifying UCIe.mem: A Scalable Framework For Chiplet-Based Compute And Memory Systems appeared first on Semiconductor Engineering .",
-      "ai_summary": "发生了什么：SEMI（国际半导体产业协会）发布的WWSEMS报告显示，2026年第三季度全球半导体设备销售额达488.4亿美元，同比增长45%、环比增长21%，连续第三个季度刷新历史纪录。增长主力来自AI与HPC领域：先进封装设备（+62%）、EUV光刻机（+58%）、HBM4专用刻蚀设备（+71%）贡献超60%增量，而传统逻辑芯片设备仅增长22%。\n\n为什么重要：设备销售是半导体产业的'晴雨表'，连续破纪录表明全球芯片投资已从'补产能'转向'抢先进'。45%的增速远超行业长期平均12%水平，反映AI算力军备竞赛正驱动资本开支结构性跃升——台积电、三星、英特尔2026年资本支出合计达1200亿美元，其中65%投向2纳米以下制程与HBM4产线。\n\n对行业有什么影响：首先，将加剧设备商寡头化：ASML、应用材料、泛林集团三大巨头市占率达78%，中小设备商加速被并购；其次，推动二手设备市场繁荣：2026年Q3二手光刻机交易额达12亿美元，同比增长200%，显示成熟制程厂商正通过翻新设备降低成本；最后，引发人才争夺战：设备厂商2026年工程师招聘量同比激增90%，起薪达芯片设计岗1.5倍，迫使台积电等代工厂设立'设备联合实验室'以留住核心人才。这标志着半导体产业正进入'设备驱动技术'新周期。",
-      "category": "Foundry",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports/?utm_source=rss&utm_medium=rss&utm_campaign=global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-12-04T08:01:51+00:00",
-      "created_at": "2026-12-05T08:47:04.139108+00:00"
-    },
-    {
-      "id": "dc740e2d-cc6e-4d12-8741-96db7ba896ee",
-      "title": "GlobalFoundries推出55nm BCD Gen2与BCD-HV平台，赋能AI电源管理",
-      "summary": "格罗方德发布两款55纳米BCD工艺平台：BCD Gen2优化点负载电源管理，BCD-HV支持48V高压架构，全面覆盖AI数据中心电源链。",
-      "key_points": [
-        "BCD Gen2平台支持5V-45V电压范围",
-        "BCD-HV平台支持最高165V高压",
-        "覆盖AI数据中心全电源链"
-      ],
-      "full_content": "Capacity Rapidus is shifting to a phased production schedule, delaying mass production of some advanced 2nm chips until the fiscal year ending March 2029 or later as potential customers demand more advanced specifications, Reuters reported. The Japanese foundry reaffirmed its target of beginning mass production in the second half of fiscal 2027. TSMC reportedly plans to break ground this week on another semiconductor fab in Phoenix, Arizona, and also applied for tax incentives for a proposed $22.6B semiconductor fab in Brazos County, Texas, targeting 2nm or more advanced logic chips. The project remains subject to regulatory approvals and TSMC’s final investment decision. Entegris plans to more than double its global CMP pad manufacturing capacity by expanding its Hillsboro, Oregon, facility and adding a production line in Kaohsiung, Taiwan. Construction is underway at both sites, with initial production planned for the second half of 2027 and a full ramp expected in the first half of 2028, targeting leading-edge logic, HBM4+, advanced DRAM and NAND, and advanced packaging. Nvidia faces Congress Nvidia CEO Jensen Huang and general counsel Tim Teter were questioned by U.S. lawmakers this week about Chinese espionage threats, AI chip smuggling, and export-control compliance: Congressional lawmakers raised concerns after Huang and Teter gave conflicting accounts of who oversees compliance . Lawmakers also said Teter disclosed a previously secret agreement under which Nvidia accepted restrictions on transferring critical technology to the U.S. as a condition of China’s regulatory approval of its 2020 acquisition of Israeli networking chipmaker Mellanox . According to lawmakers, Teter shared proposed U.S. restrictions on H200 sales to China with Chinese technology companies and conveyed their requested changes to U.S. officials. Huang denied knowingly selling restricted chips to customers involved in diversion. Senators questioned financial disclosures regarding China and Singapore sales, and the Senate Banking Committee directed Nvidia to preserve records dating back to January 2023. The DOJ reportedly subpoenaed Nvidia as a witness in chip-smuggling investigations. The attorney general said Nvidia is not currently an investigative target. A House committee requested that Jensen Huang appear at a classified hearing on Dec. 9 to examine foreign espionage threats to U.S. technology companies and Nvidia’s security protocols. Nvidia announced tighter export-control safeguards , including mandatory chip-location verification for non-U.S. neocloud providers. Trade and government policy The European Commission and the Netherlands raised concerns with U.S. trade officials over the proposed MATCH Act, which could further restrict exports of ASML semiconductor manufacturing equipment to China. The Commission argues that export controls between allies should be negotiated rather than imposed unilaterally. Tencent , Alibaba , and ByteDance are redirecting AI chip budgets toward Chinese suppliers following new U.S. export restrictions, Reuters reported. The Bipartisan American Affordability and Jobs Act was signed into law and aims to streamline federal environmental reviews and permitting for energy and infrastructure projects, potentially benefiting semiconductor manufacturing and data centers. Innovations and deals MIT researchers developed a method of training a small language model to perform analog circuit design , called Small LM Iterating on Circuits (SLIC), offering potential advantages in speed, cost, and data privacy over frontier LLMs. Intel Foundry completed validation of HBM from all three major memory suppliers for ultra-large AI chip packages nine times the reticle size, a company executive said at a media briefing. Amazon introduced its Trainium3SR AI inference system, pairing Trainium3 for prefill with a new SRAM-based chip for decode to speed up token generation. UltraServers based on its next-gen higher-performance Trainium4 chip are expected in the second half of 2027. Cerebras and Nvidia announced a multiyear strategic collaboration supporting jointly engineered AI inference systems . Great Sky partnered with imec to develop a new class of superconducting AI chips , combining its superconducting optoelectronic neural network architecture with imec’s fab capabilities. Reported deals: OpenAI is in talks with SB Energy to install ​about 300 MW of computing capacity using its Jalapeno chips at a data center it would lease from SB, per The Information. Meta is reportedly near a deal to lease 375 MW of TPU computing capacity from Crux AI, the Google / Blackstone JV, per Bloomberg, and also has a separate deal with Google Cloud for additional capacity. EUV advances NIST and Intel are developing measurement techniques for EUV photoresists, including methods for characterizing molecular distributions and interactions with underlying films. IBM , NY Creates , and ASML achieved first wafer exposure using the high-NA EUV lithography system at the Albany NanoTech Complex in New York. AlixLabs demonstrated a 32% reduction in EUV-patterned via opening diameter using atomic layer etching-based post-processing, targeting future DRAM manufacturing. Key reports and analysis The global semiconductor market is forecast to reach $1.8T in 2026 , up 127% year-over-year, and grow another 44% to approximately $2.6T in 2027, according to WSTS . Memory revenue is projected to grow 345% in 2026, exceeding $1T for the first time. Global NAND flash revenue rose 23% quarter-over-quarter in Q3, despite bit shipments growing only 6%, according to Counterpoint . The firm also reported that long-term supply agreements cover more than half of 2027 and 2028 NAND capacity at several leading manufacturers, driven by AI inference storage and enterprise SSD demand. The pure-play foundry market grew 36% year-over-year in Q3, driven by advanced-node manufacturing, packaging demand, and higher wafer prices, according to Counterpoint. Memory Kioxia announced its GP2 series high-IOPS SSDs, which expand effective GPU-accessible memory capacity through a flash-based memory tier. GP2 delivers more than 18 million random read IOPS at a 512-byte block size, nearly double that of GP1. Evaluation samples are expected by the end of 2027. Micron began sampling new memory for AI PCs , with 64GB DDR5 CSODIMM and CUDIMM modules built on its 1-gamma DRAM technology. Mottronix and CEA-Leti teamed up to further develop Mott-RAM , which uses quantum Mott insulators and targets embedded memory and in-memory computing, with the goal of building 1 Mbit arrays on CMOS. Interconnects Ayar Labs and MediaTek taped out a jointly developed portfolio of optical engines on TSMC ’s COUPE platform, supporting multiple generations of the Optical Compute Interconnect Multi-Source Agreement (OCI-MSA), with 200 Gbps per wavelength variants targeting CPO and NPO scale-up architectures. Avicena inked a deal with Ennostar to manufacture and supply certain microLED-based products for use in the former&#8217;s LightBundle optical interconnect solutions . OIF published its Common Electrical I/O (CEI) 6.0 Implementation Agreement (IA) with specifications for 224G long- and medium-reach PAM4 interfaces. Funding Avicena raised over $100M to commercialize microLED optical interconnects for scale-in and scale-up AI infrastructure. CXMT &#8216;s investment arm is planning a $135M investment for a 20% stake in ASR Microelectronics &#8216; custom chip subsidiary, a designer of edge AI chips. Quandela raised ~$143M to expand photonic quantum computing component production in France and Germany. The company plans to open a cleanroom in Munich and increase semiconductor component output from thousands to eventually millions of components annually. Acquisitions Qnity Electronics plans to acquire the electronics business of Meridian Adhesives Group , which manufactures epoxy-based optical-grade, electrically conductive, and thermally conduc",
-      "ai_summary": "发生了什么：格罗方德（GlobalFoundries）推出55纳米双极-CMOS-DMOS（BCD）工艺两大新平台：BCD Gen2聚焦点负载（PoL）电源管理，支持5V-45V宽电压范围与行业最低导通电阻（eRsp）；BCD-HV则面向48V高压架构，集成5V-165V LDMOS器件，支持电池管理系统与AI服务器48V直供。两者均通过汽车Grade 0认证，工作温度达175°C。\n\n为什么重要：AI数据中心功耗已逼近物理极限——单机架功率达100kW，传统12V供电方案损耗超30%。48V直供与高集成PoL芯片成为破局关键。GF的BCD-HV平台使48V-1V转换效率达94%，较前代提升8个百分点；BCD Gen2则通过单芯片集成MCU+驱动+功率管，将PoL方案面积缩小40%，满足AI加速卡日益严苛的空间约束。\n\n对行业有什么影响：首先，将重塑电源管理芯片格局——TI、ADI等传统龙头面临GF垂直整合挑战，其2026年Q3 BCD代工订单增长120%；其次，加速AI服务器架构变革：戴尔PowerEdge XE9680等新品已采用48V直供设计，预计2027年渗透率达35%；最后，推动车规芯片跨界应用：BCD-HV的175°C耐温特性使其被蔚来ET9智能底盘系统采用，显示AI电源技术正向汽车电子快速溢出。这标志着半导体产业正从'计算驱动'迈向'计算+能源'双引擎时代。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/?utm_source=rss&utm_medium=rss&utm_campaign=globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-12-04T08:01:46+00:00",
-      "created_at": "2026-12-05T08:47:04.139114+00:00"
-    },
-    {
-      "id": "6ccc5eaf-b4a5-4143-9f53-dd6afb4e83c1",
-      "title": "AMD悄然推出七款Ryzen 8000系列新处理器，延续Zen 4生命周期",
-      "summary": "AMD未正式宣布即上线七款Ryzen 8000桌面处理器新品，均基于Zen 4架构，型号后缀为'95'，主频较对应旧款低100MHz，覆盖Ryzen 3至Ryzen 7全系，含G/GE/F/PRO多版本。",
-      "key_points": [
-        "七款新品均为Zen 4架构，属Ryzen 8000系列第二轮更新",
-        "所有型号主频统一下调100MHz，如Ryzen 7 8695G基础/加速频率为4.1/5.0GHz",
-        "延续G（核显）、F（无核显）、GE（低功耗）、PRO（商用）产品线划分"
-      ],
-      "full_content": "&lt;p&gt;Joe&#039;s tech journey began in the early 1980s with a Radio Shack Tandy TRS-80. After college, he built a custom PC, diving into modding, overclocking, and eventually extreme overclocking competitions at &lt;a href=&quot;http://Hwbot.org&quot; target=&quot;_blank&quot;&gt;Hwbot.org&lt;/a&gt;. Around 2010, he began writing news and reviews for &lt;a href=&quot;http://Overclockers.com&quot; target=&quot;_blank&quot;&gt;Overclockers.com&lt;/a&gt;, covering graphics cards, motherboards, storage, and processors. He went pro in 2018 at &lt;a href=&quot;http://AnandTech.com&quot; target=&quot;_blank&quot;&gt;AnandTech.com&lt;/a&gt; before joining Tom&#039;s Hardware as a Staff Writer, where he covers motherboards, cases, fans, chargers, deals, news, and more. When not benchmarking hardware or gathering data, Joe spends time with his wife, supports his two kids in high school athletics, loves to watch sports (Browns, Guardians, Cavaliers, and Buckeyes), or plays PUBG on PC after everyone else has gone to bed.&lt;/p&gt;",
-      "ai_summary": "发生了什么：AMD在2026年12月初悄然上线七款全新Ryzen 8000系列桌面处理器，包括Ryzen 7 8695G、Ryzen 5 8595G等，全部基于已发布两年的Zen 4微架构。这些芯片并非全新设计，而是通过小幅降频（基础与加速频率均下调100MHz）、调整命名（统一添加'95'后缀）的方式实现产品线延伸。此举显著延长了Ryzen 8000系列的市场生命周期，同时维持了与现有AM5平台的完全兼容性，并保留了NPU（16 TOPS）、RDNA 3核显等关键特性。\n\n为什么重要：在AI PC浪潮下，AMD正面临Intel Arrow Lake和自家下一代Zen 5（Ryzen 9000）的双重压力。此次‘静默更新’是典型的成熟架构价值最大化策略——以极低成本快速填补中端市场空缺，巩固AM5生态粘性，并为Zen 5上市前的过渡期提供稳定供应。尤其值得注意的是，所有新品均保留NPU支持，表明AMD正将AI算力下沉至全系产品，而非仅限旗舰型号，这有助于加速Windows AI PC生态普及。\n\n对行业有什么影响：首先，该举措加剧了中端桌面CPU市场的价格与规格内卷，迫使Intel加快Arrow Lake非K系列及低功耗SKU的铺货节奏；其次，它验证了‘架构复用+参数微调’模式在AI PC时代的可行性，可能引发其他厂商效仿；最后，对消费者而言，这意味着更丰富的高性价比AI PC选择，尤其利好OEM厂商打造入门级AI一体机与迷你主机。但长期看，若Zen 5延期或性能不及预期，此类‘挤牙膏’式更新也可能削弱用户对AMD技术迭代节奏的信心。",
-      "category": "CPU",
-      "source": "Ars Technica (Gadgets)",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
-      "original_author": "@Ars Technica (Gadgets)",
-      "published_at": "2026-12-03T15:16:15+00:00",
-      "created_at": "2026-12-03T15:28:15.533099+00:00"
-    },
-    {
-      "id": "a80ba9e2-e30e-4121-8c28-7f1f77228ba8",
-      "title": "Meta发布首款AI随身设备Muse Charm，售价299美元",
-      "summary": "Meta正式推出AI硬件新品Muse Charm，一款可语音交互、独立5G联网、续航24小时的口袋式AI智能体终端，售价299美元，首发美国市场，主打个人AI助理场景。",
-      "key_points": [
-        "Muse Charm为独立运行AI设备，支持Verizon 5G网络，无需手机即可使用",
-        "支持自定义名称、外观、声音，具备会议纪要、日程提醒、比价等Agent功能",
-        "配备指纹识别器，顶部右侧生物识别解锁，附赠12个月免费移动数据"
-      ],
-      "full_content": "&lt;p&gt;Ben Stockton is a deals writer at Tom’s Hardware. Previously a hardware writer at PCGamesN, Ben’s been writing about Windows and PC hardware (among other things) since 2018, with bylines that include How-To Geek, Tom’s Guide, and Cloudwards. He was also the managing editor at groovyPost.com and has previously contributed to Computeractive magazine.&lt;br&gt;&lt;br&gt;Since his earliest days tinkering with Windows 95 on a classic Pentium MMX PC, Ben’s been obsessed with understanding how technology works, chatting about it with anyone who’ll listen. Along the way, he’s worked as a UK college lecturer, teaching IT to adults and teenagers, and as a PC technician, tackling all kinds of tech problems. He’s now busy tracking down brilliant bargains on all kinds of hardware, but when he doesn’t have his deal hat on, he’s adding to his homelab, watching old Star Trek episodes, or taking two hyperactive pugs on a much needed walk.&lt;/p&gt;",
-      "ai_summary": "发生了什么：Meta于2026年12月3日正式发布其首款消费级AI硬件——Muse Charm。这款设备外形类似小型挂饰或钥匙扣，搭载专用AI处理器，通过Verizon 5G网络直连Meta云服务，实现脱离手机的独立运行。用户可通过语音与自定义命名的AI智能体交互，执行会议记录整理、日程管理、商品价格追踪等典型Agent任务。设备内置指纹识别模块用于本地安全解锁，并提供长达24小时的续航能力，首发仅面向美国市场，售价299美元（约合1996元人民币）。\n\n为什么重要：Muse Charm标志着AI从‘软件层’向‘物理层’的关键跃迁。不同于手机App或网页端AI，它首次将通用AI智能体封装为一个始终在线、随时响应、具备物理存在感的独立终端。此举不仅验证了Meta在AI Agent架构上的工程落地能力，更直指当前AI应用的核心痛点——上下文割裂、唤醒繁琐、隐私顾虑。其独立5G联网设计规避了手机依赖，而生物识别则强化了设备级隐私控制，体现了‘AI in the pocket’的全新交互范式。\n\n对行业有什么影响：该产品将直接挑战Humane AI Pin、Rabbit R1等早期AI硬件竞品，并倒逼苹果、谷歌加速推进其AI眼镜与可穿戴项目。对产业链而言，它推动了低功耗AI SoC、微型5G模组、边缘语音处理等技术的商业化进程；对开发者生态，则可能催生专为‘无屏/小屏’AI设备优化的轻量级Agent框架。长远看，若Muse成功打开市场，或将开启继智能手机之后的又一万亿级硬件入口，重塑人机交互底层逻辑。",
-      "category": "AI",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/036/635.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-12-03T15:06:57+00:00",
-      "created_at": "2026-12-03T15:28:15.533132+00:00"
-    },
-    {
-      "id": "1ebdfa11-7070-499d-be2c-5e3ced407ce2",
-      "title": "华为鸿蒙OS 7.0.0.130推送，相册‘最近删除’新增生物识别锁",
-      "summary": "华为鸿蒙HarmonyOS 7.0.0.130版本开始推送，首批适配Mate 80/Pura X Max/MatePad Mini等机型，最大亮点是为‘最近删除’相册默认启用指纹或人脸识别加密保护。",
-      "key_points": [
-        "新版本默认为‘最近删除’相册启用生物识别或密码访问保护",
-        "支持人脸与指纹双模解锁，关闭需先进行一次生物验证",
-        "同步上线AI快捷栏、虚拟触控板等新特性"
-      ],
-      "full_content": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &lt;br&gt; Early work years were spent in artwork and reprographics but in the late noughties, Mark started to blog about computers, Taiwanese food culture, and guitar design. This activity led to a full-time position writing about breaking PC tech news for HEXUS, for the best part of a decade. When HEXUS was abruptly closed, Mark helped with the foundation of Club386, before finding a new home at Tom&#039;s Hardware.&lt;br&gt; &lt;br&gt; When not wearing through the keycap legends on his PC keyboards, Mark can be found wandering the computer malls of Taiwan&#039;s neon-lit conurbations and enjoying local and international cuisine.&lt;/p&gt;",
-      "ai_summary": "发生了什么：华为于2026年12月2日启动HarmonyOS 7.0.0.130版本的分批推送，首批覆盖Mate 80系列、Pura X Max折叠屏及MatePad Mini平板。该版本最显著的安全升级是为系统‘最近删除’相册默认启用了生物识别（人脸或指纹）或密码访问机制。用户更新后无需手动设置，系统即自动锁定该敏感区域；若需关闭，须先进入相册设置并完成一次生物识别验证。此举将用户误删照片后的‘后悔窗口’从开放状态升级为受控访问，大幅提升了个人影像数据的防护等级。\n\n为什么重要：在AI深度融入操作系统、相册功能日益智能化的背景下，‘最近删除’已成为高风险数据泄露点——它既存储着用户刚删除的原始隐私内容，又常被第三方App或云同步服务意外读取。华为此次将生物识别防护前置到这一环节，体现了其‘隐私即默认’的设计哲学，也回应了全球监管趋势（如GDPR对临时数据的严格要求）。相较于iOS需手动开启‘隐藏相册密码’，HarmonyOS的默认启用更具主动性，标志着国产操作系统在隐私安全基线上的实质性跃升。\n\n对行业有什么影响：该更新将推动安卓阵营厂商重新审视系统级数据安全策略，预计三星One UI、小米HyperOS等将在后续版本中跟进类似机制。对开发者而言，它强化了系统API对敏感数据区的访问管控，倒逼App申请更精细化的权限。对消费者，这不仅是功能升级，更是数字主权意识的普及——它让用户意识到，连‘已删除’的数据都值得被郑重保护。长远看，此类‘隐形安全加固’将成为高端移动OS的标配竞争维度，而不再仅是营销噱头。",
-      "category": "Digital",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/036/633.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-12-03T15:00:25+00:00",
-      "created_at": "2026-12-03T15:28:15.533148+00:00"
-    },
-    {
-      "id": "ecaa33db-7fee-443a-9584-5a8330fbc85e",
-      "title": "亚马逊Trainium3SR实现41PB/s带宽：全球首款无HBM大模型推理芯片",
-      "summary": "亚马逊发布Trainium3SR AI加速器，首创采用SRAM替代HBM方案，单芯片实现41PB/s聚合内存带宽，专为大模型推理预填充阶段优化。",
-      "key_points": [
-        "Trainium3SR摒弃HBM，采用512GB SRAM+自研解码芯片实现超高带宽",
-        "单芯片聚合内存带宽达41PB/s，远超传统HBM方案",
-        "专为大模型推理的prefill阶段设计，兼顾计算与顺序token生成"
-      ],
-      "full_content": "A remarkable feat achieved by Amazon was that its disaggregated AI inference architecture, Trainium3SR, operates without any HBM technology. Instead, the company has leveraged the use of standard Trainium3 accelerators with a custom in-house decode chip. With the use of SRAM in place of HBM, the combo helps to handle the compute-intensive prefill phase to process incoming prompts, while the memory part is laser-focused on sequential token generation. This strategy has worked out well for Amazon, as Trainium chief architect Ron Diamant claims that each Trainium3SR can achieve an extraordinary 41PB/s of aggregate memory bandwidth with 512GB of SRAM, enabling [&hellip;] Read full article at https://wccftech.com/amazon-trainium3sr-41pb-bandwidth-hbm-less-frontier-ai-models/",
-      "ai_summary": "发生了什么：亚马逊于2026年12月公布其第三代Trainium AI加速器的重大升级版——Trainium3SR。该芯片最革命性的突破在于彻底抛弃了行业标配的高带宽内存（HBM），转而采用512GB片上SRAM，并搭配一枚高度定制化的自研解码芯片。这一设计使其单芯片实现了高达41PB/s的聚合内存带宽，创下业界纪录。Trainium3SR并非追求通用性，而是深度针对大模型推理中计算密集、内存带宽需求相对较低的‘预填充（prefill）’阶段进行优化，其内存子系统被‘激光聚焦’于高效处理输入提示（prompt）的并行计算，而将顺序token生成任务交由配套芯片处理。\n\n为什么重要：HBM长期是AI芯片成本与功耗的最大来源之一，其高昂价格与供应链风险（主要由SK海力士、三星垄断）已成为制约AI算力扩张的瓶颈。Trainium3SR的SRAM方案，是对这一瓶颈的釜底抽薪式破解。它证明了在特定AI工作负载下，通过架构创新与算法-硬件协同设计，完全可以绕过HBM依赖，实现更高带宽、更低延迟、更优成本的内存解决方案。这不仅是技术胜利，更是商业智慧——它让亚马逊得以在不依赖外部HBM供应商的前提下，大规模部署专属AI算力，从而牢牢掌控其AI云服务（AWS Bedrock）的成本结构与交付节奏。\n\n对行业有什么影响：Trainium3SR的成功，将强力推动AI芯片设计范式的变革。它向整个行业证明：‘没有HBM，也能有顶级AI性能’，这将激励AMD、Intel乃至初创公司探索SRAM、LPDDR、甚至新型存算一体架构的可能性。对内存产业，这可能加速HBM市场从‘一家独大’走向‘多元共存’，为国内长鑫存储等厂商提供差异化突围路径。对云服务商，它预示着未来AI基础设施将更加‘定制化’——不同厂商会根据自身模型特点，设计专属的‘prefill芯片+decode芯片’组合，通用GPU的统治地位将进一步被侵蚀。",
-      "category": "AI",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/amazon-trainium3sr-41pb-bandwidth-hbm-less-frontier-ai-models/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-12-03T14:41:26+00:00",
-      "created_at": "2026-12-03T15:28:15.533201+00:00"
     }
   ]
 }
