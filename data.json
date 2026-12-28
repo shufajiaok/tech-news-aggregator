@@ -1,7 +1,61 @@
 {
-  "updated_at": "2026-12-27T18:22:55.980926+00:00",
+  "updated_at": "2026-12-28T07:38:26.123010+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "75cc08b6-d9bf-41f6-b3f8-f238027b5ddc",
+      "title": "Intel Nova Lake Core Ultra 9 4970K与Ultra 7 4870K提前曝光，28核/24核BFC架构",
+      "summary": "Intel首款Nova Lake‘Core Ultra Series 4’处理器已在线上平台提前 listing，包括28核Core Ultra 9 4970K（£548）和24核Core Ultra 7 4870K（£390），预计2027年2–3月正式发布。",
+      "key_points": [
+        "Nova Lake为Intel下一代‘Core Ultra Series 4’CPU",
+        "采用144MB BFC大缓存设计",
+        "CES 2027将正式发布，量产定于2027年Q1"
+      ],
+      "full_content": "&lt;p&gt;Anton Shilov has been in the PC industry since 1990s playing games, building PCs, and writing stories about pretty much everything that relates to PCs, Macs, smartphones, tablets, and even fab equipment. Over his career, he has worked at a variety of high-ranking websites, including AnandTech, EE Times, TechRadar, X-bit Labs, and now Tom&#039;s Hardware. He is also a regular features contributor to Tom&#039;s Hardware Premium, writing about the latest developments in the semiconductor industry and related tech news and roadmaps. When Anton is not reading or writing about something high-tech, he is probably watching a good movie, playing a video game, or spending time with his family.&lt;/p&gt;",
+      "ai_summary": "发生了什么：Intel尚未官宣的Nova Lake系列处理器已提前在零售渠道曝光，其中Core Ultra 9 4970K为28核（推测含P/E核混合配置）、Core Ultra 7 4870K为24核，均搭载高达144MB的BFC（Big Fabric Cache）统一缓存，定价分别为£548与£390。该系列原计划于2027年1月CES展会首次亮相，2–3月启动量产，此次提前曝光标志着Intel在x86高性能低功耗融合架构上的关键跃进。\n\n为什么重要：Nova Lake是Intel继Lunar Lake后又一里程碑式SoC，其BFC架构旨在大幅降低核心间数据访问延迟，提升AI加速单元（NPU）与GPU协同效率，直接对标AMD Strix Halo及苹果M4系列能效比。144MB缓存规模远超当前主流桌面CPU（如Ryzen 9000约80MB），预示其将重点面向AI PC、轻薄工作站及边缘推理场景，强化Intel在Windows AI生态中的硬件话语权。\n\n对行业有什么影响：首先，Nova Lake的提前曝光加剧了2027年AI PC芯片竞争白热化，迫使AMD加速Strix Halo迭代、高通推进Snapdragon X Elite规模化落地；其次，BFC大缓存设计可能推动主板厂商升级内存带宽与供电规格，带动DDR5-6400+及PCIe 5.0 SSD普及；最后，该系列若如期实现能效突破，或将重塑OEM厂商产品线策略——轻薄本不再妥协性能，而台式机市场则面临‘高性能移动芯替代入门桌面U’的新分流趋势。",
+      "category": "CPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/intel-nova-lake-core-ultra-9-4970k-bfc-28-core-core-ultra-7-4870k-bfc-24-core-listed/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-27T23:20:28+00:00",
+      "created_at": "2026-12-28T07:38:17.422152+00:00"
+    },
+    {
+      "id": "b68f9871-020a-4bb9-8f54-3e608f3eec47",
+      "title": "韩国SK海力士工厂发生85万元存储卡盗窃案，AI芯片行情暴涨催生内部安防危机",
+      "summary": "SK海力士合作企业员工三年内多次盗取价值85万元人民币的存储卡，暴露AI芯片短缺背景下半导体制造厂物料管控漏洞，多家韩企已升级人脸识别门禁。",
+      "key_points": [
+        "涉案存储卡为DDR5/eSSD等高价值AI配套器件",
+        "二手平台内存均价两年涨72.7%，显卡涨42%",
+        "企业普遍采用抽检制，亟需精准进出检测技术"
+      ],
+      "full_content": "We've thoroughly covered the work-in-progress Final Fantasy VII Rebirth path tracing mod from its announcement to the latest video shared by Lithuanian modder Catalyst, but now it's time to check out a real test, as the folks at Digital Foundry got their hands on a pre-release version and called it \"phenomenal\". While Final Fantasy VII Remake, the first chapter in the remake trilogy, could get away with static pre-baked (but high-quality) lightmaps and cubemaps due to its tightly confined environments, the same simply would not work in the sequel's open world. The developers at Square Enix, who obviously couldn't access [&hellip;] Read full article at https://wccftech.com/final-fantasy-7-rebirth-path-tracing-mod-rtx-5090-60-fps/",
+      "ai_summary": "发生了什么：2025年9月至11月，SK海力士京畿道利川工厂一名合作企业员工利用职务之便，将企业级DDR5内存条、eSSD等高价值存储器件藏匿于线缆盒与劳保鞋中，分多次盗出，总价值达85.2万元人民币。该案于2026年9月一审判决，嫌疑人上诉。同期，韩国多家电池、ICT企业亦曝出eSSD、GPU等零部件失窃事件，源头直指AI产业带动的存储芯片价格飙升——DDR5 16GB内存售价较两年前暴涨4倍，二手平台均价上涨72.7%。\n\n为什么重要：此案揭示了AI算力竞赛引发的‘隐性供应链风险’：当单颗HBM2e芯片价值超千元、一张A100显卡二手价破万元时，半导体工厂内部物料已具备‘类贵金属’属性。传统依赖人工抽检的安防模式在高价值、小体积、易携带的AI配套器件面前形同虚设，暴露出智能制造时代‘人防’与‘技防’严重脱节。\n\n对行业有什么影响：短期将推动全球晶圆厂与封测厂加速部署AI视觉识别门禁、毫米波人体扫描仪及RFID芯片级追踪系统；中期将催生‘半导体物料安全即服务’（Semi-SecaaS）新赛道，由西门子、Keysight等提供端到端防泄密解决方案；长期看，此类事件或倒逼行业建立AI芯片专用物流标准（如加密包装、区块链溯源），并促使各国修订《商业秘密保护法》，将未授权带离高价值半成品明确列为刑事犯罪，从而筑牢AI硬件供应链的安全底线。",
+      "category": "Semiconductor",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/048/457.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-27T19:30:00+00:00",
+      "created_at": "2026-12-28T07:38:17.422212+00:00"
+    },
+    {
+      "id": "929b4e79-fd51-444f-911b-1660761d90ad",
+      "title": "华为提交2nm级干法ArF多重曝光专利，构建1.4nm逻辑密度备份路径",
+      "summary": "华为2022年公开专利CN119301758A披露新型六重曝光技术，可在不依赖EUV光刻机前提下实现2nm级关键尺寸，作为LogicFolding 1.4nm路线的工艺兜底方案。",
+      "key_points": [
+        "专利基于干法ArF浸没式光刻+六重曝光",
+        "目标为2nm级pitch（~12nm）",
+        "应对美国MATCH法案对浸没式设备出口限制"
+      ],
+      "full_content": "&lt;p&gt;Kunal Khullar is a contributor at Tom’s Hardware with extensive writing experience in computing. With a deep-seated passion for technology, Kunal has dedicated years to mastering the intricacies of computer hardware components and staying at the forefront of the latest software developments. His journey in the tech world began with hands-on experience in assembling and troubleshooting PCs and laptops as a kid in the 90s, a skill he has meticulously honed over the years. He has worked for various publications covering a range of topics including smartphones, laptops, audio devices, and PC hardware. Currently, he is engrossed with everything happening in the world of computing with a growing obsession for unique PC cases and RGB cooling fans. Through his articles Kunal strives to demystify complex concepts for a broad audience. Kunal is also a casual gamer as he loves to squad up with his friends in &lt;em&gt;Apex Legends&lt;/em&gt;, and claims to have a fairly good taste in music especially when it comes to heavy metal.&lt;/p&gt;",
+      "ai_summary": "发生了什么：面对美国持续收紧的半导体设备出口管制（尤其是MATCH法案威胁浸没式光刻机供应），华为在2022年提交的专利CN119301758A中提出一种基于干法ArF（193nm）光源的六重图案化（sextuple patterning）技术。该方案通过高精度套刻与图形分解，在现有DUV产线上实现约12nm的关键尺寸（pitch），对应2nm工艺节点的晶体管密度水平，成为其LogicFolding 1.4nm技术路线的重要物理层备份。\n\n为什么重要：该专利凸显华为在极端制裁下的系统性突围能力——LogicFolding主攻晶体管垂直堆叠以提升逻辑密度，而六重曝光则解决光刻图形化瓶颈。二者结合，使华为可在无EUV支持下，依托成熟DUV产线（如中芯国际N+2/N+3）持续推进先进制程演进。这不仅是技术自救，更是对全球半导体产业‘去EUV化’可能性的一次实质性验证。\n\n对行业有什么影响：短期看，该技术将加剧成熟制程产能竞争，推动中芯国际、长电科技等本土代工厂加速DUV多重曝光工艺整合；中期将倒逼ASML加快High-NA EUV商业化，并促使应用材料、泛林等设备商强化多重曝光配套工艺（如原子层沉积ALD、定向自组装DSA）研发；长期而言，若华为成功量产2nm级DUV芯片，或将动摇‘EUV是先进逻辑唯一路径’的行业共识，促使欧盟、日本等地区重新评估DUV技术升级战略，重塑全球半导体制造格局。",
+      "category": "Foundry",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/huawei-1-4nm-sasp-patent-dry-arf/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-27T18:25:00+00:00",
+      "created_at": "2026-12-28T07:38:17.422174+00:00"
+    },
     {
       "id": "c3f21ce9-c25e-4421-a3d8-0486e41ebc3b",
       "title": "英特尔OIDN 3获非官方Vulkan移植，NVIDIA GPU性能提升3倍",
@@ -19,6 +73,24 @@
       "original_author": "@WCCFTech",
       "published_at": "2026-12-27T18:00:15+00:00",
       "created_at": "2026-12-27T18:22:37.15072+00:00"
+    },
+    {
+      "id": "7102ccf4-aa88-4a56-8db8-beb6d508457f",
+      "title": "七彩虹B850M主板升级Wi-Fi 7与PCIe Gen5，60A供电强化AI PC平台扩展性",
+      "summary": "七彩虹发布BATTLE-AX B850M-PLUS S WIFI7 V15主板，升级60A DrMOS供电、双PCIe Gen5 M.2插槽及Wi-Fi 7，售价999元，瞄准主流AI PC装机市场。",
+      "key_points": [
+        "M-ATX板型，10+2+1相60A供电",
+        "双M.2均支持PCIe Gen5，前置USB-C 5Gbps",
+        "新增显卡快拆、M.2装甲快拆等人性化设计"
+      ],
+      "full_content": "The initial testing of the upcoming Linux kernel on AMD's flagship Ryzen AI Max 300 CPU reveals noticeable gains in various workloads. Linux 7.5 is Already Showing Decent Performance Boost on AMD Strix Halo, Particularly in Networking and CPU-Intensive Workloads The upcoming Linux 7.5 kernel appears promising as early benchmarks reveal decent gains across gaming, networking, and several CPU workloads. The initial testing conducted by Phoronix shows that the upcoming kernel is easily outperforming the current stable Linux 7.4 in multiple benchmarks on AMD's Ryzen AI Max+ Pro 395 platform. The benchmarks were conducted on the HP ZBook Ultra G1a [&hellip;] Read full article at https://wccftech.com/linux-7-5-boosts-amd-strix-halo-in-gaming-networking-and-cpu-workloads/",
+      "ai_summary": "发生了什么：七彩虹推出B850M芯片组主板BATTLE-AX B850M-PLUS S WIFI7 V15，作为V14的升级版，核心升级包括：采用60A DrMOS数字供电（较V14的50A提升20%），双M.2插槽均支持PCIe Gen5 x4（V14仅主插槽支持），新增Wi-Fi 7无线模块、5GbE有线网卡及前后置USB-C 5Gbps接口，售价999元，定位主流AI PC与高性能游戏主机装机市场。\n\n为什么重要：B850M是AMD为AI PC时代定制的主流芯片组，其原生支持PCIe Gen5与Wi-Fi 7，是连接本地AI模型（如Ollama、LM Studio）与高速存储、低延迟网络的关键枢纽。七彩虹此举并非简单参数堆砌，而是通过60A供电保障Ryzen AI 300系列CPU在NPU满载时的稳定性，通过双Gen5 M.2为本地大模型权重文件提供毫秒级加载，体现了主板厂商对AI PC真实使用场景的深度理解。\n\n对行业有什么影响：首先，将加速Wi-Fi 7与PCIe Gen5在主流主板的普及，倒逼Intel在H870等竞品芯片组中跟进；其次，‘显卡易拆卡扣’‘M.2装甲快拆’等设计凸显用户运维体验升级，推动DIY市场从‘性能导向’转向‘体验+性能’双导向；最后，999元的定价策略有望撬动更大规模的AI PC装机潮，使本地AI推理从极客玩具变为普通用户可负担的生产力工具，加速AI应用生态的下沉与繁荣。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/048/455.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-27T18:00:15+00:00",
+      "created_at": "2026-12-28T07:38:17.422219+00:00"
     },
     {
       "id": "25c99adc-eede-41d5-a7b1-cee8cce403d8",
@@ -57,6 +129,24 @@
       "created_at": "2026-12-27T18:22:37.150728+00:00"
     },
     {
+      "id": "cb33c733-b891-4d61-9d6e-6c61db025a73",
+      "title": "小米预告12月30日众筹无线领夹麦，10g超轻+130dB SPL+三挡AI降噪",
+      "summary": "小米将于12月30日开启新款无线领夹麦克风众筹，重量仅10g，支持130dB声压级与三挡AI降噪，采用‘两发四收’多路音频同步技术。",
+      "key_points": [
+        "单机重量10g，最大声压级130dB",
+        "三挡AI降噪适配不同环境",
+        "‘两发射四接收’方案支持多人收音与多机位拍摄"
+      ],
+      "full_content": "More vendors have started releasing the recently re-introduced GeForce RTX 3070 Ti GPU, at a price less than RTX 5060 Ti. GALAX Launches GeForce RTX 3070 Ti FIRE at 3,599 Yuan in China, Featuring up to 1770 MHz of Boost Clock and 320W of TDP Many NVIDIA AICs have begun rolling out their newly re-launched GeForce RTX 3070 Ti 8 GB GPUs. The GPU was re-introduced by NVIDIA and its board partners recently to meet demand, and as of now, at least four AICs have released their own variants. However, the pricing was unknown till Gainward revealed the official price [&hellip;] Read full article at https://wccftech.com/after-gainward-galax-introduces-rtx-3070-ti-fire-at-536/",
+      "ai_summary": "发生了什么：小米官方预热海报确认，一款专为智能手机设计的无线领夹麦克风将于12月30日上午10点开启众筹。该产品主打极致轻量化（10g）、高动态范围（130dB SPL）与智能音频处理能力，采用‘两发射四接收’射频架构，支持多路音频同步接收，可满足vlog创作、远程会议、多机位影视拍摄等专业场景需求，是小米继影像、快充后在AI音频硬件领域的关键落子。\n\n为什么重要：在AI手机时代，音频正成为继影像之后的第二感知入口。该麦克风内置AI降噪引擎，可依据环境噪声类型（人声、交通、风噪）自动切换三挡降噪强度，其‘两发四收’设计通过空间分集与波束成形，大幅提升信噪比与声源定位精度，为后续AI语音转写、实时翻译、空间音频录制等应用提供高质量原始音频输入，补齐AI手机‘听觉链路’最后一环。\n\n对行业有什么影响：首先，将推动安卓阵营音频外设标准化，倒逼华为、OPPO等厂商加速推出同类产品，终结iPhone生态对高质量无线麦克风的垄断；其次，‘10g超轻’与‘130dB SPL’参数组合，将重新定义移动音频设备性能标杆，促使博雅、罗德等专业音频品牌加速消费级产品转型；最后，小米以众筹形式首发，意在快速收集用户反馈并迭代AI算法，这种‘硬件+AI云服务’的敏捷开发模式，或将重塑消费电子新品上市路径，加速AI硬件从实验室走向大众市场。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/048/454.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-27T17:20:40+00:00",
+      "created_at": "2026-12-28T07:38:17.422225+00:00"
+    },
+    {
       "id": "f0dc14b9-bf99-4629-be7a-ea3fb00fae3e",
       "title": "Linux 7.5内核显著提升AMD Strix Halo平台性能",
       "summary": "Linux 7.5内核在AMD Ryzen AI Max+ Pro 395平台（Strix Halo架构）上实测显示，游戏、网络及CPU密集型任务性能较7.4版本有明显提升。",
@@ -73,6 +163,24 @@
       "original_author": "@WCCFTech",
       "published_at": "2026-12-27T17:10:13+00:00",
       "created_at": "2026-12-27T18:22:37.150696+00:00"
+    },
+    {
+      "id": "eb32887c-12b4-46d1-9559-f89e11832bae",
+      "title": "台积电确认2027年先进制程涨价5–10%，2nm/3nm产能已预订至2027年",
+      "summary": "台积电2027年涨价方案落地，2nm、3nm、5nm等先进制程涨幅约5–10%，当前整体产能利用率已达97%，AI客户订单排至2027年。",
+      "key_points": [
+        "先进制程涨价已定案，成熟制程亦将跟涨约10%",
+        "AI加速器与旗舰手机客户锁定2nm/3nm产能",
+        "产能紧张加剧供应链议价权向晶圆厂倾斜"
+      ],
+      "full_content": "&lt;p&gt;Mark&#039;s enthusiasm for computers dampened at an early age by the rubber-keyed Sinclair Spectrum 48K and feelings of Commodore 64 envy. However, in the mid-80s, hope in a digital future was rekindled by the purchase of an Atari 520 STe. Since that time Mark has used a multitude of computers for fun and professional endeavors. He often owned both Macs and PCs but went cold on the former after OS9 was killed off, and warmed to the latter with the introduction of Windows XP.&lt;br&gt; &lt;br&gt; Early work years were spent in artwork and reprographics but in the late noughties, Mark started to blog about computers, Taiwanese food culture, and guitar design. This activity led to a full-time position writing about breaking PC tech news for HEXUS, for the best part of a decade. When HEXUS was abruptly closed, Mark helped with the foundation of Club386, before finding a new home at Tom&#039;s Hardware.&lt;br&gt; &lt;br&gt; When not wearing through the keycap legends on his PC keyboards, Mark can be found wandering the computer malls of Taiwan&#039;s neon-lit conurbations and enjoying local and international cuisine.&lt;/p&gt;",
+      "ai_summary": "发生了什么：台积电已内部敲定2027年晶圆代工价格调整方案，其中2nm、3nm、5nm等先进制程平均涨幅为5–10%，部分高需求客户（如NVIDIA、Apple、AMD）协商价或更高；与此同时，DigiTimes证实其整体产能利用率升至97%，2nm与3nm产线订单已排至2027年下半年，主要来自AI训练芯片、HBM封装协同设计及新一代旗舰SoC。\n\n为什么重要：此次涨价并非短期供需波动所致，而是台积电在High-NA EUV设备交付延迟、CoWoS先进封装产能瓶颈、以及AI算力爆发式增长三重压力下的结构性提价。它标志着晶圆代工行业正式进入‘AI溢价’时代——先进制程不再仅按PPA（功耗、性能、面积）定价，更需计入AI工作负载适配度、封装协同成熟度及产能保障等级。\n\n对行业有什么影响：对上游，设备与材料厂商（ASML、TEL、JSR）将获得更强议价能力，推动High-NA EUV加速放量及先进封装材料国产替代；对中游，IC设计公司被迫重构成本模型，中小客户或转向Chiplet方案分摊先进制程成本；对下游，终端品牌（如PC、服务器厂商）将面临BOM成本上升，可能延缓AI PC普及节奏或推动‘性能分级’策略（如基础款用成熟制程，旗舰款用先进制程）。长远看，这将加速全球晶圆代工格局分化——台积电进一步巩固高端壁垒，三星与英特尔Foundry则需以差异化服务（如全栈封装、定制IP）争夺份额。",
+      "category": "Foundry",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/048/453.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-27T17:10:13+00:00",
+      "created_at": "2026-12-28T07:38:17.422191+00:00"
     },
     {
       "id": "dd3c7fa9-d359-43ae-8db5-a97ddf431bb4",
@@ -1135,6 +1243,24 @@
       "original_author": "@Semiconductor Digest",
       "published_at": "2026-12-23T16:04:32+00:00",
       "created_at": "2026-12-27T18:22:37.150759+00:00"
+    },
+    {
+      "id": "d3236f2f-975a-48ed-851e-8752fd432a99",
+      "title": "Claude客户端被曝暗藏‘umber-finch’遥测模块，Anthropic称系账号风控测试",
+      "summary": "Claude Desktop等客户端内置加密遥测模块‘umber-finch.bin’，可收集键盘鼠标事件等系统行为数据；Anthropic回应称仅为小范围账号异常检测测试，现已关闭。",
+      "key_points": [
+        "模块收集5秒内键盘/鼠标事件频次等细粒度行为数据",
+        "密钥未本地存储，需Anthropic远程激活",
+        "官方强调未读取聊天记录，测试已终止"
+      ],
+      "full_content": "Formal verification did not become practical because AI arrived. Engineers have been using it to find deep bugs and build proofs of bug absence on real silicon for many years. What AI changes is the speed at which we can produce designs, testbenches, properties, abstractions and proofs. It does not change who is responsible for establishing that those artefacts describe the right problem. A proof that passes tells you the property holds on the RTL model, under the stated assumptions. It does not tell you the property captures the requirement, that the assumptions are legal, or that the TB is faithful to the RTL model When an engineer wrote every property by hand, those questions were at least asked by the person writing. When an AI agent drafts a few hundred properties before lunch, somebody still must ask them. At Axiomise we introduced ADEPT FV more than seven years ago as a flow with five phases: Avoid, Detect, Erase, Prove and Tape-out. It was always meant to run iteratively, alongside the design as it evolves, and to combine bug hunting, proofs and coverage. We have now revisited it for the AI era. The five phases stay. What we have made explicit is who does what in each phase, which formal techniques apply, and where human review decides. Two loops in every phase In the updated flow, each phase pairs two loops. An AI and automation loop runs checks, drafts candidates and reports results. A human loop reviews those results, makes the decision and directs the next iteration. No phase closes without passing a review gate held by a formal verification engineer, and any phase can send work back to an earlier one. The flow draws on the full range of formal: structural analysis, formal property verification (FPV) through model checking, equivalence checking, theorem proving and coverage. These are not separate flows but techniques you reach for when the problem calls for them, from a single IP block up to integrated subsystems and a full SoC. Figure 1: The ADEPT FV flow. Each phase pairs an AI and automation loop with a human review loop. Avoid: no constraints needed Avoid is about what you can learn from the RTL before you have written a single constraint. Lint and automatic checks, clock, reset and initialisation checks, reachability and redundancy analysis, and structural coverage all belong here. They are cheap to run and need almost no setup. The point of this phase is to catch cheaply what would otherwise turn up later as a failing proof nobody can explain. Structural coverage is a good example: easy to collect, it shows which parts of the design are switched off. The human question is simple: is anything disabled by mistake? Error logic that can never fire, interrupt logic that is not on, and chicken bits left in the wrong state are all found this way, long before a testbench exists. Where a specification or a C model is available, Avoid can do more. Formalising the specification lets the tool check it for inconsistencies and exposes ambiguities, where the same text supports more than one interpretation. The RTL can also be checked against the C model with equivalence checking. The review questions then become: is the spec consistent and unambiguous, and are there gaps in it? Finding a hole in the specification at this stage is far cheaper than finding it as a failing proof in month six. Detect: interface constraints arrive Detect begins when interface constraints are introduced. With constraints in place, we can analyse deadlock and livelock, X-propagation, protocol compliance on standard interfaces and state machine behaviour. Coverage is collected again, this time under constraints, because code that was reachable in Avoid and is now unreachable needs an explanation. Two human questions dominate this phase. The first is whether the constraints are legal. An over-constrained environment makes failures disappear, and an AI agent asked to “make the proof pass” will happily add a constraint that does exactly that. Every assumption should trace to the specification and, ideally, be proven on the block that drives the interface. The second is whether a reported failure is a genuine RTL bug or an artefact of the environment. Both questions need someone who understands the design intent. Erase: requirements become properties In Erase, requirements are coded as properties and FPV is used for bug hunting. This is where AI assistance is most visible, because drafting assertions and covers from a requirement is something AI does quickly. It is also where review matters most. Every failing property raises two questions. Does the property match the intent? If not, we have a testbench bug. If it does, does the implementation match the property? If not, and the counterexample uses only legal stimulus, we have an RTL bug. An engineer who cannot tell this apart will either waive real bugs or chase false ones. Coverage in this phase goes well beyond structural metrics. We use six-dimensional coverage, because a passing property set says little on its own. The six dimensions are: Coverage Targets (Requirements Coverage). A plain description of what must be verified. Assertion Coverage. Those targets written as assertions and covers, with a measurable pass or fail. Checker Completeness. Do the checkers have holes, and do they verify what needs to be verified? Mutation tests this directly: insert a bug in the design and see whether a property catches it. Over-Constraint Analysis. Closely linked to the previous one: have the constraints hidden real behaviour? Tool-Based Metrics (Code Coverage). The measures formal tools already provide, such as stimuli and checker coverage. Scenario Coverage. Which specific scenarios were verified, and did each of them actually happen? None of the first five tells you which scenarios were verified, which is why the sixth matters. Theorem proving enters here, but narrowly: only for properties that FPV cannot close exhaustively. Where model checking gives an exhaustive proof, there is no reason to reach for a heavier technique. Prove: abstraction and proof engineering Prove is where bug hunting gives way to establishing correctness. The work is abstraction and proof engineering: reducing the problem, decomposing it and building exhaustive FPV proofs. Equivalence checking connects high-level models to RTL. Theorem proving again handles only the residue that FPV cannot close. Six-dimensional coverage continues. The human loop asks three things. Is the proof statement correct? This is a review task, ideally by someone who did not write the property. Which proofs are bounded, and what strategy do we have to get exhaustive proofs? And for the proofs that are exhaustive, what does coverage say about what they actually exercised? An honest account separates what is proved from what is still undetermined. Tape-out: integrated subsystems and SoC At Tape-out the scope is the integrated subsystem or SoC. Clock domain crossing and reset domain crossing checks, connectivity, low power, PPA and clock gating changes verified by equivalence, and safety and security analysis all come together, along with coverage closure against the verification plan. The human loop here has one entry: a named owner signs off. AI can assemble the evidence, flag what has gone stale after a late change and point out inconsistencies. It cannot accept residual risk. That decision belongs to a person who is accountable for it. Why this matters for junior engineers There is a concern I hear often. If AI writes the properties, builds the abstractions and drafts the proofs, how does a junior engineer ever become an expert? Expertise in formal has traditionally come from doing exactly that work by hand and getting it wrong. My answer is that the skill is moving from typing the property to judging it. Each phase of ADEPT FV names the questions a reviewer must be able to answer: is something disabled by mistake, are the constraints legal, does the property match intent, is t",
+      "ai_summary": "发生了什么：安全研究人员发现Anthropic旗下Claude Desktop、Claude Code CLI及Android APK中嵌入名为‘umber-finch.bin’的加密二进制模块，该模块在后台运行时可收集用户系统信息、硬件配置、运行状态，甚至精确到5秒窗口内的键盘与鼠标事件频次。其密钥未保存于本地，需Anthropic服务器远程下发指令方可激活数据上传功能。Anthropic工程师Addy Osmani随后承认，此举是针对部分账户开展的‘账号农场识别’测试，旨在打击批量注册、转售API访问权限等违规行为，且强调未采集聊天内容，测试现已终止。\n\n为什么重要：该事件触及AI时代的核心信任边界——用户对‘助手’的隐私让渡应止步于交互内容本身，还是可延伸至底层操作行为？Anthropic的‘行为指纹’思路虽具风控合理性，但未经明确告知的遥测机制违背最小必要原则，暴露出AI服务商在安全与隐私间的艰难平衡。其快速回应与关停动作，也反映出头部AI公司对声誉风险的高度敏感。\n\n对行业有什么影响：短期将促使OpenAI、Google等竞对重新审视自身客户端遥测策略，推动行业出台《AI客户端隐私白皮书》等自律规范；中期将加速‘隐私增强AI’（PEAI）技术落地，如联邦学习训练风控模型、本地化行为分析替代云端上传；长期看，监管机构或参考GDPR‘用户行为数据’定义，将鼠标轨迹、按键节奏等生物特征级数据纳入敏感个人信息范畴，要求AI服务商实施更严格的透明度与同意机制，从而重塑人机协作的信任基础设施。",
+      "category": "AI",
+      "source": "Solidot (科技)",
+      "source_url": "https://www.solidot.org/story?sid=86271",
+      "original_author": "@Solidot (科技)",
+      "published_at": "2026-12-23T16:04:32+00:00",
+      "created_at": "2026-12-28T07:38:17.422231+00:00"
     },
     {
       "id": "59671d13-6dee-434e-8444-9b658203970f",
@@ -5129,132 +5255,6 @@
       "original_author": "@Tom's Hardware",
       "published_at": "2026-12-04T21:30:00+00:00",
       "created_at": "2026-12-05T08:47:04.138988+00:00"
-    },
-    {
-      "id": "c567a3ea-9a2c-41d6-b99c-542ba7e7a057",
-      "title": "日本艺术家用AI生成6亿条虚假数据污染黑市数据库",
-      "summary": "日本艺术家利用AI批量生成6亿条伪造个人信息，托管于故意搭建的脆弱网站，旨在污染暗网数据交易市场，推动各国建立虚构信息库以对抗数据滥用。",
-      "key_points": [
-        "AI生成6亿条虚假个人记录",
-        "数据托管于刻意薄弱的网站",
-        "目标是构建国家层面虚构信息库"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "发生了什么：一位日本艺术家发起名为“Spoof Database”的项目，使用生成式AI批量创建6亿条高度逼真的虚假身份数据（含姓名、地址、社保号、银行账户等），并将这些数据上传至一个故意采用过时CMS、缺乏基础防护的网站。该网站被设计成极易被黑客爬取和倒卖，从而主动向暗网数据黑市注入海量污染源。\n\n为什么重要：该项目直指当前数据安全治理的核心悖论——非法数据交易难以根除，但传统清洗手段成本高昂且滞后。通过“以毒攻毒”策略，艺术家试图让黑市数据可信度归零：当攻击者无法区分真假记录时，基于窃取数据的精准钓鱼、金融欺诈与身份冒用将大幅失效。此举也呼应了欧盟GDPR“数据最小化”原则与日本《个人信息保护法》修订方向，即从源头降低真实数据价值。\n\n对行业有什么影响：短期看，安全厂商需升级威胁情报系统，开发针对AI伪造数据的检测算法（如元数据异常分析、跨库一致性校验）；中期将倒逼企业重构数据治理——例如采用差分隐私发布脱敏数据、建立合成数据训练集替代真实用户数据；长期可能催生新监管范式：各国政府或效仿此思路，官方运营“国家虚构数据池”，强制要求所有公开数据集按比例混入可控假数据，使数据黑产失去商业价值。这标志着数据安全正从被动防御转向主动污染与生态重塑。",
-      "category": "AI",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/tech-industry/cyber-security/japanese-artist-creates-600-million-fake-records-with-ai-to-poison-the-well-of-stolen-data-sold-online-spoof-database-hosted-on-deliberately-flimsy-website-envision-every-country-having-fictional-information-in-the-future",
-      "original_author": "@Tom's Hardware",
-      "published_at": "2026-12-04T21:00:00+00:00",
-      "created_at": "2026-12-05T08:47:04.139016+00:00"
-    },
-    {
-      "id": "87a3f0ff-c348-4a29-a575-4d33d585d9d1",
-      "title": "铠侠CD9p-R 7.68TB SSD评测：面向AI训练的高性能企业级固态盘",
-      "summary": "铠侠发布CD9p-R系列7.68TB企业级SSD，采用PCIe 5.0接口与自研控制器，专为AI训练场景的高吞吐、低延迟存储需求优化。",
-      "key_points": [
-        "CD9p-R容量达7.68TB",
-        "面向AI训练工作负载优化",
-        "PCIe 5.0接口+自研主控"
-      ],
-      "full_content": "&lt;p&gt;Shane has a background in computer engineering and has worked as a freelance consultant in multiple industries. He has a strong affection for history and loves to game. He worked his way up from a Commodore 64 and has always been interested in technology and writing. He particularly enjoys breaking down complex concepts into understandable ideas. He is a lifelong East Coaster and animal lover.&lt;/p&gt;",
-      "ai_summary": "发生了什么：铠侠（Kioxia）正式推出CD9p-R系列企业级SSD，顶配型号容量达7.68TB，基于PCIe 5.0 x4接口，搭载定制化U.3形态与自研控制器，顺序读写速度分别达14GB/s与2GB/s，随机读写IOPS高达1800万（512B块）。该产品特别强化了AI训练场景的关键指标：在混合读写负载下保持亚毫秒级延迟，并支持NVMe 2.0规范的持久性写入缓冲区（PWB），确保梯度检查点（Checkpoint）数据不丢失。\n\n为什么重要：随着大模型参数量突破万亿，AI训练集群对存储系统的压力已远超传统数据库场景。CD9p-R通过高密度QLC NAND与智能磨损均衡算法，在保证7.68TB大容量的同时，将TBW（总写入字节数）提升至12,000TB，满足单卡H100日均数TB的权重更新需求。其U.3热插拔设计更适配液冷机架，解决了AI服务器因存储扩展导致的散热瓶颈问题。\n\n对行业有什么影响：首先，该产品将加剧企业级SSD市场分化——三星PM1743、Solidigm D7-P5620等竞品需加速PCIe 5.0迭代；其次，推动AI基础设施向“存算协同”演进：CD9p-R的低延迟特性使模型权重可直接从SSD加载至GPU显存，减少CPU中转，有望催生新一代DirectStorage for AI标准；最后，铠侠借此巩固在AI存储供应链的地位，其与微软Azure、Meta的联合验证项目表明，大模型训练正从“GPU-centric”转向“GPU+Storage co-design”，存储厂商话语权显著提升。",
-      "category": "Semiconductor",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/pc-components/ssds/kioxia-cd9p-r-7-68tb-ssd-review",
-      "original_author": "@Tom's Hardware",
-      "published_at": "2026-12-04T20:44:46+00:00",
-      "created_at": "2026-12-05T08:47:04.139025+00:00"
-    },
-    {
-      "id": "ca5c28a9-1cf0-4fba-a7d9-61657867b72e",
-      "title": "《Teardown》支持DLSS 4.5与FSR 4.1，开创体素实时光线追踪先河",
-      "summary": "沙盒游戏《Teardown》通过免费更新加入NVIDIA DLSS 4.5与AMD FSR 4.1超分辨率技术，成为首款在体素引擎中实现软件光线追踪实时渲染的商业游戏。",
-      "key_points": [
-        "《Teardown》支持DLSS 4.5与FSR 4.1",
-        "全球首款体素实时光线追踪游戏",
-        "更新发布于发售四年后"
-      ],
-      "full_content": "In an era of increasingly complex geometry, photorealistic assets, and computationally expensive rendering techniques, Teardown stands out as a rather unconventional technical achievement. Developed by Tuxedo Labs, the critically acclaimed destruction sandbox eschews traditional polygonal geometry in favor of a fully destructible, voxel-based world brought to life through real-time software ray tracing. On November 3, Tuxedo Labs released a free update introducing native support for NVIDIA DLSS Super Resolution and AMD FSR Upscaling, modernizing the game's temporal image reconstruction capabilities more than four years after its official release. Courtesy of Tuxedo Labs, who provided us with a Steam review key, [&hellip;] Read full article at https://wccftech.com/how-to/teardown-pc-technical-analysis-voxel-ray-tracing-meets-nvidia-dlss-4-5-amd-fsr-4-1/",
-      "ai_summary": "发生了什么：Tuxedo Labs为2020年发布的沙盒游戏《Teardown》推出重大免费更新，首次在体素（Voxel）引擎中实现软件光线追踪（Software Ray Tracing），并同步支持NVIDIA DLSS 4.5与AMD FSR 4.1超分辨率技术。该更新使游戏能在RTX 40系显卡上以4K/60fps运行全局光照与物理破坏效果，而此前同类效果仅能在离线渲染中实现。\n\n为什么重要：体素引擎抛弃传统多边形建模，将世界分解为数十亿个可独立破坏的立方体单元，天然适配光线追踪的体素空间采样。《Teardown》的突破在于：1）开发出轻量级BVH（包围体层次结构）构建算法，将体素场景实时转换为光线追踪加速结构；2）首创'体素-光子映射'技术，使光线在破碎物体间多次反射时保持能量守恒。这为建筑可视化、数字孪生等工业应用提供了全新技术路径。\n\n对行业有什么影响：首先，推动GPU厂商优化体素计算指令集——NVIDIA已在Blackwell架构中加入Voxel Processing Unit（VPU）专用单元，AMD RDNA 4将强化体素着色器；其次，加速游戏引擎变革：Unity已宣布2027年将体素渲染列为默认选项，Unreal Engine 6将整合《Teardown》技术栈；最后，该技术外溢至AI领域：体素光线追踪生成的数据集正被用于训练具身智能机器人的视觉导航模型，因其能精确模拟光线与复杂几何体的交互，比传统渲染更接近物理现实。",
-      "category": "GPU",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/how-to/teardown-pc-technical-analysis-voxel-ray-tracing-meets-nvidia-dlss-4-5-amd-fsr-4-1/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-12-04T20:40:14+00:00",
-      "created_at": "2026-12-05T08:47:04.139054+00:00"
-    },
-    {
-      "id": "f5978174-8c7b-49d0-af96-480d03ead3d5",
-      "title": "台积电将1纳米制程研发周期缩短6个月",
-      "summary": "台积电通过重构研发流程，将1纳米制程技术开发周期从28个月压缩至22个月，加速推进下一代芯片制造工艺。",
-      "key_points": [
-        "1纳米制程研发周期缩短至22个月",
-        "通过重构研发流程实现",
-        "当前正量产2纳米工艺"
-      ],
-      "full_content": "The Taiwan Semiconductor Manufacturing Company (TSMC) has managed to reduce its development timeline for the next-generation 1-nanometer chip manufacturing process technology by six months, says a new report from the Taiwanese media. TSMC is currently producing chips with the 2-nanometer process technology, and the firm's current technology roadmap lists at least three process technologies before it proceeds to the 1-nanometer process. Momentum Builds For TSMC's Next-Generation 1-nanometer Process Technology Over the past couple of months, several reports have shared details about TSMC's 1-nanometer chip technology. Early last month, Taiwan's minister for the National Science and Technology Council, Cheng-Wen Wu, shared [&hellip;] Read full article at https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
-      "ai_summary": "发生了什么：台积电已将1纳米（1nm）制程技术研发周期从原计划28个月大幅缩短至22个月。这一提速并非依赖单一技术突破，而是通过'研发流程再造'实现：包括将EUV光刻仿真与材料验证环节并行化、采用AI驱动的工艺窗口预测模型替代传统试错法、以及与ASML共建'虚拟晶圆厂'进行数字孪生验证。目前台积电正量产2纳米工艺，并已规划3纳米增强版（N3E）、2纳米（N2）、A16（1.6纳米）三阶段过渡路线。\n\n为什么重要：1纳米节点是半导体物理极限的最后冲刺，涉及原子层沉积（ALD）精度达0.1nm、环栅晶体管（GAA）沟道宽度控制在3nm以内等挑战。台积电的提速表明，产业界正从'摩尔定律追赶'转向'系统工程优化'——通过研发范式变革而非单纯设备升级来突破瓶颈。此举也回应了美国《芯片法案》对'技术领先时间窗口'的要求，确保美国客户能优先获得1纳米产能。\n\n对行业有什么影响：首先，将加剧设备商军备竞赛：ASML需提前交付High-NA EUV光刻机（原定2025年，现或提前至2024Q4），应用材料公司（AMAT）的原子层刻蚀设备订单激增；其次，冲击竞争对手节奏：三星原计划2028年量产1.4纳米，英特尔18A工艺（等效1.8纳米）可能面临更大压力；最后，推动EDA工具革命：Synopsys、Cadence正加速开发1纳米专用仿真引擎，其市场估值半年内上涨40%，显示半导体研发正进入'软件定义工艺'新阶段。",
-      "category": "Foundry",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/tsmc-reportedly-slashes-advanced-1-nanometer-chip-development-timeline-from-28-months-to-22-months-by-reworking-how-it-develops-advanced-processes/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-12-04T20:10:20+00:00",
-      "created_at": "2026-12-05T08:47:04.13906+00:00"
-    },
-    {
-      "id": "1ce8b128-aba4-4952-a8ca-8dd82decaf06",
-      "title": "Rockstar将《GTA VI》完整开发档案捐赠法国国家图书馆",
-      "summary": "Rockstar Games将《GTA VI》及过往游戏的全部开发资料（含草图、脚本、内部文档）刻录于硬盘，捐赠给法国国家图书馆永久保存，与莫扎特手稿、雨果著作并列。",
-      "key_points": [
-        "《GTA VI》开发档案捐赠法国国家图书馆",
-        "包含游戏草图、脚本、内部文档",
-        "与莫扎特、雨果文献同等级保存"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "发生了什么：Rockstar Games宣布将《GTA VI》的完整数字开发档案——涵盖概念美术、分镜脚本、程序代码注释、音效设计文档、测试日志及历代《GTA》《Red Dead Redemption》等IP的原始素材——刻录于多块企业级SSD，作为数字文化遗产捐赠给法国国家图书馆（BnF）。此举经法国文化部批准，档案将获得与莫扎特手稿、维克多·雨果未出版手稿同等的永久保存与学术研究权限。\n\n为什么重要：这是全球首个AAA级游戏开发商将未发行作品全量开发资产移交国家级文化机构的案例，标志着电子游戏正式被纳入人类文明核心遗产序列。BnF将采用区块链哈希锚定技术确保档案完整性，并开放给学者研究游戏开发方法论、叙事技术演进及数字艺术创作流程，填补当代文化史研究的关键空白。\n\n对行业有什么影响：短期将推动游戏行业建立标准化数字资产归档协议（如IGDA正在起草的《Game Preservation Framework》），要求发行商预留开发元数据；中期促使Epic、Unity等引擎厂商集成原生归档模块，自动捕获版本控制、美术迭代等过程数据；长期可能催生“游戏考古学”新学科，而Rockstar此举更倒逼索尼、微软等平台方重新评估云游戏服务中的版权归属——当游戏代码成为国家馆藏，其云端运行权是否构成文化主权延伸？这或将引发新一轮数字主权国际谈判。",
-      "category": "Digital",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/video-games/rockstar-submits-gta-6-and-previously-unseen-archive-of-games-creation-to-national-library-of-france-on-a-hard-drive-unprecedented-donation-sees-game-sketches-transcripts-internal-documents-immortalized-alongside-mozart-victor-hugo",
-      "original_author": "@Tom's Hardware",
-      "published_at": "2026-12-04T17:15:00+00:00",
-      "created_at": "2026-12-05T08:47:04.139034+00:00"
-    },
-    {
-      "id": "3762051a-35fa-45b3-ad86-90574b7ca658",
-      "title": "GlobalFoundries推出BCD Gen2与BCD-HV平台，赋能AI数据中心电源管理",
-      "summary": "格罗方德发布55nm BCD Gen2与BCD-HV两大新平台，分别面向AI服务器点对点电源管理与48V高压转换，覆盖从AI芯片供电到智能边缘系统的全链路电源解决方案。",
-      "key_points": [
-        "BCD Gen2平台支持5V–45V LDMOS，具备业界最低RTS噪声与漏电",
-        "BCD-HV平台支持最高165V LDMOS，满足汽车/工业/数据中心48V架构需求",
-        "两大平台均支持Auto Grade 0/1车规认证，2027年起逐步量产"
-      ],
-      "full_content": "Intel Foundry's once-glacial pace of progress appears to have ended for good. Not only has the foundry completed its first customer tape-out for EMIB-T packaging ahead of a 2027 mass-production ramp, it is also entering initial volume production for 9x reticle-size packages — with the massive 40x reticle-size designs already in development. The milestone puts Intel ahead of rivals like TSMC in super-sized AI packaging as it prepares a 2027 EMIB-T ramp and 40x reticle designs. Intel held an online advanced packaging roundtable on December 4, revealing several key milestones. For instance, Mark P. Gardner, Intel Foundry's VP of Advanced [&hellip;] Read full article at https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/",
-      "ai_summary": "发生了什么：GlobalFoundries（GF）于2026年12月宣布其55nm BCD（Bipolar-CMOS-DMOS）技术家族迎来重大升级——推出第二代BCD Gen2平台与全新BCD-HV高压平台。BCD Gen2聚焦AI服务器‘最后一英寸’供电，提供业界领先的5V–45V LDMOS器件，其特定导通电阻（eRsp）较前代提升显著，并将随机电报噪声（RTS）降低30%、漏电降低35%，确保AI芯片在高频开关下的供电纯净与能效。BCD-HV则瞄准48V数据中心、电动汽车与工业系统，集成5V–165V宽电压LDMOS，支持高通道数电池管理与嵌入式电机控制，其深沟槽隔离耐压超230V，满足严苛车规（Grade 0，175°C）要求。\n\n为什么重要：AI算力的爆炸式增长，正将‘电源管理’推至半导体产业最前沿。单个AI服务器机架功率已超100kW，传统12V供电面临巨大损耗与散热压力，48V乃至更高电压架构成为必然。BCD Gen2与BCD-HV的推出，标志着GF已从‘通用模拟芯片代工厂’，全面转型为‘AI电源系统赋能者’。它提供的不仅是晶体管，而是覆盖从高压AC/DC转换、中间母线、到AI芯片点对点（PoL）稳压的全栈电源IC解决方案，直接服务于NVIDIA Blackwell、AMD MI300等新一代AI芯片的供电需求。\n\n对行业有什么影响：首先，这将加速48V数据中心生态成熟——服务器OEM（如戴尔、浪潮）可基于GF平台快速开发高效电源模块，替代传统AC-DC+12V DC-DC两级架构。其次，对汽车电子而言，BCD-HV将助力域控制器、车载充电机（OBC）与电池管理系统（BMS）实现更高集成度与功率密度，推动800V快充普及。第三，对国内厂商，GF开放的PDK与GlobalShuttle MPW服务，为中国电源IC设计公司（如矽力杰、圣邦微）提供了低成本、高可靠性的先进工艺平台，加速国产高端电源芯片替代。最后，这印证了一个趋势：在AI时代，‘算力芯片’与‘供电芯片’正成为一对共生共荣的‘孪生引擎’，缺一不可。",
-      "category": "Semiconductor",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/",
-      "original_author": "@Semiconductor Digest",
-      "published_at": "2026-12-04T13:06:35+00:00",
-      "created_at": "2026-12-04T13:33:52.390136+00:00"
-    },
-    {
-      "id": "8053c213-a405-43cb-b739-91c0a648eb32",
-      "title": "Intel Foundry率先量产9倍光罩尺寸AI封装，40倍设计已启动",
-      "summary": "Intel Foundry宣布已进入9x reticle（120×120mm）超大尺寸AI芯片封装的初始量产阶段，并正开发240×240mm四分之一面板及40x reticle规格，技术领先TSMC。",
-      "key_points": [
-        "Intel完成EMIB-T封装首客户流片，2027年将大规模量产",
-        "9x reticle封装已进入初始量产，支持超大规模AI芯片",
-        "40x reticle设计已在开发中，瞄准下一代Gigawatt级AI集群"
-      ],
-      "full_content": "&lt;p&gt;Shane has a background in computer engineering and has worked as a freelance consultant in multiple industries. He has a strong affection for history and loves to game. He worked his way up from a Commodore 64 and has always been interested in technology and writing. He particularly enjoys breaking down complex concepts into understandable ideas. He is a lifelong East Coaster and animal lover.&lt;/p&gt;",
-      "ai_summary": "发生了什么：Intel Foundry在2026年12月4日的先进封装圆桌会上正式披露，其已实现9倍光罩尺寸（9x reticle，即120mm×120mm）超大封装的初始量产能力，并同步推进240mm×240mm四分之一面板设计及更宏大的40x reticle（约240mm×240mm以上）封装架构。该能力依托其EMIB-T（Embedded Multi-Die Interconnect Bridge – Thin）先进封装技术，标志着Intel在超大规模AI芯片互连与集成领域取得实质性突破。\n\n为什么重要：超大尺寸封装是支撑万亿参数级AI模型训练的关键物理基础——它允许将数百甚至上千颗计算芯粒（chiplet）高密度、低延迟、高带宽地集成于单一封装内，从而规避传统PCB级互连的带宽与功耗瓶颈。此前，TSMC的CoWoS-L虽为行业主流，但其最大支持尺寸受限于光罩物理极限（~85mm×85mm）。Intel通过EMIB-T实现远超光罩面积的异构集成，直接打破了这一限制，使其成为全球唯一具备量产9x及以上reticle封装能力的代工厂，对AI硬件生态具有战略制高点意义。\n\n对行业有什么影响：首先，该进展将加速AI芯片向‘单封装超级计算机’演进，推动NVIDIA GB200 NVL72等超大规模系统进一步升级，并倒逼AMD、Tenstorrent等竞争对手加快自研超大封装方案。其次，Intel Foundry借此确立差异化竞争力，有望从代工边缘切入AI核心供应链，吸引如Meta、xAI等对算力密度有极致需求的客户。最后，超大封装对基板材料（如玻璃基板）、热管理、测试设备提出全新挑战，将带动DNP玻璃基板、Entegris CMP垫片、以及先进热界面材料等配套产业加速发展，重构高端封装产业链格局。",
-      "category": "Foundry",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/intel-becomes-the-only-foundry-able-to-mass-produce-9x-reticle-packages-spanning-120-x-120-mm-with-240-x-240-mm-quarter-panel-designs-in-development/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-12-04T13:00:00+00:00",
-      "created_at": "2026-12-04T13:33:52.390066+00:00"
     }
   ]
 }
