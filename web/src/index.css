@@ -1,0 +1,417 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* ==========================================================================
+   TechPulse — Design Tokens (yu-apple light-first × impeccable Read mode)
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --bg-canvas: #ffffff;
+  --bg-mist: #f5f5f7;
+  --bg-header: rgba(255, 255, 255, 0.88);
+
+  /* Ink */
+  --text-ink: #1d1d1f;
+  --text-body: #3a3a3c;
+  --text-secondary: #515154;
+  --text-muted: #6e6e73;
+
+  /* Lines */
+  --line: #e5e5ea;
+  --line-strong: #d2d2d7;
+
+  /* Accent — single blue */
+  --accent: #0071e3;
+  --accent-hover: #0077ed;
+  --accent-soft: rgba(0, 113, 227, 0.08);
+  --accent-text: #005bb5;
+  --accent-btn-fg: #ffffff;
+
+  /* Skeleton */
+  --skeleton-bg: rgba(0, 0, 0, 0.08);
+
+  /* Elevation */
+  --shadow-drawer: -16px 0 48px rgba(0, 0, 0, 0.08);
+  --backdrop: rgba(29, 29, 31, 0.28);
+
+  /* Category semantic dots (restrained, text stays neutral) */
+  --cat-ai: #0071e3;
+  --cat-gpu: #0d9488;
+  --cat-cpu: #c2410c;
+  --cat-foundry: #8c5a3c;
+  --cat-semiconductor: #047857;
+  --cat-digital: #6e6e73;
+
+  /* Motion */
+  --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 180ms;
+  --dur-base: 240ms;
+  --dur-slow: 280ms;
+
+  /* Layout */
+  --header-height: 56px;
+  --shell-max: 1120px;
+  --read-measure: 40em;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #050506;
+  --bg-mist: #141416;
+  --bg-header: rgba(5, 5, 6, 0.86);
+
+  --text-ink: #f5f5f7;
+  --text-body: #d1d1d6;
+  --text-secondary: #a1a1a6;
+  --text-muted: #86868b;
+
+  --line: #232326;
+  --line-strong: #3a3a3d;
+
+  --accent: #2997ff;
+  --accent-hover: #47a8ff;
+  --accent-soft: rgba(41, 151, 255, 0.14);
+  --accent-text: #5eb0ff;
+  --accent-btn-fg: #050506;
+
+  --skeleton-bg: rgba(255, 255, 255, 0.11);
+
+  --shadow-drawer: -20px 0 56px rgba(0, 0, 0, 0.55);
+  --backdrop: rgba(0, 0, 0, 0.58);
+
+  --cat-ai: #2997ff;
+  --cat-gpu: #2dd4bf;
+  --cat-cpu: #fb923c;
+  --cat-foundry: #d69f7e;
+  --cat-semiconductor: #34d399;
+  --cat-digital: #a1a1a6;
+
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-canvas: var(--bg-canvas);
+  --color-mist: var(--bg-mist);
+  --color-ink: var(--text-ink);
+  --color-body: var(--text-body);
+  --color-secondary: var(--text-secondary);
+  --color-muted: var(--text-muted);
+  --color-line: var(--line);
+  --color-line-strong: var(--line-strong);
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+  --color-accent-text: var(--accent-text);
+  --color-accent-btn-fg: var(--accent-btn-fg);
+
+  --font-sans: "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei",
+    "Helvetica Neue", Arial, sans-serif;
+
+  --ease-apple: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ==========================================================================
+   Base typography & browser chrome
+   ========================================================================== */
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg-canvas);
+    color: var(--text-body);
+    font-family: "PingFang SC", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei",
+      "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    transition: background-color var(--dur-base) var(--ease-apple),
+      color var(--dur-base) var(--ease-apple);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    margin: 0;
+    color: var(--text-ink);
+    font-weight: 600;
+    text-wrap: balance;
+  }
+
+  p {
+    margin: 0;
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+    text-underline-offset: 3px;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+    opacity: 0.45;
+  }
+
+  ul,
+  ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  ::selection {
+    background: var(--accent-soft);
+    color: var(--text-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Thin, unobtrusive scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--line-strong) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background-color: var(--line-strong);
+    border-radius: 999px;
+    border: 2px solid transparent;
+    background-clip: content-box;
+  }
+
+  *::-webkit-scrollbar-thumb:hover {
+    background-color: var(--text-muted);
+    background-clip: content-box;
+  }
+}
+
+/* ==========================================================================
+   Utilities
+   ========================================================================== */
+
+@layer components {
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .shell {
+    width: 100%;
+    max-width: var(--shell-max);
+    margin-inline: auto;
+    padding-inline: 24px;
+  }
+
+  @media (min-width: 1024px) {
+    .shell {
+      padding-inline: 32px;
+    }
+  }
+
+  .read-measure {
+    max-width: var(--read-measure);
+  }
+
+  /* Category semantic dot */
+  .cat-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 999px;
+    flex: none;
+    display: inline-block;
+  }
+
+  .cat-dot[data-cat="AI"] {
+    background-color: var(--cat-ai);
+  }
+  .cat-dot[data-cat="GPU"] {
+    background-color: var(--cat-gpu);
+  }
+  .cat-dot[data-cat="CPU"] {
+    background-color: var(--cat-cpu);
+  }
+  .cat-dot[data-cat="Foundry"] {
+    background-color: var(--cat-foundry);
+  }
+  .cat-dot[data-cat="Semiconductor"] {
+    background-color: var(--cat-semiconductor);
+  }
+  .cat-dot[data-cat="Digital"] {
+    background-color: var(--cat-digital);
+  }
+
+  /* Sticky header surface */
+  .app-header {
+    background-color: var(--bg-header);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--line);
+  }
+
+  /* Drawer */
+  .drawer-panel {
+    animation: tp-drawer-in var(--dur-slow) var(--ease-apple) both;
+  }
+
+  .drawer-backdrop {
+    animation: tp-backdrop-in var(--dur-base) var(--ease-apple) both;
+  }
+
+  /* Fade-in */
+  .fade-in {
+    animation: tp-fade-in var(--dur-base) var(--ease-apple) both;
+  }
+
+  /* Skeleton shimmer */
+  .skeleton {
+    background-color: var(--skeleton-bg);
+    border-radius: 6px;
+    animation: tp-shimmer 1.6s var(--ease-apple) infinite;
+  }
+
+  /* Skip link — visually hidden until focused */
+  .skip-link {
+    position: fixed;
+    top: -100%;
+    left: 16px;
+    z-index: 50;
+    padding: 8px 20px;
+    border-radius: 999px;
+    background-color: var(--accent);
+    color: var(--accent-btn-fg);
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    transition: top var(--dur-fast) var(--ease-apple);
+  }
+
+  .skip-link:focus {
+    top: 12px;
+  }
+
+  /* Feed row keyboard focus ring */
+  .feed-row-focused {
+    box-shadow: inset 0 0 0 2px var(--accent);
+    border-radius: 12px;
+  }
+}
+
+/* ==========================================================================
+   Motion — only 3 meaningful animations
+   ========================================================================== */
+
+@keyframes tp-drawer-in {
+  from {
+    transform: translate3d(24px, 0, 0);
+    opacity: 0;
+  }
+  to {
+    transform: translate3d(0, 0, 0);
+    opacity: 1;
+  }
+}
+
+@keyframes tp-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes tp-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes tp-shimmer {
+  0% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.55;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .drawer-panel,
+  .drawer-backdrop,
+  .fade-in {
+    animation: none !important;
+    opacity: 1;
+    transform: none;
+  }
+
+  .skeleton {
+    animation: none !important;
+    opacity: 0.85;
+  }
+}
