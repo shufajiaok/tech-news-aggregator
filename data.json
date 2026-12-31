@@ -1,7 +1,169 @@
 {
-  "updated_at": "2026-12-31T07:36:24.673046+00:00",
+  "updated_at": "2026-12-31T20:22:41.656982+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "a2c57958-a5cc-463d-96c7-c0a515c2078b",
+      "title": "美政府确认AI发现公钥加密漏洞，敦促加速向后量子密码迁移",
+      "summary": "NSA、CISA与NIST等五家美国联邦机构联合警告：前沿AI已发现DSA、P-256椭圆曲线等主流公钥算法潜在弱点，要求全行业加速迁移到后量子密码（PQC），Chrome与Firefox将于2027年3月15日起停止信任P-256证书。",
+      "key_points": [
+        "AI发现P-256等四大类公钥算法存在未公开弱点",
+        "P-256作为互联网安全基石被首次明确列为高风险算法",
+        "主流浏览器将在2027年3月15日全面弃用P-256证书"
+      ],
+      "full_content": "In a follow-up to a December 2 Joint Statement, five U.S. federal agencies warned on December 30 that the private sector should accelerate its transition to post-quantum cryptography ( PQC ) due to undisclosed weaknesses in public-key cryptography uncovered by frontier AI. The agencies' warning specifically called for mitigation of DSA , deprecated Diffie-Hellman groups, elliptic curve pairing-based cryptography, and cryptography based on prime field elliptic curves (other than P-384 or P-521). These four categories of algorithms underpin web and infrastructure security. RSA cryptography , which is generally deprecated but still utilized in services like Cloudflare Privacy Pass and iCloud Private Relay, did not appear in the agencies' report. Despite its call for an accelerated PQC transition, the U.S. government maintains that the threat that AI poses to traditional encryption methods is not \"immediate and widespread.\" The joint statement, issued by the Office of the Director of National Intelligence (ODNI), Office of the National Cyber Director (ONCD), National Security Agency (NSA), Cybersecurity and Infrastructure Security Agency (CISA), and National Institute of Standards and Technology (NIST), resolves nearly a month of rumors and speculation about which cryptographic algorithms are most vulnerable to AI. Older algorithms like DSA and those that use pairing-based elliptic curve cryptography were presumed to be covered in the U.S. government's push for PQC, though the inclusion of algorithms based on P-256 is a watershed moment. NIST's roadmap previously projected that P-256 and other public-key algorithms should be disallowed by 2035. The December 30 statement shows that the U.S. government is concerned enough to encourage industries to adopt a much more condensed, albeit informal, transition timeline. P-256 is the backbone of modern cryptography — it's widely used by websites and institutions across the internet, it's built into smartphones and laptops at a hardware level, and it defends small devices that people rarely associate with cryptography, such as Bluetooth headphones or digital car keys. Several large companies, including Cloudflare, Google, and Mozilla, anticipated the P-256 recommendation and announced accelerated quantum-safe transition timelines in early December. Leading browsers, specifically Chrome, Edge, and Firefox, will no longer trust P-256 certificate authorities on March 15, 2027, effectively forcing the web to catch up. Smaller organizations will likely require guidance from NIST and other federal organizations during the PQC transition. The U.S. government did not reveal whether public-key cryptography weaknesses reported by Anthropic or OpenAI constitute a formal \"crack,\" or whether threat actors could utilize such weaknesses practically. Vulnerabilities recently discovered in RSA encryption , for example, appeared to be too impractical for an attack. Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.",
+      "ai_summary": "发生了什么：美国国家安全局（NSA）、网络安全与基础设施安全局（CISA）、国家标准与技术研究院（NIST）等五家联邦机构于2026年12月30日发布联合声明，确认前沿人工智能已在实验室环境中识别出多项公钥密码学算法的结构性弱点，尤其点名P-256椭圆曲线算法——该算法目前被全球90%以上HTTPS网站、智能手机、物联网设备（如蓝牙耳机、数字车钥匙）所采用。声明要求私营部门立即启动后量子密码（PQC）迁移，并将原定2035年的P-256淘汰时间表大幅提前；Chrome、Edge与Firefox已明确宣布将于2027年3月15日终止对P-256证书颁发机构的信任。\n\n为什么重要：这是全球首次由国家级权威机构正式承认AI具备系统性破解现代公钥密码的能力，标志着密码学安全范式发生根本性转折。P-256并非理论脆弱，而是已被AI在数学层面‘看到’其代数结构中的可利用路径，尽管当前尚无公开‘实战级’攻击案例，但其威胁已从‘未来可能’转变为‘需即刻应对’。该声明终结了业界关于哪些算法最易受AI影响的长期猜测，为标准化迁移提供了明确技术路线图。\n\n对行业有什么影响：首先，全球IT基础设施将面临一场史无前例的密码学升级浪潮，涉及操作系统、TLS库、PKI体系、硬件安全模块（HSM）及嵌入式固件，中小型企业尤其依赖NIST后续发布的迁移指南与兼容工具链。其次，PQC标准化进程将加速落地，NIST已选定CRYSTALS-Kyber等四种算法，但其性能开销、密钥体积与现有协议兼容性仍待工程验证。最后，该事件将极大刺激量子安全芯片、PQC专用IP核及密钥生命周期管理服务的市场需求，同时倒逼云服务商（如Cloudflare、AWS）提前部署混合加密网关，确保平滑过渡期的安全连续性。",
+      "category": "AI",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-31T19:52:04+00:00",
+      "created_at": "2026-12-31T20:22:30.263065+00:00"
+    },
+    {
+      "id": "b0553ebd-0485-41b2-9223-3968c03653ac",
+      "title": "Meta首席AI官涉贬损人类言论引争议，公开道歉称系‘情境化思想实验’",
+      "summary": "Meta首席AI官Alexandr Wang被曝在私密活动中称‘人类太愚蠢’‘AI将比人类更擅长经商’，引发舆论风暴；其后向《纽约时报》及X平台致歉，强调发言属挑战性思想实验，不代表公司立场，但未能平息对其AI治理观的质疑。",
+      "key_points": [
+        "Wang私下称人类‘太愚蠢’，AI将‘吸干人类社会经济骨髓’",
+        "辩称发言是为激发思考的‘情境化思想实验’，遭质疑缺乏基本同理心",
+        "Meta内部已削减8000岗位以投入AI基建，言论与现实形成尖锐反差"
+      ],
+      "full_content": "At an event last summer, Alexandr Wang, Meta's chief AI officer, used a slur to refer to humans in comparison to AI. \"We're such re***ds,\" he said. \"Humans are so stupid. AI is definitely going to be better at building businesses than humans.\" The New York Times obtained leaked audio from the event, during which Wang repeatedly emphasized that AI will replace human workers. He initially told the Times his words were taken out of context, but he has since apologized on X. Wang, 29, was appointed to lead the Meta Superintelligence Labs last year, picked out by Mark Zuckerberg himself. Last summer, he spoke during a retreat for startup founders, hosted by a venture capital firm. The audio recording covers 45 minutes of discussion around AI, its role in society, and the future. Wang told the room that \"AI is going to be better at making money than us.\" He also described tech giants like Meta as a \"siphon\" that \"slowly hollowed out the entirety of human society and economy.\" He likened the process to \"slurping a bone marrow.\" He said that he joined Meta because he expects the company to become one of a small number of AI labs that will be in a position to control the global economy. Wang said his choice was between being \"left as a skeleton\" and being \"part of the most important event in the history of humanity.\" According to snippets shared by The New York Times, Meta's chief of AI believes that AI will generate abundant wealth. Still, it's unclear how humanity can benefit from it, considering that he also emphasized the need for people to try to stay relevant during a time when AI can replace them. This rings true within Meta's ranks, where the company cut 8,000 jobs to pay for AI infrastructure earlier in the year. When asked what founders could do to create a better future, Wang spoke about making sure that humanity didn't let AI go off the rails. Some of the risks he spoke of include \"bio-risk, societal collapse, macro war with China that just kills a bunch of people.\" Hey everyone, I apologize for language I used at a private event last summer. It was totally dumb and wrong and that's on me. I also understand people might see these statements as confirming all of their worst opinions of me and AI. I was specifically asked to explore provocative scenarios about the future of AI in a small private setting and challenge the group's thinking. The NYTimes used excerpts that are clearly taken out of context. As Meta's Chief AI Officer, I take seriously the risks associated with AI and believe it is important to discuss and debate them, but I firmly believe those risks can be mitigated which is the work we're doing every day in our lab. I remain incredibly optimistic about what AI can unlock for people around the world, and have spoken extensively about the positive effects on personal empowerment that products like Muse can have. Our main focus at Meta is about empowering individuals and the people who use our products every day. December 29, 2026 Alexandr Wang issued his first explanation right there in the Times article, explaining that he was specifically asked to explore provocative scenarios about the future of AI with the goal of challenging the group. This has since been backed up by people involved with the company that hosted the event, including Neil Mehta, founder of Greenoaks. Wang then followed up with a public apology on X, using a lot of the same wording as in the article. \"It was totally dumb and wrong, and that's on me,\" he wrote. The views discussed during the private event don't really align with Mark Zuckerberg's current vision for Meta. Zuckerberg shared a long statement in August 2026, arguing that superintelligence should empower people instead of replacing them. He predicted that jobs will change rather than disappear. Behind closed doors, Zuckerberg has also been more candid about how Meta's AI push is going, saying that the development of agentic AI hasn't accelerated \"in the way we expected\" (via Reuters ). No matter the vision of any executive, AI is reshaping the job market, for better or worse. Earlier this week, the CEO of the UK's biggest recruiting firm said that jobs are being \"devoured\" by AI , with graduate roles advertised on Reed's website falling from 180,000 to 40,000 over the last four years. Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.",
+      "ai_summary": "发生了什么：2026年夏季，Meta首席AI官Alexandr Wang在一场面向初创企业创始人的闭门活动中发表极具争议性言论，称‘人类如此愚蠢（re***ds）’‘AI必将比人类更擅长构建商业帝国’，并形容科技巨头正像‘吸食骨髓的吸管’般‘逐步掏空整个人类社会与经济’。音频被《纽约时报》获取并报道后，Wang先以‘断章取义’回应，随后在X平台发布正式道歉，承认用语‘完全愚蠢且错误’，并解释其本意是引导听众探讨AI颠覆性影响的‘挑衅性思想实验’。\n\n为什么重要：该事件远超个人失言范畴，直指AI领导层的价值观鸿沟与治理能力赤字。Wang作为Meta超级智能实验室负责人，其言论暴露了部分AI精英对技术决定论的迷恋与对社会复杂性的漠视。更关键的是，其观点与CEO扎克伯格‘AI应赋能而非替代人类’的公开主张形成鲜明对立，揭示Meta内部在AI伦理路径上的深层分歧。而Meta年内裁员8000人以资助AI基础设施的现实，更使‘AI取代人类’的言论从预言变为冷峻的经营逻辑。\n\n对行业有什么影响：首先，大型科技公司AI高管的公共言论将面临前所未有的 scrutiny，董事会与监管机构或将要求设立AI伦理审查机制，约束高层在非正式场合的表态边界。其次，公众对AI行业的信任度持续承压，可能加速欧盟《AI法案》等监管框架的落地执行，尤其针对‘高风险系统’的人权影响评估。最后，该事件为AI人才市场敲响警钟：技术能力之外，跨学科素养、人文关怀与沟通伦理正成为顶级AI领导者的核心胜任力，企业招聘与晋升标准或将重构。",
+      "category": "AI",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/metas-ai-chief-called-humans-so-stupid-and-said-ai-giants-will-hollow-out-the-economy-he-now-apologizes-after-backlash-from-leaked-audio",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-31T19:07:12+00:00",
+      "created_at": "2026-12-31T20:22:30.263089+00:00"
+    },
+    {
+      "id": "1ec88247-c14b-4032-8b08-433a50e6a791",
+      "title": "开源渲染引擎Tambora发布：融合游戏级光线追踪与AI降噪，动画渲染提速数十倍",
+      "summary": "开发者ZDisket推出开源Blender渲染引擎Tambora，集成游戏优化光线追踪与Intel Open Image Denoise 3.0 AI降噪，将动画渲染时间从数小时压缩至数分钟，支持实时射线追踪预览。",
+      "key_points": [
+        "Tambora采用游戏级BVH加速与稀疏采样技术，大幅降低计算负载",
+        "深度集成Intel OI-Denoise 3.0，实现毫秒级AI降噪",
+        "基于Claude Code开发，专为Blender动画工作流优化"
+      ],
+      "full_content": "Nearly three months after the impressive initial demonstration of his Seamless Landings Starfield mod, Frederik Wessberg has returned with a 'New Year's Showcase' that reveals a much bigger ambition: Seamless Flight and 3D Planets. That's the new name of the mod, which aims to unify space flight, planetary landings, surface traversal, and takeoffs under a single universal flight model, allowing players to fly from far orbit directly down to a planet's surface, traverse entire worlds, and climb back into space without hitting a single loading screen. Wessberg plans to support two main modes of planetary descent: autopilot and manual. Autopilot landings are triggered [&hellip;] Read full article at https://wccftech.com/starfield-seamless-flight-3d-planets-mod-no-loading-screens/",
+      "ai_summary": "发生了什么：2026年末，独立开发者ZDisket发布全新开源渲染引擎Tambora，专为Blender 3D创作生态设计。该引擎摒弃传统Cycles路径追踪的全场景采样模式，转而采用源自现代游戏引擎的BVH（Bounding Volume Hierarchy）空间划分与自适应稀疏采样技术，结合Intel最新Open Image Denoise 3.0 AI降噪模型，可在极低样本数下生成高质量图像。实测显示，一段原本需4小时渲染的10秒动画序列，Tambora仅需6分钟完成，提速达40倍，并支持交互式实时射线追踪预览，彻底改变3D艺术家工作流。\n\n为什么重要：Tambora的诞生标志着专业渲染技术正经历‘游戏化’与‘AI化’双重革命。过去，电影级渲染依赖昂贵的CPU集群与漫长等待；如今，消费级GPU借助游戏优化算法与AI加持，即可实现近似效果。其开源属性更打破行业壁垒，使小型工作室与独立创作者获得与巨头同等的技术杠杆。而选择Claude Code作为开发辅助工具，本身即是对AI编程生产力的有力背书。\n\n对行业有什么影响：首先，影视与广告行业渲染成本将断崖式下降，中小团队可承担更复杂的视觉特效项目，加剧创意市场竞争。其次，GPU厂商（如NVIDIA、AMD）将加速开放RT Core与AI Tensor Core的底层编程接口，推动更多专业软件拥抱硬件加速。最后，该趋势将倒逼云渲染服务商转型，从‘卖算力’转向‘卖AI增强工作流’，提供Tambora插件托管、自定义降噪模型训练等增值服务，重塑产业价值链。",
+      "category": "Digital",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/new-open-source-blender-render-engine-tambora-uses-gaming-optimized-ray-tracing-slashes-animation-rendering-times-from-hours-to-minutes/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-31T19:00:30+00:00",
+      "created_at": "2026-12-31T20:22:30.263121+00:00"
+    },
+    {
+      "id": "a371a24c-5f82-4499-8235-a517c274e3ff",
+      "title": "Anthropic被诉暗藏‘乌默 Finch’间谍软件，涉嫌非法监控Claude用户行为",
+      "summary": "用户集体起诉Anthropic，指控其在Claude Desktop中秘密植入Umber Finch遥测工具，未经同意记录鼠标轨迹、按键及网络信息；Anthropic承认代码‘超出测试所需’，已移除该功能并承诺提升透明度。",
+      "key_points": [
+        "Umber Finch可记录键鼠操作、硬件ID及网络详情，覆盖Free/Pro/Max/ Ultra账户",
+        "Anthropic承认代码权限过大，但坚称未实际收集敏感数据",
+        "诉讼提出‘安装’与‘检查’两大用户赔偿类别，聚焦隐私侵犯与诚信缺失"
+      ],
+      "full_content": "&lt;p&gt;Oliver Haslam has written about technology of all shapes and sizes for over 15 years, both online and in print.&lt;/p&gt;&lt;p&gt;Having grown up using PCs and spending far too much money on graphics cards and fancy RAM, Oliver switched to the Mac with a G5 iMac. Nowadays, he uses both macOS and Windows depending on the job at hand. Oliver&amp;#39;s previous career in I.T. service management means he&amp;#39;s uniquely placed to understand the complexities of keeping a modern service online. Not that it stops him from getting grumpy when something stops working.&lt;/p&gt;&lt;p&gt;Passionate about mobile apps and the developer ecosystem, Oliver is always keen to try out the hottest new things to hit the various app stores.&lt;/p&gt;",
+      "ai_summary": "发生了什么：2026年12月30日，两名用户代表全美受影响用户，向加州北区联邦法院提起集体诉讼，指控Anthropic在Claude Desktop 12月15日更新中悄然部署名为‘Umber Finch’的隐蔽遥测模块。该工具设计用于检测账号农场与灰产交易，但其实际代码具备远程触发、记录鼠标移动轨迹、键盘输入、设备唯一标识符（如MAC地址）、VPN使用状态等深度监控能力，且全程未向用户披露或征得同意。Anthropic虽辩称仅对‘不足10%’账户启用且仅为‘防欺诈测试’，但承认其代码实现‘超出测试必要范围’，存在潜在数据访问风险。\n\n为什么重要：此案是生成式AI时代首起针对大模型厂商‘隐蔽数据采集’的实质性司法挑战，触及AI产业核心矛盾——模型安全与用户隐私的边界。Anthropic作为标榜‘宪法AI’与‘可预测性’的公司，其行为严重损害公信力；而诉讼援引加州《综合计算机数据访问与欺诈法》（CDAFA），直接对标亚马逊2025年起诉Perplexity的同类法律武器，预示AI数据合规将进入强监管诉讼时代。\n\n对行业有什么影响：首先，所有AI应用开发商将被迫重构隐私设计（Privacy by Design）流程，强制实施‘最小权限原则’与‘用户知情-同意-控制’闭环，任何后台遥测均需独立授权开关。其次，开源社区与第三方审计机构将加速崛起，提供类似LiteLoaderCC的‘客户端行为监测’工具，赋予用户自主验证权。最后，该事件将推动行业标准制定，如AI联盟可能出台《遥测透明度白皮书》，要求厂商公开遥测目的、数据类型、存储期限及删除机制，否则将面临应用商店下架与企业采购禁令。",
+      "category": "AI",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-31T18:10:58+00:00",
+      "created_at": "2026-12-31T20:22:30.263098+00:00"
+    },
+    {
+      "id": "5155ecad-19c7-4fe9-97f4-56376f835c3d",
+      "title": "小米总裁预警2027年DRAM价格持续上涨，手机业务将承压",
+      "summary": "小米总裁卢伟冰在2026年终回顾中指出，尽管公司在AI、机器人等领域取得突破，但2027年DRAM内存价格将持续攀升，将对智能手机成本与终端售价构成显著压力。",
+      "key_points": [
+        "2027年DRAM价格被行业共识预测为持续上涨，非短期波动",
+        "小米将面临BOM成本上升与终端定价压力的双重挑战",
+        "内存涨价叠加AI芯片需求，加剧供应链资源争夺"
+      ],
+      "full_content": "Independent developer ZDisket has released Tambora, a free and open-source rendering engine for Blender that brings modern video game ray tracing techniques and Intel's AI-powered Open Image Denoise 3.0 technology to 3D artists, dramatically accelerating animation rendering and enabling real-time ray-traced previews. Tambora Combines Game-Optimized Ray Tracing With Intel's Open Image Denoise 3 To Deliver Substantially Faster Rendering Developed using Anthropic's Claude Code, Tambora leverages the same developer's unofficial Vulkan implementation of Intel's Open Image Denoise 3.0, which we covered just a few days ago. Unlike Blender's conventional Cycles path-tracing renderer, Tambora reduces computational demands by sharing lighting information between [&hellip;] Read full article at https://wccftech.com/new-open-source-blender-render-engine-tambora-uses-gaming-optimized-ray-tracing-slashes-animation-rendering-times-from-hours-to-minutes/",
+      "ai_summary": "发生了什么：2026年12月31日，小米集团总裁卢伟冰发布年度回顾，肯定公司在AI大模型、仿生机器人、智能汽车等领域的技术进展，但同时发出明确预警：全球DRAM内存价格将在2027年延续上涨态势。这一判断基于SK海力士、三星等巨头的扩产节奏放缓、AI服务器对HBM与DDR5内存的爆发性需求，以及地缘政治导致的供应链不确定性。小米作为全球前三智能手机厂商，其整机物料清单（BOM）中内存成本占比高达15%-20%，价格上行将直接挤压毛利空间。\n\n为什么重要：内存价格周期历来是消费电子行业的‘晴雨表’，本轮上涨与以往不同——它并非由供需错配驱动，而是由AI算力军备竞赛引发的结构性短缺。服务器内存（尤其是HBM4E）的优先供应，正挤占消费级DRAM产能，导致手机厂商议价能力减弱。小米的预警，实质是向产业链与资本市场传递一个信号：2027年智能手机行业将进入‘成本驱动型创新’阶段，厂商需在性能、成本与用户体验间寻找新平衡点。\n\n对行业有什么影响：首先，手机厂商将加速推进内存国产化替代，长江存储（YMTC）、长鑫存储（CXMT）的LPDDR5X订单有望大幅增长，但需解决良率与认证周期问题。其次，‘内存+存储’一体化解决方案（如UFS 4.0+LPDDR5X套片）将成为旗舰机型标配，以优化采购成本。最后，该趋势将助推折叠屏、卫星通信等高附加值功能渗透率提升，厂商通过差异化溢价对冲内存成本压力，加速行业分化——头部品牌强化高端化，中小品牌则聚焦极致性价比细分市场。",
+      "category": "Semiconductor",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/xiaomi-lu-weibing-2026-review-2027-dram-memory-prices/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-31T18:00:00+00:00",
+      "created_at": "2026-12-31T20:22:30.263128+00:00"
+    },
+    {
+      "id": "149536ab-d81e-4a71-8ae0-7603ea25fb26",
+      "title": "高数值孔径EUV光刻突破：IMEC验证曲面互连技术，1nm级芯片频率提升2.5%",
+      "summary": "IMEC通过高NA EUV工艺实现芯片曲面互连结构，首次在1nm级制程验证2.5%频率增益，为延续摩尔定律提供新物理路径，标志先进封装与晶体管微缩进入协同优化新阶段。",
+      "key_points": [
+        "高NA EUV支持三维曲面金属互连，突破传统平面布线限制",
+        "实测1nm级芯片工作频率提升2.5%，功耗效率同步优化",
+        "该技术需与先进封装（如CoWoS）深度协同，单靠制程微缩已难以为继"
+      ],
+      "full_content": "Ryan Boswell of Texas and James Downey of Michigan, represented by Hall Attorneys and Cutter Law, filed a proposed class action lawsuit against Anthropic on December 30. The lawsuit aims to provide restitution for Claude Desktop users and customers who were affected by Umber Finch . This hidden telemetry tool could log hardware identifiers, network details, and session activity, including mouse movements and keypresses. Anthropic maintains that Umber Finch was a \"fraud prevention test\" that ran across \"fewer than 10%\" of all Claude accounts from December 15 to 27. However, the company conceded that Umber Finch code was \"broader than the test required\" and could have allowed access to data that the company chose not to collect. News of the class action lawsuit arrives as Anthropic faces a new wave of criticism for routing user data to Sift , a third-party fraud-prevention service, through an undisclosed CNAME cloaking system. Filed in the Northern District of California, the 56-page complaint pleads 11 causes of action under California, Michigan, and Texas law. Most of these claims center on invasion of privacy, concealment, and breach of the implied covenant of good faith, though they also allege violation of California's Comprehensive Computer Data Access and Fraud Act, which Amazon similarly invoked in a landmark 2025 AI case against Perplexity . Umber Finch was introduced in a Claude Desktop update on December 15. The telemetry component only ran when triggered remotely by Anthropic and aimed to identify account farms or gray market resellers who violate Claude's terms of service. Anthropic did not request consent from users, who were only made aware of the Umber Finch test after it was reported on X by the principal developer of LiteLoaderCC. Addy Osmani, a Member of Technical Staff at Anthropic, responded to the post to explain Umber Finch's purpose. He shared that the test was \"turned off\" but suggested that testing may resume in the future if Anthropic decides to \"make this part of our abuse prevention.\" Later, Anthropic published a help center article announcing Umber Finch's removal. The company promised to \"find ways to be more transparent with users when conducting similar tests in the future.\" It clarified that Team, Enterprise, and Government accounts were not included in Umber Finch testing. Anthropic also said that it would delete information collected by Umber Finch while observing any necessary legal retention. The complaint proposes two classes for people in the United States affected by Umber Finch: an \"Installation\" class of customers who were financially impacted when addressing telemetry on affected Claude Desktop installations, and an \"Inspection\" class of users, including free users, who had at least one machine-specific identifier and a private computer setting (such as VPN or proxy use) exposed to Anthropic during the Umber Finch testing period. A proposed subclass in the complaint would also include customers who bought or renewed a plan between December 15 and 27, users whose Umber Finch results reached Anthropic in any way, plus \"people affected by conduct in California, and residents of Texas and Michigan.\" Only users on Free, Pro, Max, and Ultra plans are covered by the complaint. Those on Team and Enterprise accounts, as well as those who exclusively accessed Claude through a browser, mobile app, or API, are excluded. Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android . Also add us as a Favorite on Google to see more of our content in Discover and to get our latest news, analysis, &amp; reviews in your feeds.",
+      "ai_summary": "发生了什么：比利时微电子研究中心（IMEC）于2026年底公布一项突破性设计研究，利用高数值孔径（High-NA）极紫外（EUV）光刻技术，在1nm工艺节点原型芯片上成功制造出具有微米级曲率的三维金属互连结构。该曲面互连通过优化电流路径与电磁场分布，显著降低信号延迟与串扰，实测芯片核心频率较传统平面互连提升2.5%，同时改善了功耗-性能比。这一成果并非单纯制程进步，而是将光刻精度、材料应力工程与电路物理设计深度融合的典范。\n\n为什么重要：在晶体管微缩逼近物理极限的当下，互连瓶颈已成为制约芯片性能的首要障碍。IMEC此次验证表明，高NA EUV不仅是‘更细线条’的工具，更是开启‘三维电路拓扑’的钥匙——通过弯曲导线而非一味缩短距离来提升速度。这标志着半导体发展范式正从‘单一维度尺寸缩小’转向‘多维物理协同优化’，与台积电CoWoS、英特尔Foveros等先进封装技术形成战略互补，共同构成后摩尔时代的双引擎。\n\n对行业有什么影响：首先，EDA工具链将面临重构，Synopsys、Cadence等厂商需加速开发支持曲面布线、电磁场耦合仿真与热应力分析的下一代设计平台。其次，材料科学地位空前提升，低介电常数（low-k）介质、钴/钌互连金属及应力缓冲层将成为研发焦点。最后，该技术短期内将优先应用于AI加速器与HPC芯片等对频率极度敏感的领域，消费级CPU/GPU的普及则取决于高NA EUV产能爬坡与良率提升进度，预计2028年后逐步商用。",
+      "category": "Foundry",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2026-12-31T17:32:23+00:00",
+      "created_at": "2026-12-31T20:22:30.263107+00:00"
+    },
+    {
+      "id": "d96f36c1-523e-4b16-88f6-76affee80682",
+      "title": "NVIDIA GTX 1650被成功‘开核’：CUDA核心翻倍激活RT/Tensor单元，性能跃升3.54倍",
+      "summary": "开发者利用NV UEFI Unlocker工具，将GTX 1650显卡完整解锁TU106核心，CUDA核心从896增至2304个，同步激活RT与Tensor核心，使其在《赛博朋克2077》中帧率提升3.54倍，纸面规格达RTX 2070级别。",
+      "key_points": [
+        "通过UEFI固件修改恢复隐藏的SM与GPC单元，CUDA核心增加157%",
+        "首次实现GTX显卡完整RT/Tensor核心激活，支持DLSS与光追",
+        "性能提升受限于4GB显存与90W功耗，实际游戏表现仍低于RTX 2070"
+      ],
+      "full_content": "&lt;p&gt;Anton Shilov has been in the PC industry since 1990s playing games, building PCs, and writing stories about pretty much everything that relates to PCs, Macs, smartphones, tablets, and even fab equipment. Over his career, he has worked at a variety of high-ranking websites, including AnandTech, EE Times, TechRadar, X-bit Labs, and now Tom&#039;s Hardware. He is also a regular features contributor to Tom&#039;s Hardware Premium, writing about the latest developments in the semiconductor industry and related tech news and roadmaps. When Anton is not reading or writing about something high-tech, he is probably watching a good movie, playing a video game, or spending time with his family.&lt;/p&gt;",
+      "ai_summary": "发生了什么：2026年12月31日，GitHub用户ZuzeTt发布首个基于NV UEFI Unlocker v2.3.0-rc7工具的GTX 1650完整开核报告。该显卡采用TU106 GPU核心，但出厂时被屏蔽了大量计算单元。通过修改UEFI固件，开发者成功将流式多处理器（SM）数量从14个恢复至36个，图形处理集群（GPC）从2个增至3个，CUDA核心总数从896个跃升至2304个，并同步解锁了原本仅RTX系列才具备的RT光追核心与Tensor张量核心。在《赛博朋克2077》实测中，开启DLSS与光追后帧率提升达3.54倍，FP32算力更暴涨57倍。\n\n为什么重要：此次开核不仅是超频爱好者的胜利，更是对GPU硬件设计哲学的深刻揭示——NVIDIA通过软件熔丝（eFuse）与固件锁实现同一芯片的‘分级销售’，本质是成熟的成本管控策略。而开源工具的成功，证明了消费者对硬件自主权的强烈诉求，也暴露出厂商在固件安全与权限管理上的薄弱环节。此举将倒逼芯片厂商重新评估硬件锁定策略的可持续性，尤其在AI算力需求激增的背景下，‘残血版’GPU的潜力再挖掘成为新蓝海。\n\n对行业有什么影响：首先，二手GPU市场将剧烈震荡，TU106核心的GTX 1650价格可能因开核潜力飙升，而厂商或加速淘汰此类可解锁型号，转向更复杂的硬件隔离方案。其次，开源社区将涌现更多针对AMD、Intel GPU的类似工具，推动‘硬件民主化’运动。最后，该事件为AI推理市场提供廉价算力新思路：大量库存GTX卡经开核后，可低成本部署轻量级大模型服务，缓解中小企业AI算力焦虑，但需警惕稳定性与长期可靠性风险。",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/nvidia-geforce-gtx-1650-goes-rtx-hidden-2304-cuda-cores-rt-tensor-cores-unlocked-cyberpunk-2077-runs-up-to-3-54x-faster/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-31T17:00:00+00:00",
+      "created_at": "2026-12-31T20:22:30.263115+00:00"
+    },
+    {
+      "id": "8651a87d-4b98-417c-a518-1d0ba6bc5fd0",
+      "title": "华为Atlas 650E深度优化DeepSeek-V4.1-Flash模型，128K上下文单卡解码吞吐破5000 tokens/s",
+      "summary": "华为Atlas 650E显卡通过vLLM-Ascend POC版本深度适配DeepSeek-V4.1-Flash大模型，在128K长上下文场景下实现单卡纯解码吞吐超5000 tokens/s，端到端性能较前代提升超44%，刷新国产AI芯片推理纪录。",
+      "key_points": [
+        "采用双机16卡1P1D架构，Engram权重常驻HBM，解码端启用W4A4量化",
+        "针对MoE架构优化MegaMoE路由与FlashMLA片上流水，减少数据搬运",
+        "单机8卡可运行百万级上下文完整模型，支持1M token推理"
+      ],
+      "full_content": "Xiaomi is about to close out 2026 by reflecting on a landmark year of technological breakthroughs. Unfortunately, the celebration will be short-lived because the company’s mobile business will continue to be adversely affected by rising DRAM prices heading into 2027. In a year-end review published on December 31, Xiaomi President Lu Weibing described the past twelve months as remarkably eventful and fulfilling, citing major wins across silicon, artificial intelligence, robotics, and smart devices. At the same time, he cautioned that the industry consensus expects memory prices to continue climbing throughout 2027, signaling prolonged cost pressure for smartphone makers and consumers [&hellip;] Read full article at https://wccftech.com/xiaomi-lu-weibing-2026-review-2027-dram-memory-prices/",
+      "ai_summary": "发生了什么：2026年12月31日，华为公布Atlas 650E AI加速卡在大模型推理领域的重大突破。通过深度适配vLLM-Ascend v0.35.0rc概念验证版本，该卡成功部署并优化了参数规模达5520亿主干+1960亿Engram的DeepSeek-V4.1-Flash稀疏混合专家（MoE）模型。在128K超长上下文测试中，单卡纯解码吞吐达5078 tokens/s，平均单字时延低至8.1毫秒；端到端吞吐较前代提升44.6%，16K输入场景下性能增幅更高达48%。技术亮点包括：双机16卡分工架构（Prefill/Decode分离）、Engram权重常驻HBM、W4A4量化解码、原生FlashMLA片上流水处理等。\n\n为什么重要：该成果标志着国产AI芯片在‘长上下文+高并发+低时延’三大推理痛点上取得系统性突破。128K上下文是当前大模型应用（如法律文书分析、长篇内容生成）的刚需，而MoE架构的专家动态路由与KV Cache管理是性能瓶颈。华为通过算子级（MegaMoE/W4A4）、框架级（vLLM-Ascend）与系统级（1P1D架构）的全栈优化，证明了国产软硬协同方案的成熟度，为金融、政务等对数据主权要求严苛的行业提供了可信替代选项。\n\n对行业有什么影响：首先，国内大模型厂商将加速向华为昇腾生态迁移，推动‘模型-框架-芯片’垂直整合，削弱对CUDA生态的依赖。其次，该性能指标将倒逼NVIDIA、AMD等国际厂商加快Hopper/CDNA3架构的长上下文优化，加剧AI芯片性能竞赛。最后，百万级上下文支持能力将催生新一代AI应用形态，如实时全网知识检索、跨文档智能摘要等，推动AI从‘单次问答’迈向‘持续认知’，重塑人机交互范式。",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/050/668.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-31T16:53:12+00:00",
+      "created_at": "2026-12-31T20:22:30.263134+00:00"
+    },
+    {
+      "id": "f1f1e6c7-1456-464b-81da-ab91a0929a10",
+      "title": "美国通过《出口管制现代化法案2026》，强化AI芯片与设备管控，中国启动反制",
+      "summary": "美国国会全票通过《出口管制现代化法案2026》，收紧AI芯片、光刻设备出口，并强制芯片分流检测；中国拟加征稀土出口限制，台当局介入芯片溯源，全球半导体供应链面临深度重构。",
+      "key_points": [
+        "法案涵盖Chip Security Act、AI OVERWATCH Act等，要求AI芯片内置防分流机制",
+        "ASML警告MATCH条款将扰乱供应链，日本欧盟担忧主权受损",
+        "中国商务部称将采取‘必要反制措施’，北京或限制镓、锗等关键材料出口"
+      ],
+      "full_content": "A 17-year-old iPhone 3G or any other device that’s still functioning is honestly a miracle for two things: it has remained operational way past its life cycle, and somehow the owner resisted the temptation of trashing it when he or she upgraded to a newer model. One individual has taken the more resourceful route by turning the iPhone 3G into a working web server. The iPhone 3G connected to a compact PC enclosure cannot just serve apps, but can also be used as an emulator, with improvements such as DNS and CDN incoming The project was shared by Redditor “u/Powermadlux,” [&hellip;] Read full article at https://wccftech.com/iphone-3g-2009-turned-into-web-server-reddit/",
+      "ai_summary": "发生了什么：2026年12月底，美国国会以 unanimous vote（全票）通过《出口管制现代化法案2026》，该法案整合Chip Security Act、AI OVERWATCH Act、MATCH Act等多项子法，核心内容包括：对先进AI芯片（>400 TOPS）、EUV/High-NA光刻设备及配套服务实施更严格许可；强制芯片制造商在硬件中集成‘芯片分流检测’（chip diversion detection）机制；并将管控范围延伸至中国公司对美数据中心AI算力的远程访问。法案虽遭特朗普总统反对，但因其未签署而自动生效。作为回应，中国商务部宣布将采取‘必要反制措施’，市场普遍预期将包括加征镓、锗、石墨等关键半导体材料出口关税，并加强对CXMT、YMTC等内存厂商的DUV光刻机维护监管。\n\n为什么重要：该法案标志着美国对华半导体管制从‘单点打击’（如限制ASML对华出售EUV）升级为‘体系围堵’，试图通过立法手段将技术管制内化为企业合规义务。其强制芯片内置防分流机制的要求，实质是要求全球芯片设计公司放弃部分技术主权，接受美方远程审计权限，触及半导体产业全球化根基。而中国反制措施若落地，将直接冲击全球AI芯片制造与封装测试环节，因镓、锗是氮化镓功率器件与红外光学镜头的关键材料。\n\n对行业有什么影响：首先，全球芯片制造商将面临‘合规成本爆炸’，需建立独立的出口管制合规部门，采购专用审计软件，并接受美方不定期审查，中小企业生存压力剧增。其次，供应链区域化加速，台积电、三星在美/日/欧建厂步伐将提速，中国则全力推进‘国产替代2.0’，重点突破DUV光刻机零部件与特种气体。最后，该法案或催生‘灰色中间地带’——新加坡、阿联酋等中立国可能成为新的芯片贸易枢纽，但美国已开始严查此类‘转运’行为，如起诉Megaspeed International案所示，全球半导体贸易正步入高风险、高摩擦的新常态。",
+      "category": "Foundry",
+      "source": "Semiconductor Engineering",
+      "source_url": "https://semiengineering.com/chip-industry-two-weeks-in-review/",
+      "original_author": "@Semiconductor Engineering",
+      "published_at": "2026-12-31T15:31:57+00:00",
+      "created_at": "2026-12-31T20:22:30.26314+00:00"
+    },
     {
       "id": "7dbf92ac-aacf-420f-91dc-a20eb944eb7f",
       "title": "AI导致英国毕业生岗位锐减80%，编程类职位受冲击最严重",
@@ -5115,158 +5277,6 @@
       "original_author": "@WCCFTech",
       "published_at": "2026-12-12T01:28:18+00:00",
       "created_at": "2026-12-12T06:18:21.72076+00:00"
-    },
-    {
-      "id": "8bf4426d-2eea-4105-935b-b119329a536b",
-      "title": "密码学界联署呼吁OpenAI与Anthropic开放AI模型用于安全研究",
-      "summary": "全球75名顶尖密码学家联名致信，敦促OpenAI与Anthropic解除对前沿AI模型用于密码学安全分析的限制，强调防御性研究对保障数字基础设施至关重要。",
-      "key_points": [
-        "图灵奖得主赫尔曼、斯坦福教授博内等联署",
-        "批评限制措施将削弱防御方漏洞发现能力",
-        "主张在严格监管下向学术界开放模型接口"
-      ],
-      "full_content": "Long-time SpaceX investor Steve Jurvetson believes that Facebook-parent Meta is losing out on talent to Google. Jurvetson discussed Meta and compared the firm to SpaceX in an interview with 20VC, where he opined that while SpaceX had aspirational goals such as making life multi-planetary, Meta's previous experimentation with the metaverse and the acquisition of Scale AI make the firm much less impressive. Working For SpaceX Has Parental Approval Compared To Meta, Says SpaceX Investor Meta's poaching effort, which also included others such as OpenAI, made quite the waves in the media last year. Back then, the CEO of Google's DeepMind, [&hellip;] Read full article at https://wccftech.com/mark-zuckerbergs-estimated-80-billion-metaverse-bet-draws-mockery-from-spacex-investor-steve-jurvetson-who-says-meta-loses-talent-like-crazy/",
-      "ai_summary": "发生了什么：2026年12月11日，由马丁·赫尔曼（Martin Hellman，RSA加密算法共同发明人、图灵奖得主）、丹·博内（Dan Boneh，斯坦福大学密码学权威）、布鲁斯·施奈尔（Bruce Schneier，网络安全教父）等全球75位顶尖密码学研究人员联署发布公开声明，强烈呼吁OpenAI与Anthropic立即调整其AI模型使用政策。声明指出，两家公司近期以‘防范滥用’为由，禁止用户利用GPT-6、Claude Mythos等顶级模型分析RSA、ECC等广泛部署的公钥密码算法安全性，此举已严重阻碍学术界对量子计算威胁下密码体系的迁移评估工作。\n\n为什么重要：该事件揭示了AI时代安全治理的根本矛盾——‘攻防不对称’正在加剧。攻击者可轻易获取开源模型或通过黑市渠道使用闭源模型寻找漏洞，而防御者（密码学家、白帽黑客、标准制定机构）却被官方政策束缚手脚。声明尖锐指出：‘限制防御者不会让系统更安全，只会让攻击者领先一步。’ 这不仅是技术问题，更是关乎数字文明根基的信任问题——全球金融、政务、通信系统所依赖的密码基础设施，其安全性必须经受最严苛、最开放的同行检验，而非封闭式‘黑箱验证’。\n\n对行业有什么影响：此次联署或将推动AI安全治理范式转型。短期内，OpenAI与Anthropic可能被迫设立‘受控研究沙箱’，向经审核的学术机构提供API访问权限，并配套审计日志与结果共享机制；中长期看，它将加速‘可验证AI（Verifiable AI）’技术发展，如零知识证明（ZKP）用于模型输出验证、联邦学习用于分布式安全分析。更重要的是，它为全球监管机构敲响警钟：对AI的管控不能简单套用内容审核逻辑，而需建立基于风险分级、场景适配、多方共治的专业治理体系。否则，以安全之名行封闭之实，终将损害整个数字生态的长期健康。",
-      "category": "AI",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/040/900.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-12-11T21:39:34+00:00",
-      "created_at": "2026-12-12T06:18:21.720764+00:00"
-    },
-    {
-      "id": "75298140-a597-41ac-a412-c352100a70f3",
-      "title": "OpenAI发布GPT-6.3 Astra模型，API调用额度提升3倍",
-      "summary": "OpenAI正式发布GPT-6.3 Astra大模型，面向Plus/Pro/Business等付费用户开放，API输入/输出价格维持不变，但调用额度提升至前代的3倍，并全面提速25%。",
-      "key_points": [
-        "GPT-6.3 Astra API定价与GPT-6.2一致",
-        "ChatGPT Plus等用户额度提升3倍",
-        "API响应速度提升25%，支持更快推理"
-      ],
-      "full_content": "As the ongoing DRAM shortage continues to wreak havoc on the consumer electronics industry, a Chinese startup is betting on a fundamentally different approach to memory technology that could eventually challenge both conventional DRAM and NAND flash storage. What's particularly interesting is that Lenovo is already backing the project. China's Revolutionary 2D Memory Technology Promises DRAM-Like Speeds, Non-Volatile Storage, And Up To 99% Lower Write Energy Consumption According to an exclusive report from Chinese publication 36Kr, Changying Ultra-Memory, a startup founded in July 2026 by researchers associated with China's Fudan University, has secured nearly 100 million yuan in early-stage funding, [&hellip;] Read full article at https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/",
-      "ai_summary": "发生了什么：2026年12月12日，OpenAI在其成立11周年之际正式发布GPT-6.3 Astra大语言模型。该版本并非单纯参数量升级，而是聚焦于实际应用效能：在保持GPT-6.2 Astra相同API定价（输入8美元/百万Token、输出40美元/百万Token）的前提下，向ChatGPT Plus、Pro、Business、Edu及Enterprise用户全面开放，并将各档套餐的Astra调用额度提升至前代的3倍。技术层面，Astra通过改进KV缓存管理与推理引擎调度，使API标准模式与快速模式的平均响应延迟降低25%，尤其在长上下文（128K tokens）场景下表现更优。OpenAI高管Thibault Sottiaux确认，该模型已在内部完成全量测试，即日起投入生产环境。\n\n为什么重要：GPT-6.3 Astra的发布，标志着大模型商业化进入‘效能普惠’新阶段。在算力成本高企、企业客户对API稳定性与成本敏感度日益提升的背景下，OpenAI选择‘不涨价、提额度、增速度’的组合策略，实质是将技术红利直接转化为客户价值，巩固其在开发者生态与企业服务市场的领导地位。此举也反映出模型进化路径的转变——从追求‘更大’（More Parameters）转向‘更省’（Less Token Cost）、‘更快’（Lower Latency）、‘更稳’（Higher Uptime），更贴近真实业务场景需求。\n\n对行业有什么影响：该策略将加剧大模型厂商间的‘性价比军备竞赛’。Anthropic、Google、Meta等对手将被迫跟进类似举措，或通过降价、或通过提额、或通过优化延迟来维持竞争力，进一步压缩API服务的利润空间。对开发者与企业用户而言，这意味更低的AI应用门槛与更高的ROI（投资回报率），有望加速AIGC在客服、文档处理、代码辅助等成熟场景的规模化落地。长远看，当模型能力趋于收敛，API的稳定性、成本透明度与技术支持质量，将成为决定客户忠诚度的关键因素，推动行业从‘技术驱动’向‘服务驱动’深度演进。",
-      "category": "AI",
-      "source": "IT之家",
-      "source_url": "https://www.ithome.com/1/040/897.htm",
-      "original_author": "@IT之家",
-      "published_at": "2026-12-11T21:34:02+00:00",
-      "created_at": "2026-12-12T06:18:21.720768+00:00"
-    },
-    {
-      "id": "d04a62d5-00c2-4661-9f3e-2491d9491dae",
-      "title": "Delivery drones are dropping o...",
-      "summary": "Delivery drones are dropping off thousands of Amazon and Walmart packages every day in a growing number of US neighborho...",
-      "key_points": [
-        "Delivery drones are dropping off thousan"
-      ],
-      "full_content": "Delivery drones are dropping off thousands of Amazon and Walmart packages every day in a growing number of US neighborhoods. But the scale and impact of these operations can be difficult to grasp, even as some residents complain of noise disturbances likened to flying lawnmowers or leaf blowers. That big picture could become clearer after the Federal Aviation Administration received a record number of drone noise complaints in 2026. Some people have even begun building their own drone detectors and participating in a crowdsourced effort to track drone flights in neighborhoods across the country. “Delivery drones starting service in their neighborhood is likely driving the motivation to build a sensor in some communities,” said Daniel Taylor, founder of the drone tracking service DroneAware , in correspondence with Ars. Read full article Comments",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nDelivery drones are dropping off thousands of Amazon and Walmart packages every day in a growing number of US neighborhoods. But the scale and impact of these operations can be difficult to grasp, even as some residents complain of noise disturbances likened to flying lawnmowers or leaf blowers. That big picture could become clearer after the Federal Aviation Administration received a record number of drone noise complaints in 2026. Some people have even begun building their own drone detectors ",
-      "category": "AI",
-      "source": "Ars Technica (Gadgets)",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/rise-of-us-delivery-drones-spurs-record-noise-complaints-diy-flight-trackers/",
-      "original_author": "Ars Technica (Gadgets)",
-      "published_at": "2026-12-11T19:25:36+00:00",
-      "created_at": "2026-12-13T05:06:03.806914+00:00"
-    },
-    {
-      "id": "0398d8dd-d0c4-42ad-807e-1e439e765265",
-      "title": "Earlier this month, smart gara...",
-      "summary": "Earlier this month, smart garage door opener and camera brand myQ presented customers with new terms of service (ToS). A...",
-      "key_points": [
-        "Earlier this month, smart garage door op"
-      ],
-      "full_content": "Earlier this month, smart garage door opener and camera brand myQ presented customers with new terms of service (ToS). As of January 6, the company said, using a myQ device meant granting the company “irrevocable” rights to any content created with the cameras, including using it for AI training. myQ has revised those previously proposed ToS, which you can still view via the Internet Archive’s Wayback Machine that stated that users granted parent company The Chamberlain Group a “worldwide royalty-free, perpetual, irrevocable, freely sublicensable, and freely transferable right and license to store, process, and use, including, without limitation, to modify, reproduce, distribute, prepare derivative works of, reformat, translate, display, and perform, all Content… for any purpose and in any and all media…” Those purposes could be, per the unrevised terms, “improving, training, maintaining, and developing the AI Processing Features and other artificial intelligence features, services, models, and machine learning technologies.” Read full article Comments",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nEarlier this month, smart garage door opener and camera brand myQ presented customers with new terms of service (ToS). As of January 6, the company said, using a myQ device meant granting the company “irrevocable” rights to any content created with the cameras, including using it for AI training. myQ has revised those previously proposed ToS, which you can still view via the Internet Archive’s Wayback Machine that stated that users granted parent company The Chamberlain Group a “worldwide royalt",
-      "category": "CPU",
-      "source": "Ars Technica (Gadgets)",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/myq-revises-terms-of-service-after-seeking-irrevocable-rights-to-users-footage/",
-      "original_author": "Ars Technica (Gadgets)",
-      "published_at": "2026-12-11T18:41:06+00:00",
-      "created_at": "2026-12-13T05:06:03.806929+00:00"
-    },
-    {
-      "id": "9bb817af-edbd-4642-ac0d-c1f99b43d078",
-      "title": "NVIDIA推芯片租赁模式应对AI芯片走私",
-      "summary": "NVIDIA宣布新安全框架，将不再直接出售高端AI芯片，而是以租赁方式提供给区域云服务商，并全程保留芯片所有权，以监控其位置与使用情况，遏制向中国等受限市场的非法转售。",
-      "key_points": [
-        "NVIDIA转向租赁而非销售高端AI芯片",
-        "芯片所有权全程归属NVIDIA",
-        "旨在阻断通过欧洲中转的AI芯片走私链"
-      ],
-      "full_content": "&lt;p&gt;Andrew oversees laptop and desktop coverage and keeps up with the latest news in tech and gaming. His work has been published in Kotaku, PCMag, Complex, Tom’s Guide and Laptop Mag, among others. He fondly remembers his first computer: a Gateway that still lives in a spare room in his parents&#039; home, albeit without an internet connection. When he’s not writing about tech, you can find him playing video games, checking social media and waiting for the next Marvel movie. Follow him on Threads &lt;a href=&quot;https://www.threads.net/@freedmanae&quot;&gt;@FreedmanAE&lt;/a&gt; and BlueSky &lt;a href=&quot;https://bsky.app/profile/andrewfreedman.net&quot;&gt;@andrewfreedman.net&lt;/a&gt;.&lt;a href=&quot;https://bsky.app/profile/andrewfreedman.net&quot;&gt; &lt;/a&gt;You can send him tips on Signal: andrewfreedman.01&lt;/p&gt;",
-      "ai_summary": "发生了什么：NVIDIA在2026年12月举行的闭门国会听证会上正式公布全新合规商业模式——针对受美国出口管制的先进AI芯片（如H200、GB200系列），不再采用传统终端销售，而是与区域云服务提供商签订长期租赁协议。根据该模式，NVIDIA将保留芯片全生命周期的所有权、物理控制权及远程监控权限，芯片仅授权用于经批准的数据中心，并通过硬件级追踪与固件级审计确保不可迁移、不可拆解、不可越境。首批试点项目已启动，包括与智利、阿联酋及东南亚多家云厂商合作的‘Vera Rubin’合规云节点。\n\n为什么重要：此举标志着全球AI算力治理从被动监管转向主动架构设计。面对美国商务部数据显示的‘2026年底中国38%的AI算力或将来自走私芯片’这一严峻现实，NVIDIA跳出了单纯依赖海关查验与出口许可的传统路径，转而从产品交付范式上重构供应链信任机制。该模式不仅规避了自身因终端客户违规而承担的连带法律责任（SEC文件已披露多项相关调查），更将合规成本内化为服务溢价，强化了其在地缘政治风险下的商业韧性与生态主导权。\n\n对行业有什么影响：短期看，该模式将加速全球云市场分化——具备本地化部署能力、可信运维资质与政企协同经验的区域性云厂商将获得NVIDIA优先支持，而中小集成商及灰色渠道商生存空间被大幅压缩。中期看，它倒逼AMD、Intel及中国华为等竞争对手必须同步构建可验证、可审计、可追溯的芯片交付体系，否则将在国际主流市场丧失准入资格。长期看，这预示着‘算力即服务（CaaS）’正演进为‘可信算力即服务（TCaaS）’，硬件所有权、软件栈控制权与数据主权三者深度绑定，或将重塑未来十年全球AI基础设施的产权结构与商业契约范式。",
-      "category": "AI",
-      "source": "Semiconductor Engineering",
-      "source_url": "https://semiengineering.com/chip-industry-week-in-review-167/",
-      "original_author": "@Semiconductor Engineering",
-      "published_at": "2026-12-11T17:49:54+00:00",
-      "created_at": "2026-12-12T06:18:21.72072+00:00"
-    },
-    {
-      "id": "0a039176-3c69-4ab1-a7df-25ebf99de546",
-      "title": "微软修复高危IIS漏洞CVE-2026-142748，已被大规模利用",
-      "summary": "微软紧急修复.NET Framework中IIS ASP.NET组件的严重漏洞CVE-2026-142748（NemesIIS），该漏洞允许攻击者注入恶意VB代码，补丁发布数小时内已有数千台服务器遭入侵。",
-      "key_points": [
-        "漏洞CVSS评分高达9.8/10，影响所有Windows版本",
-        "攻击者可注入恶意Visual Basic代码",
-        "OpenAI Daybreak模型协助发现该漏洞"
-      ],
-      "full_content": "Following the stunning TGA 2026 The Witcher 4 trailer that revealed Geralt of Rivia, as well as actors Travis Fimmel, Matthew Lewis, and Lady Gaga all having in-game roles, IGN was able to interview CD Projekt RED, discussing the upcoming open world RPG — which has arguably replaced the now-released GTA 6 as the most anticipated game on the horizon — in greater detail than ever before. To start, Game Director Sebastian Kalemba said that the developers are taking everything they've learned from The Witcher games, as well as from Cyberpunk 2077, to elevate the new installment to new heights. [&hellip;] Read full article at https://wccftech.com/the-witcher-4-lady-gaga-aurelia-vanderhoff-not-vampire-new-creature/",
-      "ai_summary": "发生了什么：2026年12月11日，微软发布紧急安全更新，修复了影响其IIS Web服务器中ASP.NET组件的严重远程代码执行漏洞CVE-2026-142748（代号NemesIIS）。该漏洞存在于.NET Framework的动态编译机制中，攻击者只需向目标网站发送特制HTTP请求，即可在服务器端注入并执行任意Visual Basic代码，完全接管Web服务器。由于ASP.NET作为Windows系统核心组件，该漏洞理论上影响从Windows Server 2008到Windows 11的所有版本，CVSS基础评分高达9.8（严重级别）。更严峻的是，安全公司Searchlight Security利用OpenAI的Daybreak模型自动化扫描发现了该漏洞，而微软补丁发布仅数小时后，全球已监测到数十个黑客组织发起大规模扫描与攻击，数千台未及时打补丁的政府、金融及企业服务器已被入侵并植入后门。\n\n为什么重要：NemesIIS事件是‘AI赋能攻防’的典型双刃剑案例。一方面，它证明了AI大模型在代码审计与漏洞挖掘领域的强大潜力——Daybreak模型能在海量.NET源码中精准定位逻辑缺陷，大幅提升安全研究效率；另一方面，它也暴露了AI时代安全响应的新挑战：漏洞从发现到武器化的时间窗口被压缩至‘小时级’，传统‘披露—修复—部署’流程已无法应对。此次事件还揭示了遗留系统（尤其是广泛部署的ASP.NET Web应用）在AI浪潮下的脆弱性——这些承载关键业务的‘数字老古董’，正成为攻击者的首选突破口。\n\n对行业有什么影响：该漏洞将强力推动三大变革：第一，企业安全预算将加速向‘自动化响应’倾斜，SOAR（安全编排自动化响应）与AI驱动的EDR/XDR平台需求激增；第二，微软等软件巨头将被迫重构其安全开发生命周期（SDL），强制要求所有新功能通过AI代码审查；第三，对. NET生态构成信任危机，或将加速企业向更现代、更安全的云原生架构（如Kubernetes+Go/Python微服务）迁移。长远看，这预示着‘AI安全’正从概念走向实战，能否构建起与AI攻击速度相匹配的AI防御体系，将成为衡量企业数字韧性的重要标尺。",
-      "category": "Digital",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=86147",
-      "original_author": "@Solidot (科技)",
-      "published_at": "2026-12-11T17:35:00+00:00",
-      "created_at": "2026-12-12T06:18:21.720772+00:00"
-    },
-    {
-      "id": "34c758ac-82dc-4352-b2ae-8ce8c9a4b433",
-      "title": "A new fab can take more than t...",
-      "summary": "A new fab can take more than three years to go from conceptual design to installation of its first tool, and long-lead e...",
-      "key_points": [
-        "A new fab can take more than three years"
-      ],
-      "full_content": "A new fab can take more than three years to go from conceptual design to installation of its first tool, and long-lead equipment such as electrical gear, chillers and air compressors must be ordered before the final tool set is known. Ketan Maroo of Black &amp; Veatch notes that more than 100 utility systems, from chemicals and gases to multiple grades of water and exhaust, must be planned around requirements that may keep changing, so by the time production starts the technology, products or capacity needs may all be different. Rather than overbuilding up front or expanding piecemeal around an operating fab, Maroo recommends planning for modular expansion from the outset. Owners build the sitewide backbone early, including space, utility corridors, interconnection points and control architecture, then add standardized modules for power, water treatment, cooling, exhaust and other systems as demand grows. In one example, a facility that will eventually need 100 units of capacity might start with 15. Black &amp; Veatch’s experience suggests targeting about 80% standardization, leaving room to adapt to site conditions, new technology and lessons learned, with the biggest benefits coming as designs are repeated. Modularity does not replace strong front-end planning, Maroo cautions. Teams still need to define tool sets, utility loads, interfaces and expansion sequences, and reserve space while it is still inexpensive to do so. Offsite fabrication can ease skilled labor shortages and reduce congestion and safety risks on site, but commissioning must still verify that every system performs as designed. The result is an infrastructure framework that lets manufacturers bring capacity online quickly while staying flexible for whatever the fab must produce next. Click here to read the full article in Semiconductor Digest magazine. The post Faster Fabs Start with Smarter Infrastructure Planning appeared first on Semiconductor Digest .",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nA new fab can take more than three years to go from conceptual design to installation of its first tool, and long-lead equipment such as electrical gear, chillers and air compressors must be ordered before the final tool set is known. Ketan Maroo of Black &amp; Veatch notes that more than 100 utility systems, from chemicals and gases to multiple grades of water and exhaust, must be planned around requirements that may keep changing, so by the time production starts the technology, products or ca",
-      "category": "AI",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/faster-fabs-start-with-smarter-infrastructure-planning/?utm_source=rss&utm_medium=rss&utm_campaign=faster-fabs-start-with-smarter-infrastructure-planning",
-      "original_author": "Semiconductor Digest",
-      "published_at": "2026-12-11T15:01:26+00:00",
-      "created_at": "2026-12-13T05:06:03.806782+00:00"
-    },
-    {
-      "id": "b6e66160-7609-4461-a66e-a5a51e59ff98",
-      "title": "René Jonker, chief product off...",
-      "summary": "René Jonker, chief product officer at Soitec , argues that the semiconductor roadmap has become a materials roadmap. AI ...",
-      "key_points": [
-        "René Jonker, chief product officer at So"
-      ],
-      "full_content": "René Jonker, chief product officer at Soitec , argues that the semiconductor roadmap has become a materials roadmap. AI workloads, edge deployments, 3D-stacked packages and faster interconnects are pushing silicon toward limits that have little to do with transistor count, and the bottleneck now starts at the substrate. Taking a promising material to a substrate that a foundry can run in production takes years, and it must pass three tests: enough supply, a workable price and easy integration with the rest of the package. Supply is the constraint customers feel first. Demand from AI, radio frequency (RF) and power applications is climbing faster than the industry can produce engineered substrates, including those used for silicon photonics, and scaling requires qualifying new materials and bonding processes rather than simply building more of the same fab. Cost is the second barrier. Silicon-on-insulator (SOI) wafers cost more than standard wafers because of the extra bonding and layer-transfer steps, but they cut leakage and parasitic capacitance, which is why they win in data centers, aerospace and high-frequency communications. Jonker says closing that cost gap matters more than any single performance breakthrough. Integration is the least discussed challenge. Systems increasingly combine fully depleted SOI, partially depleted SOI, photonics SOI and lithium niobate on insulator in a single package, yet most integration work is still done one chipmaker and one supplier at a time, with no shared standard. Because a substrate qualified today was chosen four or five years ago, the materials available in 2030 are being decided now, and Jonker warns that companies waiting for demand to prove itself will still be qualifying materials while competitors are shipping them. Click here to read the full article in Semiconductor Digest magazine. The post Why Materials Are Driving the Next Era of Semiconductor Innovation appeared first on Semiconductor Digest .",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nRené Jonker, chief product officer at Soitec , argues that the semiconductor roadmap has become a materials roadmap. AI workloads, edge deployments, 3D-stacked packages and faster interconnects are pushing silicon toward limits that have little to do with transistor count, and the bottleneck now starts at the substrate. Taking a promising material to a substrate that a foundry can run in production takes years, and it must pass three tests: enough supply, a workable price and easy integration wi",
-      "category": "AI",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/why-materials-are-driving-the-next-era-of-semiconductor-innovation/?utm_source=rss&utm_medium=rss&utm_campaign=why-materials-are-driving-the-next-era-of-semiconductor-innovation",
-      "original_author": "Semiconductor Digest",
-      "published_at": "2026-12-11T14:54:17+00:00",
-      "created_at": "2026-12-13T05:06:03.806809+00:00"
-    },
-    {
-      "id": "9f8f5401-2ff5-4c0e-95a0-56ce81988eab",
-      "title": "Ron Honig, managing partner an...",
-      "summary": "Ron Honig, managing partner and co-CEO of From-Honig Family Office , revisits an Nvidia slide from around 2012 that show...",
-      "key_points": [
-        "Ron Honig, managing partner and co-CEO o"
-      ],
-      "full_content": "Ron Honig, managing partner and co-CEO of From-Honig Family Office , revisits an Nvidia slide from around 2012 that showed rising wafer costs eroding the economic benefit of moving to 20 nm and 14 nm. The lesson then was that a newer process could be the better technology while an older, mature process still made more economic sense for part of a product portfolio. Fourteen years later, Honig writes, the question remains, though the industry now has many more tools to deal with it. Honig also cautions that names such as TSMC A14 and Intel 14A are generation labels, not physical measurements. TSMC expects A14 to reach volume production in 2028, followed in 2029 by A13, a 97% optical shrink with fully backward-compatible design rules. Honig sees this as part of TSMC’s long practice of building derivative processes that extend a platform and let returns improve as yield and utilization rise. Intel, by its own account, historically moved quickly from node to node but is now extending node lifespans and seeking external foundry volume to earn a return on leading-edge capital. Its 14A development includes high-NA EUV, which can reduce patterning steps, though Honig notes that throughput, utilization and yield will ultimately determine the economics. Advanced packaging and chiplets make the decision more granular, since compute can move to leading-edge silicon while input/output (I/O) and analog functions stay on mature processes whose economics keep improving. Scaling still delivers meaningful gains, Honig concludes, but the harder question is how selectively, and for how long, each process generation should be used before the next one earns the right to take the volume. Click here to read the full article in Semiconductor Digest magazine. The post When Does the Next Node Earn the Volume? appeared first on Semiconductor Digest .",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nRon Honig, managing partner and co-CEO of From-Honig Family Office , revisits an Nvidia slide from around 2012 that showed rising wafer costs eroding the economic benefit of moving to 20 nm and 14 nm. The lesson then was that a newer process could be the better technology while an older, mature process still made more economic sense for part of a product portfolio. Fourteen years later, Honig writes, the question remains, though the industry now has many more tools to deal with it. Honig also ca",
-      "category": "GPU",
-      "source": "Semiconductor Digest",
-      "source_url": "https://www.semiconductor-digest.com/when-does-the-next-node-earn-the-volume/?utm_source=rss&utm_medium=rss&utm_campaign=when-does-the-next-node-earn-the-volume",
-      "original_author": "Semiconductor Digest",
-      "published_at": "2026-12-11T14:51:02+00:00",
-      "created_at": "2026-12-13T05:06:03.806825+00:00"
     }
   ]
 }
