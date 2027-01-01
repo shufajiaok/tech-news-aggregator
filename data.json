@@ -1,7 +1,151 @@
 {
-  "updated_at": "2027-01-01T07:50:29.474976+00:00",
+  "updated_at": "2027-01-01T20:41:00.084030+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "e163d7d0-fc4f-48d1-bbab-51d89de91239",
+      "title": "AMD确认延长AM4平台支持至2027年，推Zen3入门处理器R5 5500F",
+      "summary": "AMD日本高管证实2027年继续支持AM4平台，推出Zen3架构R5 5500F处理器；AM5平台支持则延续至2029年，R5 7500F成入门首选。",
+      "key_points": [
+        "AM4平台支持延长至2027年，R5 5500F为Zen3新入门款",
+        "AM5平台生命周期延至2029年，R5 7500F提供未来升级路径",
+        "RX 9070 XT成2026年日本销量最高GPU"
+      ],
+      "full_content": "The road to a hands-free computing experience starts with AR glasses, and on Amazon, the Ray-Ban Meta Wayfarer are an excellent pick for those who want a boatload of features and battery life. The Large (Gen 2) smart spectacles are currently discounted 25 percent from their $379 list price down to $284, saving buyers $95. Packing a 12MP camera, 3K UHD video recording, a 5-mic array, and up to 8 hours of battery life, the Shiny Black pair also includes free 30-day returns Under the classic Wayfarer silhouette, the Ray-Ban Meta Wayfarer houses a 12MP ultra-wide camera capable of recording [&hellip;] Read full article at https://wccftech.com/ray-ban-meta-wayfarer-284-amazon-deal/",
+      "ai_summary": "发生了什么：AMD日本公司APJ售前负责人佐藤美明在采访中正式确认，AM4平台支持将延续至2027年，并同步推出全新入门级处理器R5 5500F——基于Zen3架构，采用6核12线程设计，支持DDR4内存及附赠‘幽灵潜行’散热器。与此同时，AM5平台支持周期进一步延长至2029年，R5 7500F作为AM5入门型号，承诺向下兼容未来多代处理器（需主板BIOS更新）。显卡方面，RX 9070 XT凭借高性价比成为2026年日本市场销量冠军。\n\n为什么重要：此举展现了AMD在‘存量市场’与‘增量市场’间的精妙平衡术。AM4平台历经多年迭代，仍有海量用户基数，延长支持既是履行对老用户的承诺，也是阻击Intel在入门级市场的渗透；而AM5的超长生命周期（6年+）则彻底打消消费者对‘买新即过时’的顾虑，强化平台粘性。R5 5500F与R5 7500F的双轨策略，分别覆盖预算敏感型升级用户与新装机用户，形成完整价格带覆盖。\n\n对行业有什么影响：首先，AM4的‘续命’将压制Intel 12/13代酷睿的二手市场价格，延缓其在OEM渠道的清库存速度；其次，AM5的6年承诺为PCIe 5.0、DDR5-6400乃至未来DDR5-8000内存标准提供了充足演进窗口，利好内存厂商与主板厂商的长期规划；最后，AMD将AI功能（如Radeon AI PRO R9700）与游戏显卡深度绑定，推动‘AI PC’概念从营销口号走向实际应用，倒逼Windows与应用生态加速适配本地AI加速需求。",
+      "category": "CPU",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/050/845.htm",
+      "original_author": "@IT之家",
+      "published_at": "2027-01-01T19:32:50+00:00",
+      "created_at": "2027-01-01T20:40:49.314758+00:00"
+    },
+    {
+      "id": "d4e0765c-5da4-451a-81a9-3cf3fe288699",
+      "title": "开发者Windfall项目实现Apple Silicon Mac外接显卡支持",
+      "summary": "开发者Jeff Geerling发布Windfall开源项目，首次实现M系列Mac对外置AMD/NVIDIA显卡的完整支持，包括桌面渲染、视频编解码与多屏输出。",
+      "key_points": [
+        "支持M4 Mac mini/Air通过USB4扩展坞连接eGPU",
+        "实现Metal加速、光线追踪及macOS桌面直驱",
+        "需关闭SIP安全机制，目前属实验性质"
+      ],
+      "full_content": "The DRAM shortage&nbsp;and the very nature of the graphics card business mean that buyers will likely never be able to purchase their GPU of choice at the company’s MSRP, but that didn’t stop one customer from forking over $1,369.99 CAD (around $948.10) for an RTX 5070, with the order placed on Amazon Canada. Unfortunately, despite being shipped a proper GPU retail box from the online retailer, with no third-party marketplace seller involved, the customer still found a dummy graphics card labeled “GeForce RTX 5090” sealed inside. The dummy RTX 5090 didn’t match the serial number printed on the retail box [&hellip;] Read full article at https://wccftech.com/amazon-ca-rtx-5070-dummy-card-rtx-5090/",
+      "ai_summary": "发生了什么：美国开发者Jeff Geerling于2026年12月31日发布Windfall开源项目，首次在Apple Silicon Mac（M4 Mac mini与MacBook Air）上实现了对AMD与NVIDIA外置显卡（eGPU）的完整功能支持。该项目突破苹果原生限制，不仅支持GPU计算加速（Geekbench Metal得分达35.8万，接近M5 Ultra Studio），更实现macOS桌面环境直驱、硬件视频编解码、多显示器输出、屏幕镜像及Blender/Godot等应用的光线追踪加速。测试中，M4 GPU + RX 9070 XT组合运行Qwen3 80B模型，推理速度提升约100%。\n\n为什么重要：Windfall打破了苹果自2020年转向自研芯片后对eGPU的系统级封锁，证明了macOS底层驱动框架仍具备开放潜力。其技术路径绕过苹果封闭的I/O Kit，直接与雷雳4/5控制器及GPU固件交互，利用Metal API桥接外置显存，为‘混合GPU计算’提供了新范式。尤其在AI时代，Mac用户可借助eGPU突破内置GPU显存瓶颈（如运行百亿参数模型），弥补M系列芯片在专业AI工作流中的短板。\n\n对行业有什么影响：短期看，该项目将刺激第三方eGPU厂商（如Razer、Akitio）重启Mac兼容产品线，并推动USB4/雷雳5扩展坞性能升级；中期看，苹果可能被迫重新评估eGPU策略——或加速开放官方API，或通过macOS 27+系统级更新增加限制；长期看，Windfall验证了‘异构计算即服务’（Heterogeneous Compute-as-a-Service）的可行性，预示未来Mac或转向‘CPU+GPU+NPU’三模协同架构，其中GPU角色从固定配置变为按需扩展的模块化资源，重塑PC硬件定义边界。",
+      "category": "Digital",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/050/841.htm",
+      "original_author": "@IT之家",
+      "published_at": "2027-01-01T19:14:25+00:00",
+      "created_at": "2027-01-01T20:40:49.314764+00:00"
+    },
+    {
+      "id": "8c873edc-eb16-440f-b449-79d35b00fe26",
+      "title": "AMD Ryzen 7 7800X3D 降至329美元，创上市以来最低价",
+      "summary": "AMD Ryzen 7 7800X3D在亚马逊降价120美元至329美元，为2026年5月以来最低价；该8核16线程CPU搭载104MB超大缓存，至今在1080p游戏性能上仍碾压Ryzen 7 7950X3D和i9-13900K。",
+      "key_points": [
+        "价格直降120美元至329美元，创三年来新低",
+        "8核16线程，4.2GHz基础/5.0GHz加速，104MB总缓存",
+        "1080p游戏平均224 FPS，仍大幅领先同代旗舰"
+      ],
+      "full_content": "&lt;p&gt;Zhiye&#039;s passion for computer hardware ignited in his pre-teen years, thanks to a learning moment in which a power connection mishap set his Pentium P54CS system on fire and inadvertently short-circuited his entire home. Over the years, Zhiye&#039;s curiosity evolved into a relentless pursuit of deeper knowledge of computer hardware. A regular kid tinkering with something beyond his comprehension eventually became a power user for one of the world&#039;s top computer hardware brands. His quest to understand the inner workings of computer hardware has led him to become a writer at Tom&#039;s Hardware. When Zhiye isn&#039;t covering the latest processor, graphics card, or putting SSDs through their paces, you&#039;ll often find him overclocking RAM to the rhythm of the latest trance hits.&lt;/p&gt;",
+      "ai_summary": "发生了什么：AMD Ryzen 7 7800X3D在亚马逊平台大幅降价至329美元，较449美元官方建议零售价下降120美元，创下自2026年5月起的最低售价。这款发布于2023年的AM5平台X3D处理器，凭借8核16线程、4.2GHz基础频率/5.0GHz加速频率，以及业界领先的104MB三级缓存（含96MB 3D V-Cache），在Tom's Hardware多轮测试中持续保持1080p游戏性能第一——平均帧率达224 FPS，甚至超越自家旗舰Ryzen 7 7950X3D及Intel Core i9-13900K。\n\n为什么重要：此次降价凸显了AMD对AM5平台长期生态的战略定力。尽管Ryzen 7 9800X3D已接棒成为新旗舰（售价438美元），但7800X3D以329美元的极致性价比，成为高帧率电竞玩家与预算敏感型用户的首选。其3D V-Cache技术带来的帧率稳定性与低延迟优势，在《CS2》《DOTA2》等竞技游戏中尤为突出，且AM5插槽兼容性保障了未来升级路径，无需更换主板即可升级至Ryzen 8000/9000系列。\n\n对行业有什么影响：首先，该价格策略加剧了中高端游戏CPU市场的竞争烈度，迫使Intel加快Arrow Lake桌面版落地节奏，并可能推动其非K系列处理器进一步下探价位；其次，7800X3D的持续热销验证了‘缓存即性能’的设计哲学，将加速3D堆叠缓存技术向服务器、AI边缘计算等场景延伸；最后，作为AM5平台的‘长青树’，其低价放量有助于拉动B650/B750主板及DDR5内存出货，巩固AMD在DIY市场的用户粘性与生态话语权。",
+      "category": "CPU",
+      "source": "Tom's Hardware",
+      "source_url": "https://www.tomshardware.com/pc-components/amds-ryzen-7-7800x3d-drops-to-usd329-at-amazon-hitting-the-lowest-price-since-november-get-usd120-off-one-of-the-best-gaming-cpus-on-am5",
+      "original_author": "@Tom's Hardware",
+      "published_at": "2027-01-01T19:10:18+00:00",
+      "created_at": "2027-01-01T20:40:49.314705+00:00"
+    },
+    {
+      "id": "33c07668-f5c1-499a-b905-7d0c7a44b0b1",
+      "title": "AI辅助网络攻击激增91倍，网络安全团队濒临崩溃",
+      "summary": "2026年7-11月AI辅助入侵事件增长91倍，全球63%网络安全团队人手不足，专家每周工作80小时，行业进入‘机器对机器’攻防新阶段。",
+      "key_points": [
+        "AI辅助攻击数量在5个月内暴涨91倍",
+        "63%安全团队缺编，77%从业者处于高度压力状态",
+        "专家称攻防已成‘带刀对枪战’，防御方严重失衡"
+      ],
+      "full_content": "SpaceX's artificial intelligence arm, SpaceXSI, has shared that its Grok 5 artificial intelligence model managed to significantly outperform frontier models when it came to solving navigational problems for the Starship rocket. According to SpaceXSI, the new AI model is built specifically for hard tasks in the science and engineering domains, but when it came to the rocket navigation metrics, the only benchmark data that it provided evaluated Grok 5 Beta against the Grok 4.7 AI model. SpaceX Leverages Grok 5 As A Model To Drive Advancements In Aerospace &amp; Robotics SpaceX released the beta version of its Grok 5 artificial [&hellip;] Read full article at https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/",
+      "ai_summary": "发生了什么：根据CBS News 2026年12月报道，全球网络安全态势在2026年发生质变：CrowdStrike监测数据显示，2026年7月至11月间，AI辅助的网络入侵事件激增91倍；入侵者获取目标系统访问权限的平均时间从2025年的29分钟缩短至数分钟。ISC²劳动力调查显示，63%的安全团队存在严重人力缺口，77%从业者承受中至高度工作压力，部分专家每周工作长达80小时。多位资深安全专家（如Counter Hack创始人Ed Skoudis）坦言，防御团队已无法承接新委托，甚至出现拒单现象。\n\n为什么重要：这标志着网络安全正式迈入‘AI原生攻防’时代。攻击方利用大模型自动化完成漏洞扫描、钓鱼邮件生成、恶意代码混淆、横向移动决策等全流程，效率呈指数级提升；而防御方仍依赖人工分析告警、编写规则、响应处置，陷入‘永远追赶’的被动局面。正如Gigamon CEO所言，‘带刀参加枪战’的比喻精准揭示了攻防不对称性的本质——攻击是机器速度，防御是人类节奏。\n\n对行业有什么影响：首先，安全产业将加速向‘AI for Security’转型，SOAR（安全编排自动化响应）、XDR（扩展检测响应）平台将全面集成大模型，实现威胁狩猎、根因分析、自动修复的闭环；其次，人才结构发生根本变化——传统渗透测试工程师需求下降，而AI安全研究员、红蓝队AI训练师、提示词工程师等新岗位崛起；最后，监管层面将出台强制性AI安全标准，如要求关键基础设施必须部署AI驱动的实时威胁狩猎系统，并对AI生成恶意软件实施全球性法律追责，推动网络安全从‘合规驱动’迈向‘生存驱动’。",
+      "category": "AI",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/050/840.htm",
+      "original_author": "@IT之家",
+      "published_at": "2027-01-01T18:22:59+00:00",
+      "created_at": "2027-01-01T20:40:49.314769+00:00"
+    },
+    {
+      "id": "2d35c923-9468-4966-afdf-cb1b68d00cb0",
+      "title": "SpaceX用22万块NVIDIA GPU训练Grok 5，11天饱和火箭导航测试",
+      "summary": "SpaceX旗下AI部门SpaceXSI宣布，Grok 5 Beta模型在11天内使用22万台NVIDIA GPU完成训练，专为星舰火箭导航等硬科学任务优化，性能显著超越Grok 4.7。",
+      "key_points": [
+        "Grok 5 Beta在11天内完成训练，动用22万台NVIDIA GPU",
+        "专攻航天工程与科学领域，火箭导航指标表现远超前代",
+        "标志着AI正深度嵌入高可靠性航天系统核心控制链"
+      ],
+      "full_content": "The AMD Ryzen 7 7800X3D is now $120 off on Amazon , hitting its lowest price since May 2026. Once the absolute best gaming CPU , this processor is still a great alternative to the considerably pricier Ryzen 7 9800X3D. In our Ryzen 7 7800X3D review , we've seen this chip absolutely obliterating the competition, defeating much more expensive Intel alternatives across our test suite. It even beat the flagship of its generation, the Ryzen 7 7950X3D. Check out this deal on Amazon Seeing the Ryzen 7 7800X3D at just $329 is a rare boon: That's a $120 reduction from its $449 MSRP, and although the chip does get discounted now and then, it's been a long time since we've seen it this cheap. Lowest price since May The AMD Ryzen 7 7800X3D is at its lowest price since May. This powerful gaming CPU comes with eight cores and 16 threads, a 4.2 GHz base clock speed that can be boosted up to 5.0 GHz, and an enormous 104 MB of combined cache (8 MB L2 + 96 MB L3). Even years after launch, it's a fantastic CPU for gamers that can rival many pricier chips. View Deal The big draw of any X3D CPU lies in AMD's signature 3D V-Cache. This tech stacks extra L3 cache on top of the chip, and we've seen time and time again what that can do for performance, including higher and more consistent frame rates than what non-X3D CPUs can pull off. The Ryzen 7 7800X3D has eight cores and 16 threads and a 4.2 GHz base clock. It can be boosted up to 5.0 GHz. There's also that enormous 96MB L3 cache. It's rated at 120W TDP, although we've seen in our tests that the TDP may have been overprovisioned, and the chip is easy to cool with the recommended 280mm or greater cooler. Considering that this chip is the king of gaming, only dethroned by its successor, it should come as no surprise that it won just about every benchmark we've tried it in. Across our gaming test suite at 1080p, the Ryzen 7 7800X3D averaged 224 frames per second, beating every other CPU on the list, from the Ryzen 7 7950X3D to the Intel Core i9-13900K. Even now, over three years after its release, the Ryzen 7 7800X3D remains highly competitive against newer processors. Future Future Future Future The Ryzen 7 7800X3D isn't the best you can get, as that spot belongs to the Ryzen 7 9800X3D, but in terms of value, you've got yourself a winner here. For comparison, the Ryzen 7 9800X3D is currently $438 on Amazon , which means you'd be paying an extra $108. And while it's true that the Ryzen 7 9800X3D proved itself to be 14.7% faster than the 7800X3D in our benchmarks, the savings make the older but still super solid chip a much better deal right now. This Ryzen chip also has a great upgrade path. AMD has used the AM5 socket for the next generation of CPUs too, so if you ever want to try out a more productivity-oriented CPU, there's nothing stopping you. At just $329, the Ryzen 7 7800X3D is a steal, so check it out while the discount is still available . Download the Tom's Hardware app for up-to-the-minute updates on iOS and Android . For more savings, check out our Best PC Hardware deals overall, or dive deeper into specialized SSD and Storage Deals, Hard Drive deals , Gaming Monitor deals , CPU deals, Gaming PC deals , RAM combo deals , 3D printer deals , RAM deals , Gaming laptop deals , Wi-Fi Router deals , GPU deals , and Gaming chair deals pages. * The listed previous prices can vary based on retailer, as many use different metrics, like 90-day rolling averages or ‘estimated value’ due to ongoing shortages and price hikes.",
+      "ai_summary": "发生了什么：SpaceX的人工智能子公司SpaceXSI公开证实，其最新大模型Grok 5 Beta已在11天内完成训练，训练基础设施动用了高达22万台NVIDIA GPU。该模型并非通用大语言模型，而是专为解决航天器导航、轨道力学建模、故障预测等‘硬科学’工程问题而设计。在星舰（Starship）火箭制导系统的专项测试中，Grok 5 Beta展现出远超前代Grok 4.7的性能，成功通过全部关键导航指标验证，达到‘饱和测试’状态——即模型能力已完全覆盖当前所有已知测试用例边界。\n\n为什么重要：这是全球首次有航天巨头将超大规模AI模型直接用于飞行器实时制导与决策闭环。传统航天软件依赖确定性算法与冗余校验，而Grok 5的引入意味着AI可承担动态环境感知、异常模式识别与毫秒级自主响应等任务，极大提升深空探测与重复使用火箭的智能化水平。22万GPU集群的规模也印证了AI算力已成为继风洞、试车台之后的第三大航天基础设施。\n\n对行业有什么影响：首先，此举将加速AI原生航天企业的崛起，倒逼传统航企（如波音、空客）重构研发范式，从‘代码驱动’转向‘数据+模型驱动’；其次，对GPU供应链形成结构性需求——SpaceX的采购偏好将强化NVIDIA在HPC领域的垄断地位，并刺激AMD MI300X、Intel Gaudi 3等竞品加速适配航天级可靠性认证；最后，Grok 5的成功或将引发监管变革，FAA与NASA需建立针对AI模型的新型适航审定框架，涵盖训练数据溯源、推理可解释性、对抗样本鲁棒性等全新维度。",
+      "category": "AI",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/spacex-says-grok-5-0-saturated-its-rocket-guidance-test-suite-after-training-on-220000-nvidia-gpus-in-just-11-days/",
+      "original_author": "@WCCFTech",
+      "published_at": "2027-01-01T18:20:41+00:00",
+      "created_at": "2027-01-01T20:40:49.314731+00:00"
+    },
+    {
+      "id": "90867d01-f89a-4b2e-86c5-e6f3a30359b9",
+      "title": "程序员停止手写代码？2026年成AI代理编程元年",
+      "summary": "InfoWorld称2026年为‘程序员停止手写代码元年’：大模型智能体可自主完成编码、测试、CI/CD、版本管理，审核瓶颈转向人类想象力。",
+      "key_points": [
+        "Claude Opus 4.6与GPT-5.3-Codex推动编程自动化",
+        "AI智能体可相互协作、写提示词、修复Bug、管理CI/CD",
+        "Linus Torvalds支持Linux内核采用AI生成代码"
+      ],
+      "full_content": "Nearly a decade after NVIDIA introduced its Volta GPU architecture, an ambitious new project called Dyalith is breathing new life into the company's aging AI accelerators. The developer claims to have achieved inference speeds of up to 284.1 tokens per second with DeepSeek V4.1 Flash, without relying on NVIDIA's CUDA software platform. Dyalith Bypasses NVIDIA's CUDA Software Stack, Unlocking Modern AI Inference Capabilities On Aging Volta GPUs Written entirely in Rust, Dyalith is a low-level AI inference engine that communicates directly with NVIDIA GPUs through their Linux kernel drivers, executing native GPU machine instructions (SASS or Streaming Assembler) without requiring [&hellip;] Read full article at https://wccftech.com/four-nvidia-gpus-from-2017-run-deepseek-v4-1-flash-at-up-to-284-tokens-per-second-without-cuda-support-10-5-million-token-context/",
+      "ai_summary": "发生了什么：InfoWorld在2027年初的评论中将2026年定义为‘程序员停止手写代码的第一年’。随着Claude Opus 4.6与GPT-5.3-Codex等前沿模型发布，AI智能体已能完整接管软件开发生命周期：开发者仅需输入自然语言需求规格，智能体即可自动生成代码、编写单元测试、执行静态分析、修复Bug、管理Git仓库、配置CI/CD流水线，甚至为其他智能体编写提示词（prompt chaining）。Linux之父Linus Torvalds亦公开表态支持在内核开发中采用AI生成代码，前提是通过严格审查流程。\n\n为什么重要：这不仅是工具效率的提升，更是软件工程范式的根本性迁移。传统‘人写代码→人审代码→人部署’的线性流程，正被‘人定义意图→AI代理执行→人审核结果’的意图驱动范式取代。代码本身退居为中间产物，核心价值转向需求抽象能力、系统架构设计与AI行为引导（prompt engineering）。当编码不再是瓶颈，软件项目的成败将取决于人类对复杂系统的理解深度与创造性问题定义能力。\n\n对行业有什么影响：首先，初级程序员岗位将加速转型，技能重心从语法记忆转向需求建模、AI协作与系统思维；其次，开源社区治理模式面临挑战——如何审核海量AI生成代码的许可证合规性、安全漏洞与知识产权归属；最后，企业IT架构将重构：内部AI代理平台（类似GitHub Copilot Enterprise）成为标配，而代码托管平台将演化为‘AI代理市场’，开发者交易的不再是代码片段，而是经过验证的AI工作流与领域知识模型。",
+      "category": "AI",
+      "source": "Solidot (科技)",
+      "source_url": "https://www.solidot.org/story?sid=86317",
+      "original_author": "@Solidot (科技)",
+      "published_at": "2027-01-01T18:07:41+00:00",
+      "created_at": "2027-01-01T20:40:49.314774+00:00"
+    },
+    {
+      "id": "e98242ed-1f30-43f7-b918-2e8383fb9421",
+      "title": "华为Ascend 960 AI芯片研发进度超预期，提前四分之三完成",
+      "summary": "华为新一代AI加速芯片Ascend 960系列研发大幅提速，多个版本已提前完成，旨在填补NVIDIA退出中国市场后留下的高端AI算力空白。",
+      "key_points": [
+        "Ascend 960研发进度达原计划的175%，多版本临近量产",
+        "目标直指替代NVIDIA高端AI芯片，服务中国本土大模型厂商",
+        "华为称将‘扼住中国半导体供应链咽喉’，凸显战略紧迫性"
+      ],
+      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
+      "ai_summary": "发生了什么：据WCCFTech援引业内消息，华为下一代AI加速芯片Ascend 960系列的研发进度远超预期，整体完成度已达原定计划的175%（即‘提前四分之三’），首批多个版本芯片已进入流片验证后期阶段。该芯片被明确定位为NVIDIA A100/H100的国产替代主力，面向大模型训练与推理市场，旨在应对美国持续加码的先进AI芯片出口管制所造成的算力断供危机。\n\n为什么重要：Ascend 960的加速落地，标志着中国AI芯片产业从‘能用’迈向‘好用’的关键转折点。不同于早期Ascend 910B在生态适配上的短板，960系列据传将全面兼容主流AI框架（PyTorch/TensorFlow），并大幅提升FP16/BF16算力密度与显存带宽，有望支撑千亿参数模型的单机训练。华为在华为Connect 2026大会上强调‘扼住供应链咽喉’，实则指向构建从芯片、CANN软件栈、ModelArts平台到行业大模型的全栈可控AI基础设施，降低对CUDA生态的路径依赖。\n\n对行业有什么影响：短期看，Ascend 960将重塑中国AI算力市场格局，迫使寒武纪、壁仞、摩尔线程等厂商加速收敛技术路线，或转向专用场景（如推理、边缘）寻求差异化；中期看，其成功将倒逼全球AI芯片竞争维度升级——从单纯算力参数比拼，转向‘硬件性能×软件生态×垂直应用’的三维博弈；长期看，若Ascend 960实现规模化商用，可能催生‘双轨制AI算力体系’：西方阵营以NVIDIA为中心，东方阵营以华为Ascend为基座，进而影响全球大模型训练成本、数据主权归属及AI治理规则制定权。",
+      "category": "AI",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/huawei-ascend-960-chip-three-quarters-ahead-of-schedule/",
+      "original_author": "@WCCFTech",
+      "published_at": "2027-01-01T18:02:37+00:00",
+      "created_at": "2027-01-01T20:40:49.314739+00:00"
+    },
+    {
+      "id": "ffc4463a-7e3b-45c1-b073-2cd6d38a8046",
+      "title": "River AI发布2.66万亿参数开源模型River-1-Base，挑战闭源巨头",
+      "summary": "美国River AI公司开源2.66万亿参数大模型River-1-Base，激活参数528亿，上下文窗口100万token，目标打造媲美GPT-4等闭源模型的开放基座。",
+      "key_points": [
+        "参数量达2.66万亿，为当前最大开源基础模型之一",
+        "激活参数528亿，支持1M-token超长上下文",
+        "旨在构建美国主导的顶级开放权重AI生态"
+      ],
+      "full_content": "As NVIDIA’s presence in China slowly withers away, Huawei intends to capitalize on this open field with the arrival of its next-generation AI accelerator, the Ascend 960. According to the latest rumor, the company’s artificial intelligence hardware development has significantly outpaced internal targets, with multiple versions of the upcoming Ascend 960 series nearing completion well ahead of their original timelines. So far, only two variants of the Ascend 960 exist, as Huawei’s goal is ending up choking China’s semiconductor supply chain Speaking at the Huawei Connect 2026 conference in Shanghai, Rotating Chairman Wang Tao revealed that the company has established [&hellip;] Read full article at https://wccftech.com/huawei-ascend-960-chip-three-quarters-ahead-of-schedule/",
+      "ai_summary": "发生了什么：美国初创公司River AI于2027年1月1日发布开源大模型River-1-Base，参数总量达2.66万亿，成为继中国Kimi-K3.1-Pro（2.4T）、MiniMax M4之后全球第三款突破2万亿参数的开放权重模型。该模型采用稀疏激活架构，实际推理时仅激活528亿参数，兼顾性能与效率；上下文窗口达100万token，支持超长文档理解与复杂逻辑推理。River AI明确表示，其使命是在美国本土构建可与GPT-4、Claude 4等闭源模型比肩的开放AI基座，打破当前由中美少数巨头主导的模型霸权格局。\n\n为什么重要：River-1-Base的发布标志着开源AI竞赛进入‘重量级’阶段。此前开源模型多聚焦于指令微调与垂直优化（如Llama 3），而River-1-Base直接对标基础模型能力天花板，其1M-token上下文将重塑长文本处理、代码库分析、法律合同审查等场景的技术标准。更重要的是，它代表了一种新的地缘技术战略——通过开源释放创新活力，吸引全球开发者共建生态，从而在模型、工具链、应用层形成对闭源巨头的‘非对称优势’。\n\n对行业有什么影响：首先，模型训练范式将加速分化：闭源厂商专注极致性能与商业变现，开源社区则聚焦可解释性、可审计性与垂直领域适配；其次，硬件需求发生结构性变化——River-1-Base的稀疏架构将推动AMD MI300X、Intel Gaudi 3等支持混合精度与动态稀疏计算的AI芯片获得更多训练场；最后，开源模型的爆发将倒逼云服务商（AWS/Azure/GCP）推出‘一键部署万亿参数模型’服务，降低AI应用门槛，加速千行百业的智能化渗透，但也可能加剧全球AI算力军备竞赛与能源消耗争议。",
+      "category": "AI",
+      "source": "Solidot (科技)",
+      "source_url": "https://www.solidot.org/story?sid=86315",
+      "original_author": "@Solidot (科技)",
+      "published_at": "2027-01-01T17:03:26+00:00",
+      "created_at": "2027-01-01T20:40:49.314779+00:00"
+    },
     {
       "id": "308aaf97-e6c0-47a9-ab6f-fcbfb6527f92",
       "title": "《星空》‘无缝飞行与3D行星’MOD发布：实现轨道到地表无加载飞行",
@@ -5155,134 +5299,6 @@
       "original_author": "IT之家",
       "published_at": "2026-12-13T03:54:19+00:00",
       "created_at": "2026-12-13T05:06:03.807043+00:00"
-    },
-    {
-      "id": "b7f82809-8ac2-448f-8d0a-60cb443eaeb2",
-      "title": "Anyone shopping for Apple’s la...",
-      "summary": "Anyone shopping for Apple’s latest 14.2-inch portable workstation without crossing the $1,800 threshold can take advanta...",
-      "key_points": [
-        "Anyone shopping for Apple’s latest 14.2-"
-      ],
-      "full_content": "Anyone shopping for Apple’s latest 14.2-inch portable workstation without crossing the $1,800 threshold can take advantage of a timely double discount on Amazon right now. For those who don’t know, the Space Black variant of the M6 MacBook Pro is already discounted by 8 percent from its $1,999 retail price to $1,849, but ticking the on-page coupon box knocks off an extra $50 at checkout to drop the final price to $1,799 for a total savings of $200. Despite the $200 price reduction, buyers get double the base storage compared to the older MacBook Pro models The highlight of the [&hellip;] Read full article at https://wccftech.com/apple-2026-m6-macbook-pro-16gb-1tb-space-black-coupon/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nAnyone shopping for Apple’s latest 14.2-inch portable workstation without crossing the $1,800 threshold can take advantage of a timely double discount on Amazon right now. For those who don’t know, the Space Black variant of the M6 MacBook Pro is already discounted by 8 percent from its $1,999 retail price to $1,849, but ticking the on-page coupon box knocks off an extra $50 at checkout to drop the final price to $1,799 for a total savings of $200. Despite the $200 price reduction, buyers get do",
-      "category": "AI",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/apple-2026-m6-macbook-pro-16gb-1tb-space-black-coupon/",
-      "original_author": "WCCFTech",
-      "published_at": "2026-12-13T00:07:00+00:00",
-      "created_at": "2026-12-13T05:06:03.806149+00:00"
-    },
-    {
-      "id": "812e1720-f644-4795-bc75-73f8beefc271",
-      "title": "&lt;p&gt;Jhet Borja is a write...",
-      "summary": "&lt;p&gt;Jhet Borja is a writer with various knowledge in his arsenal. As a child, he lived above an electronics repair ...",
-      "key_points": [
-        "&lt;p&gt;Jhet Borja is a writer with var"
-      ],
-      "full_content": "&lt;p&gt;Jhet Borja is a writer with various knowledge in his arsenal. As a child, he lived above an electronics repair shop and visited every afternoon and observed how radios and TVs were assembled. In highschool he became his friends and family&amp;#39;s PC builder, consultant, and tech support. Building a PC and playing Counter-Strike all night would be the itinerary for a sleepover. He&amp;#39;s since learned all sorts of things on his own, from CAD and mechanical design, woodworking, classic calligraphy, photography, working on cars, leather craft, and getting an inkjet printer to work. Jhet has previously covered leather articles, but has since transitioned to tech and has written for MakeUseOf and XDA.&lt;/p&gt;",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Jhet Borja is a writer with various knowledge in his arsenal. As a child, he lived above an electronics repair shop and visited every afternoon and observed how radios and TVs were assembled. In highschool he became his friends and family&amp;#39;s PC builder, consultant, and tech support. Building a PC and playing Counter-Strike all night would be the itinerary for a sleepover. He&amp;#39;s since learned all sorts of things on his own, from CAD and mechanical design, woodworking, class",
-      "category": "AI",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/tech-industry/drones/faa-drone-noise-complaints-triple-as-residents-build-devices-to-track-obnoxious-flying-leaf-blower-delivery-drones-347-droneaware-nodes-log-63-000-detections-posted-to-publicly-available-live-maps",
-      "original_author": "Tom's Hardware",
-      "published_at": "2026-12-12T21:05:00+00:00",
-      "created_at": "2026-12-13T05:06:03.806004+00:00"
-    },
-    {
-      "id": "a0612a62-8765-4cb4-be04-3a102de32225",
-      "title": "&lt;p&gt;Jowi Morales is a wri...",
-      "summary": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in tec...",
-      "key_points": [
-        "&lt;p&gt;Jowi Morales is a writer and jo"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since ",
-      "category": "AI",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/tech-industry/data-centers/two-thirds-of-planned-texas-data-centers-dont-have-customers-yet-as-phantom-ai-projects-increase-power-requests-risk-driving-homeowners-utility-prices-much-higher",
-      "original_author": "Tom's Hardware",
-      "published_at": "2026-12-12T20:05:00+00:00",
-      "created_at": "2026-12-13T05:06:03.806063+00:00"
-    },
-    {
-      "id": "4fe8d7fa-654c-4801-b9ca-534e0ea3f88b",
-      "title": "A new ReShade add-on brought N...",
-      "summary": "A new ReShade add-on brought NVIDIA's Reflex 2 Frame Wrap technology to Cyberpunk 2077 while also allowing DLSS Frame Ge...",
-      "key_points": [
-        "A new ReShade add-on brought NVIDIA's Re"
-      ],
-      "full_content": "A new ReShade add-on brought NVIDIA's Reflex 2 Frame Wrap technology to Cyberpunk 2077 while also allowing DLSS Frame Generation to work alongside. Frame Warp for ReShade for Cyberpunk 2077 Enables NVIDIA's Frame Warp Runtime in the Game While Also Enabling Multi-Frame Generation It has been hardly two days since NVIDIA's Reflex 2 was rolled out for The Finals, and modders have already started enabling the technology in unsupported games. NVIDIA's Reflex 2 technology was just brought to Cyberpunk 2077 by a modder through a custom ReShade add-on. Frame Warp for Reshade, developed by \"chasmlol\", uses NVIDIA's actual Frame Warp [&hellip;] Read full article at https://wccftech.com/modder-combines-nvidia-reflex-2-frame-wrap-with-6x-frame-generation-in-cyberpunk-2077/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nA new ReShade add-on brought NVIDIA's Reflex 2 Frame Wrap technology to Cyberpunk 2077 while also allowing DLSS Frame Generation to work alongside. Frame Warp for ReShade for Cyberpunk 2077 Enables NVIDIA's Frame Warp Runtime in the Game While Also Enabling Multi-Frame Generation It has been hardly two days since NVIDIA's Reflex 2 was rolled out for The Finals, and modders have already started enabling the technology in unsupported games. NVIDIA's Reflex 2 technology was just brought to Cyberpun",
-      "category": "GPU",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/modder-combines-nvidia-reflex-2-frame-wrap-with-6x-frame-generation-in-cyberpunk-2077/",
-      "original_author": "WCCFTech",
-      "published_at": "2026-12-12T19:29:16+00:00",
-      "created_at": "2026-12-13T05:06:03.806164+00:00"
-    },
-    {
-      "id": "a4bb1e37-d0df-4417-accf-506ab5b93a0a",
-      "title": "&lt;p&gt;Kunal Khullar is a co...",
-      "summary": "&lt;p&gt;Kunal Khullar is a contributor at Tom’s Hardware with extensive writing experience in computing. With a deep-se...",
-      "key_points": [
-        "&lt;p&gt;Kunal Khullar is a contributor "
-      ],
-      "full_content": "&lt;p&gt;Kunal Khullar is a contributor at Tom’s Hardware with extensive writing experience in computing. With a deep-seated passion for technology, Kunal has dedicated years to mastering the intricacies of computer hardware components and staying at the forefront of the latest software developments. His journey in the tech world began with hands-on experience in assembling and troubleshooting PCs and laptops as a kid in the 90s, a skill he has meticulously honed over the years. He has worked for various publications covering a range of topics including smartphones, laptops, audio devices, and PC hardware. Currently, he is engrossed with everything happening in the world of computing with a growing obsession for unique PC cases and RGB cooling fans. Through his articles Kunal strives to demystify complex concepts for a broad audience. Kunal is also a casual gamer as he loves to squad up with his friends in &lt;em&gt;Apex Legends&lt;/em&gt;, and claims to have a fairly good taste in music especially when it comes to heavy metal.&lt;/p&gt;",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Kunal Khullar is a contributor at Tom’s Hardware with extensive writing experience in computing. With a deep-seated passion for technology, Kunal has dedicated years to mastering the intricacies of computer hardware components and staying at the forefront of the latest software developments. His journey in the tech world began with hands-on experience in assembling and troubleshooting PCs and laptops as a kid in the 90s, a skill he has meticulously honed over the years. He has worked fo",
-      "category": "AI",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
-      "original_author": "Tom's Hardware",
-      "published_at": "2026-12-12T19:05:00+00:00",
-      "created_at": "2026-12-13T05:06:03.806095+00:00"
-    },
-    {
-      "id": "37de1c9f-0aa8-4340-bbb4-677d9e4e146f",
-      "title": "The Legend of Zelda: Ocarina o...",
-      "summary": "The Legend of Zelda: Ocarina of Time remake's unofficial PC recompilation port called Longshot (a fork of the original H...",
-      "key_points": [
-        "The Legend of Zelda: Ocarina of Time rem"
-      ],
-      "full_content": "The Legend of Zelda: Ocarina of Time remake's unofficial PC recompilation port called Longshot (a fork of the original Hookshot by NotRexed, which was taken down) has made major strides in both performance and visuals. Longshot now supports extensive graphics options, such as: You can check out how gorgeous The Legend of Zelda: Ocarina of Time remake now looks on Longshot in the embedded YouTube videos by CosmicPickle, who grabbed the footage at 4K resolution with ray tracing on, Frame Generation at 2x, and the following hardware: GeForce RTX 4090, Intel i9-13900K, and DDR5 6200MHz 32GB RAM. One of the [&hellip;] Read full article at https://wccftech.com/zelda-ocarina-of-time-remake-pc-port-longshot-ray-tracing-dlss-5/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nThe Legend of Zelda: Ocarina of Time remake's unofficial PC recompilation port called Longshot (a fork of the original Hookshot by NotRexed, which was taken down) has made major strides in both performance and visuals. Longshot now supports extensive graphics options, such as: You can check out how gorgeous The Legend of Zelda: Ocarina of Time remake now looks on Longshot in the embedded YouTube videos by CosmicPickle, who grabbed the footage at 4K resolution with ray tracing on, Frame Generatio",
-      "category": "GPU",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/zelda-ocarina-of-time-remake-pc-port-longshot-ray-tracing-dlss-5/",
-      "original_author": "WCCFTech",
-      "published_at": "2026-12-12T18:00:00+00:00",
-      "created_at": "2026-12-13T05:06:03.806178+00:00"
-    },
-    {
-      "id": "db435a43-9a5c-4de0-aea0-e024c2d2581c",
-      "title": "The MXM form-factor will allow...",
-      "summary": "The MXM form-factor will allow users to deploy the Arc Pro B70 into spaces where conventional GPU designs are almost imp...",
-      "key_points": [
-        "The MXM form-factor will allow users to "
-      ],
-      "full_content": "The MXM form-factor will allow users to deploy the Arc Pro B70 into spaces where conventional GPU designs are almost impossible to fit. GUNNIR Demonstrates Arc Pro B70, B60, and B50 Professional GPUs in MXM Form-Factors, Bringing Battlemage Workstation GPUs to Smaller Systems Popular hardware maker GUNNIR has showcased its newest GPU products at the 2026 Intel AI and Workstation Annual Innovation Development Conference in China, which was held on December 9-10. These products expand the company's professional graphics card catalog while also introducing an ultra-compact form factor using MXM. As per IT Home, the company showcased a standalone MXM [&hellip;] Read full article at https://wccftech.com/gunnir-prepares-arc-pro-b70-in-compact-mxm-form-factor/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nThe MXM form-factor will allow users to deploy the Arc Pro B70 into spaces where conventional GPU designs are almost impossible to fit. GUNNIR Demonstrates Arc Pro B70, B60, and B50 Professional GPUs in MXM Form-Factors, Bringing Battlemage Workstation GPUs to Smaller Systems Popular hardware maker GUNNIR has showcased its newest GPU products at the 2026 Intel AI and Workstation Annual Innovation Development Conference in China, which was held on December 9-10. These products expand the company'",
-      "category": "GPU",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/gunnir-prepares-arc-pro-b70-in-compact-mxm-form-factor/",
-      "original_author": "WCCFTech",
-      "published_at": "2026-12-12T17:23:41+00:00",
-      "created_at": "2026-12-13T05:06:03.806205+00:00"
-    },
-    {
-      "id": "849ea23a-8cf8-4bea-9dbb-7e0d835b7776",
-      "title": "德州电网运营商 The Electric Reliabili...",
-      "summary": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于...",
-      "key_points": [
-        "德州电网运营商 The Electric Reliability Council"
-      ],
-      "full_content": "德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，试图将土地与电力资源打包成项目，再向科技公司兜售。在这消息公布前，一家数据中心运营商 Nscale 因筹资困难被迫暂停一处为 Anthropic 公司提供算力的数据中心项目。",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n德州电网运营商 The Electric Reliability Council of Texa 表示，拟建数据中心项目大部分未找到客户，引发了 AI 热中数据中心项目财务可行性上的质疑。在申请电力供应的 429 个拟建项目中 67% 属于尚未找到客户的情况。传统数据中心运营商通常会先找到客户，再向电网运营商提交接入申请，随着大量资本涌入 AI 领域，投机者纷纷入场，试图将土地与电力资源打包成项目，再向科技公司兜售。在这消息公布前，一家数据中心运营商 Nscale 因筹资困难被迫暂停一处为 Anthropic 公司提供算力的数据中心项目。",
-      "category": "AI",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=86153",
-      "original_author": "Solidot (科技)",
-      "published_at": "2026-12-12T16:55:09+00:00",
-      "created_at": "2026-12-13T05:06:03.807053+00:00"
     }
   ]
 }
