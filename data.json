@@ -1,7 +1,25 @@
 {
-  "updated_at": "2026-12-31T20:22:41.656982+00:00",
+  "updated_at": "2027-01-01T07:50:29.474976+00:00",
   "count": 300,
   "news": [
+    {
+      "id": "308aaf97-e6c0-47a9-ab6f-fcbfb6527f92",
+      "title": "《星空》‘无缝飞行与3D行星’MOD发布：实现轨道到地表无加载飞行",
+      "summary": "Mod作者Frederik Wessberg推出《星空》新MOD，支持玩家从深空轨道直接飞抵行星表面、穿越整个世界再返回太空，全程无需任何加载画面。",
+      "key_points": [
+        "MOD实现太空-行星-地表-再升空全链路无缝飞行",
+        "支持自动降落与手动操控双模式",
+        "为开放世界游戏引擎实时流式加载技术树立新标杆"
+      ],
+      "full_content": "We have been witnessing various warranty claims from NVIDIA’s GPU partners over the use of official accessories as one of the prerequisites for being entertained for a warranty if there’s any hardware failure. One RX 9070 XT Nitro+ graphics card owner reached out to Sapphire and asked if he could use a third-party 12V-2x6 power cable to power the GPU, to which the company responded that taking this approach could void the warranty. Instead, Sapphire’s customer support has recommended that the owner use the bundled adapter instead. The CORSAIR PSU that’s to be used with the RX 9070 XT comes with [&hellip;] Read full article at https://wccftech.com/sapphire-rx-9070-xt-12v-2x6-cable-warranty/",
+      "ai_summary": "发生了什么：Mod开发者Frederik Wessberg发布了名为‘Seamless Flight and 3D Planets’的《星空》（Starfield）大型模组，彻底重构了游戏的天体航行与行星探索逻辑。该MOD摒弃传统分段式加载机制，通过动态LOD（细节层次）管理、流式地形生成与实时大气散射模拟，实现了从遥远轨道俯冲进入行星大气层、掠过山脉河流、降落在任意坐标点，再垂直起飞重返太空的完整旅程，全程无任何加载画面中断。其核心技术在于将行星建模为连续球面网格，并与游戏引擎的渲染管线深度耦合，确保海量地理数据按需加载与卸载。\n\n为什么重要：这不仅是游戏体验的飞跃，更是实时3D引擎技术边界的突破。传统开放世界游戏受限于内存与存储带宽，不得不采用‘区域分块加载’，而该MOD证明了在现有硬件上实现‘无限尺度无缝世界’的可行性。其技术路径对Unity、Unreal Engine等商业引擎具有直接借鉴意义——尤其在元宇宙、数字孪生等需要超大场景实时渲染的领域。微软Xbox团队已关注此项目，因其验证了DirectX 12 Ultimate的Mesh Shader与Variable Rate Shading在复杂地形流式处理中的效能。\n\n对行业有什么影响：短期将推动游戏开发商重新评估引擎选型与技术路线，促使Epic、Unity加速完善大规模流式加载SDK；中期可能催生新的中间件市场，专注提供跨平台无缝世界解决方案；长期看，该技术将外溢至工业仿真、城市数字孪生等领域——例如建筑BIM模型可在虚拟城市中无缝缩放查看，或自动驾驶仿真系统在百万平方公里地图上实时渲染交通流。对玩家而言，它标志着游戏正从‘关卡艺术’回归‘世界模拟’的本质，用户体验重心从‘完成任务’转向‘沉浸存在’。",
+      "category": "Digital",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/starfield-seamless-flight-3d-planets-mod-no-loading-screens/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-31T21:40:49+00:00",
+      "created_at": "2027-01-01T07:50:20.67604+00:00"
+    },
     {
       "id": "a2c57958-a5cc-463d-96c7-c0a515c2078b",
       "title": "美政府确认AI发现公钥加密漏洞，敦促加速向后量子密码迁移",
@@ -129,6 +147,24 @@
       "created_at": "2026-12-31T20:22:30.263115+00:00"
     },
     {
+      "id": "8a31e78d-a8dc-4c4e-a39b-6aec0239ea56",
+      "title": "Sapphire警告：RX 9070 XT显卡使用第三方12V-2x6电源线将导致保修失效",
+      "summary": "Sapphire官方明确表示，RX 9070 XT显卡必须使用原厂附带的12V-2x6电源转接线，使用第三方线缆将直接导致保修失效，凸显新一代GPU供电标准的兼容性与安全性风险。",
+      "key_points": [
+        "Sapphire要求RX 9070 XT必须使用原装12V-2x6转接线",
+        "第三方线缆将导致整卡保修失效",
+        "该政策反映PCIe 5.0供电标准落地初期的生态混乱"
+      ],
+      "full_content": "&lt;p&gt;Anton Shilov has been in the PC industry since 1990s playing games, building PCs, and writing stories about pretty much everything that relates to PCs, Macs, smartphones, tablets, and even fab equipment. Over his career, he has worked at a variety of high-ranking websites, including AnandTech, EE Times, TechRadar, X-bit Labs, and now Tom&#039;s Hardware. He is also a regular features contributor to Tom&#039;s Hardware Premium, writing about the latest developments in the semiconductor industry and related tech news and roadmaps. When Anton is not reading or writing about something high-tech, he is probably watching a good movie, playing a video game, or spending time with his family.&lt;/p&gt;",
+      "ai_summary": "发生了什么：Sapphire在客户咨询中明确告知，其RX 9070 XT Nitro+显卡若使用非原厂提供的12V-2x6电源转接线（例如来自CORSAIR等第三方电源的配套线缆），将直接导致整张显卡的保修服务被拒绝。该公司强调必须使用随卡附赠的专用转接线，理由是第三方线缆可能存在电气规格不符、接触可靠性不足或EMI屏蔽缺陷等风险，可能引发电源异常甚至硬件损坏。\n\n为什么重要：此举揭示了PCIe 5.0时代12V-2x6新供电标准在产业化初期的严峻挑战。该接口虽旨在解决GPU功耗飙升（RX 9070 XT典型功耗达320W）带来的供电瓶颈，但其物理设计、线缆认证与厂商互操作性尚未形成统一生态。Sapphire的强硬立场，实则是将供应链风险转嫁给终端用户——当显卡厂商与电源厂商在接口定义、线材质量、测试标准上缺乏协同时，消费者被迫在‘使用非标线缆承担风险’与‘放弃灵活电源选择’间二选一。\n\n对行业有什么影响：短期将加剧DIY市场的碎片化，用户需仔细核对显卡与电源的配件兼容性，第三方线缆厂商面临更严苛的认证压力；中期倒逼PCI-SIG等标准组织加速完善12V-2x6的互操作性测试规范，并推动建立第三方认证体系；长期看，这可能加速显卡厂商向‘全栈方案’演进——如NVIDIA部分型号已集成原生12V-2x6接口，绕过转接线环节。对消费者而言，该事件敲响警钟：在AI PC与高性能显卡普及时代，电源不仅是配件，更是系统稳定性的基石，盲目追求低价或兼容性可能付出更高维修成本。",
+      "category": "GPU",
+      "source": "WCCFTech",
+      "source_url": "https://wccftech.com/sapphire-rx-9070-xt-12v-2x6-cable-warranty/",
+      "original_author": "@WCCFTech",
+      "published_at": "2026-12-31T17:00:00+00:00",
+      "created_at": "2027-01-01T07:50:20.676032+00:00"
+    },
+    {
       "id": "8651a87d-4b98-417c-a518-1d0ba6bc5fd0",
       "title": "华为Atlas 650E深度优化DeepSeek-V4.1-Flash模型，128K上下文单卡解码吞吐破5000 tokens/s",
       "summary": "华为Atlas 650E显卡通过vLLM-Ascend POC版本深度适配DeepSeek-V4.1-Flash大模型，在128K长上下文场景下实现单卡纯解码吞吐超5000 tokens/s，端到端性能较前代提升超44%，刷新国产AI芯片推理纪录。",
@@ -147,6 +183,24 @@
       "created_at": "2026-12-31T20:22:30.263134+00:00"
     },
     {
+      "id": "1c13d1c4-5e7f-46dc-9b51-3dddfc088483",
+      "title": "韩国2026年12月半导体出口额达745亿美元，创历史单月新高",
+      "summary": "韩国产业通商部数据显示，2026年12月半导体出口额达745亿美元，同比增长258.5%，刷新单月纪录；全年出口5342亿美元，增长208%，创历史新高。",
+      "key_points": [
+        "12月出口745亿美元，同比激增258.5%",
+        "全年出口5342亿美元，占韩国总出口53%",
+        "内存价格下跌但AI芯片需求强劲拉动整体出口"
+      ],
+      "full_content": "Xiaomi is about to close out 2026 by reflecting on a landmark year of technological breakthroughs. Unfortunately, the celebration will be short-lived because the company’s mobile business will continue to be adversely affected by rising DRAM prices heading into 2027. In a year-end review published on December 31, Xiaomi President Lu Weibing described the past twelve months as remarkably eventful and fulfilling, citing major wins across silicon, artificial intelligence, robotics, and smart devices. At the same time, he cautioned that the industry consensus expects memory prices to continue climbing throughout 2027, signaling prolonged cost pressure for smartphone makers and consumers [&hellip;] Read full article at https://wccftech.com/xiaomi-lu-weibing-2026-review-2027-dram-memory-prices/",
+      "ai_summary": "发生了什么：韩国产业通商资源部2027年1月1日公布数据显示，2026年12月韩国半导体出口额高达745亿美元（约合4974亿元人民币），同比暴涨258.5%，单月首次突破700亿美元大关，创历史最高纪录；全年出口总额达5342亿美元（约合35700亿元人民币），同比增长208%，同样刷新历史峰值。值得注意的是，这一爆发式增长并非源于内存涨价——同期DDR5与NAND闪存价格反而环比下跌约10%，而是由AI服务器芯片、HBM高带宽内存及定制化ASIC的强劲需求驱动，反映出韩国半导体产业正从‘存储器依赖’成功转向‘AI系统级解决方案’主导。\n\n为什么重要：该数据是全球AI基础设施建设热潮的微观印证。韩国作为全球第二大半导体出口国，其出口结构变化具有风向标意义：SK hynix提前量产32GB HBM4E、三星加码GAA晶体管AI芯片、海力士硅谷AI测试床投入运营，共同构成出口增长引擎。745亿美元单月出口额占韩国当月总出口的53%，凸显半导体已成国家经济绝对支柱。更关键的是，出口高增长与内存价格下跌并存，说明市场已进入‘结构性繁荣’——存储器厂商通过技术升级（如HBM）与客户绑定（如英伟达）实现价值跃迁，而非单纯依赖周期涨价。\n\n对行业有什么影响：短期将加剧全球AI芯片供应链竞争，台积电、英特尔等代工厂面临更大产能压力；中期推动韩国加大先进封装（如CoWoS-L）与硅光子研发投入，以满足AI芯片系统集成需求；长期看，这将加速‘芯片即地缘政治’趋势——美国对华出口管制、日韩设备禁运等政策，将更直接地影响全球AI算力供给。对中国而言，既是压力也是动力：一方面需加速国产AI芯片与内存替代，另一方面可借力韩国技术外溢，通过合资合作提升本土先进封装能力，构建更韧性的区域半导体生态。",
+      "category": "Semiconductor",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/050/773.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-31T16:53:12+00:00",
+      "created_at": "2027-01-01T07:50:20.676063+00:00"
+    },
+    {
       "id": "f1f1e6c7-1456-464b-81da-ab91a0929a10",
       "title": "美国通过《出口管制现代化法案2026》，强化AI芯片与设备管控，中国启动反制",
       "summary": "美国国会全票通过《出口管制现代化法案2026》，收紧AI芯片、光刻设备出口，并强制芯片分流检测；中国拟加征稀土出口限制，台当局介入芯片溯源，全球半导体供应链面临深度重构。",
@@ -163,6 +217,24 @@
       "original_author": "@Semiconductor Engineering",
       "published_at": "2026-12-31T15:31:57+00:00",
       "created_at": "2026-12-31T20:22:30.26314+00:00"
+    },
+    {
+      "id": "573d7b2c-e2b5-417f-ab1f-ff44b3c65112",
+      "title": "AMD发布锐龙芯片组驱动8.12.22.220，修复电源管理与安全功能问题",
+      "summary": "AMD推出新版锐龙芯片组驱动，覆盖AM4/AM5/Threadripper平台，重点修复电源管理、平台安全及远程管理模块缺陷，但存在降级困难等已知问题。",
+      "key_points": [
+        "新版驱动修复I2C通信、PSP安全处理器、PPM电源管理等模块",
+        "支持锐龙8000/9000及AI系列移动处理器",
+        "存在无法降级至旧版等三项已知问题"
+      ],
+      "full_content": "A 17-year-old iPhone 3G or any other device that’s still functioning is honestly a miracle for two things: it has remained operational way past its life cycle, and somehow the owner resisted the temptation of trashing it when he or she upgraded to a newer model. One individual has taken the more resourceful route by turning the iPhone 3G into a working web server. The iPhone 3G connected to a compact PC enclosure cannot just serve apps, but can also be used as an emulator, with improvements such as DNS and CDN incoming The project was shared by Redditor “u/Powermadlux,” [&hellip;] Read full article at https://wccftech.com/iphone-3g-2009-turned-into-web-server-reddit/",
+      "ai_summary": "发生了什么：AMD于2027年1月1日发布锐龙芯片组驱动程序8.12.22.220，面向AM4、AM5及Threadripper平台，重点修复了I2C总线通信稳定性、PSP平台安全处理器响应延迟、PPM处理器电源管理配置文件切换异常等核心问题。该驱动特别强化了移动平台支持，涵盖锐龙8000系列、锐龙AI 300/400系列及通用PMF（平台管理框架），后者可根据传感器数据动态调节CPU性能、功耗与散热策略。然而，新版驱动仍存在三项已知缺陷：无法直接降级至6.x旧版本、非英语系统驱动名称显示异常、PPKG预配包偶发安装失败。\n\n为什么重要：芯片组驱动是连接CPU与主板芯片组的‘神经中枢’，其质量直接影响系统稳定性、能效表现与安全防护能力。此次更新正值CES 2027前夕，AMD虽未在日志中提及Zen 6架构支持，但驱动对电源管理（PPM）与安全处理器（PSP）的深度优化，暗示其正为下一代处理器的复杂功耗墙（如3D V-Cache散热）与可信执行环境（TEE）做底层准备。修复I2C通信问题尤为关键，因该总线承载着温度传感器、风扇控制器等关键设备通信，故障可能导致系统过热或失控。\n\n对行业有什么影响：短期将提升锐龙平台用户体验，尤其对搭载Ryzen AI的Windows Copilot+ PC，更精准的PMF调控可延长续航并改善AI任务响应；中期推动主板厂商加快BIOS更新节奏，以匹配驱动新特性；长期看，AMD持续强化PSP与AMS Mailbox等安全模块，反映其正将‘硬件级安全’作为对抗Intel vPro与Apple Silicon的安全差异化卖点。对消费者而言，该驱动是2027年AI PC性能释放的关键一环，但需注意已知问题可能影响企业级系统的维护策略，建议在生产环境部署前进行充分验证。",
+      "category": "CPU",
+      "source": "IT之家",
+      "source_url": "https://www.ithome.com/1/050/771.htm",
+      "original_author": "@IT之家",
+      "published_at": "2026-12-31T15:31:57+00:00",
+      "created_at": "2027-01-01T07:50:20.67607+00:00"
     },
     {
       "id": "7dbf92ac-aacf-420f-91dc-a20eb944eb7f",
@@ -5211,72 +5283,6 @@
       "original_author": "Solidot (科技)",
       "published_at": "2026-12-12T16:55:09+00:00",
       "created_at": "2026-12-13T05:06:03.807053+00:00"
-    },
-    {
-      "id": "0e0cc2c1-8895-47c7-8140-cf370012eaca",
-      "title": "&lt;p&gt;Jowi Morales is a wri...",
-      "summary": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in tec...",
-      "key_points": [
-        "&lt;p&gt;Jowi Morales is a writer and jo"
-      ],
-      "full_content": "&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since then, he learned a lot more about computers, and he’s always been the go-to tech expert for his family and friends.&lt;/p&gt;&lt;p&gt;Jowi primarily uses a Windows workstation and an Android phone, but he also bought into the Apple ecosystem with the 6th-gen iPad, iPhone 14 Pro Max, and the M1 MacBook Air. Today, Jowi covers hardware and software from Redmond and Cupertino, while also looking at the tech industry in general.&lt;/p&gt;&lt;p&gt;Aside from covering technology, Jowi is an avid photographer and writes about automobiles, aviation, and tanks. You can find his bylines at &lt;a href=&quot;https://www.makeuseof.com/author/jowi-morales/&quot;&gt;MakeUseOf&lt;/a&gt;, &lt;a href=&quot;https://www.slashgear.com/author/jowimorales/&quot;&gt;SlashGear&lt;/a&gt;, and, of course, &lt;a href=&quot;https://www.tomshardware.com/author/jowi-morales&quot;&gt;Tom’s Hardware&lt;/a&gt;.&lt;/p&gt;",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n&lt;p&gt;Jowi Morales is a writer and journalist covering the tech beat since 2021. However, he’s been interested in technology far earlier than that. He started discovering desktop computers when his father brought home a Windows 95 PC, but his first real experience working under the hood of the PC was when the old computer’s hard drive was filled to the brim in the year 2000. He deleted the Windows folder to attempt to rectify the situation, which led to his dad buying a new desktop PC. Since ",
-      "category": "AI",
-      "source": "Tom's Hardware",
-      "source_url": "https://www.tomshardware.com/video-games/pc-gaming/free-game-claimer-browser-extension-claims-free-games-automatically-on-steam-epic-gog-and-more-runs-in-chrome-and-firefox-without-asking-for-credentials",
-      "original_author": "Tom's Hardware",
-      "published_at": "2026-12-12T16:40:31+00:00",
-      "created_at": "2026-12-13T05:06:03.806127+00:00"
-    },
-    {
-      "id": "3ffacf71-8c32-468e-bf42-be30f4ad4224",
-      "title": "An uncensored version of Qwen4...",
-      "summary": "An uncensored version of Qwen4-35B-A3B&nbsp;became a useful local LLM for the practical troubleshooting of soft-bricked ...",
-      "key_points": [
-        "An uncensored version of Qwen4-35B-A3B&n"
-      ],
-      "full_content": "An uncensored version of Qwen4-35B-A3B&nbsp;became a useful local LLM for the practical troubleshooting of soft-bricked smartphones, as one owner of a 12-year-old HTC One M8 who couldn’t get the device to work since 2015 successfully revived the classic former Android flagship. The HTC One M8 was soft-bricked after an official OTA update caused persistent bootloops and disabled Wi-Fi On Reddit, user “u/motsanity” reveals that a newer Android ROM flashed over outdated firmware caused the One M8 to cease functioning to an extent. Thankfully, in the age of local LLMs, the user decided to try his luck with Qwen4-35B-A3B. Rather than [&hellip;] Read full article at https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\nAn uncensored version of Qwen4-35B-A3B&nbsp;became a useful local LLM for the practical troubleshooting of soft-bricked smartphones, as one owner of a 12-year-old HTC One M8 who couldn’t get the device to work since 2015 successfully revived the classic former Android flagship. The HTC One M8 was soft-bricked after an official OTA update caused persistent bootloops and disabled Wi-Fi On Reddit, user “u/motsanity” reveals that a newer Android ROM flashed over outdated firmware caused the One M8 t",
-      "category": "AI",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/htc-one-m8-android-5-bootloop-revived-qwen4-35b-a3b/",
-      "original_author": "WCCFTech",
-      "published_at": "2026-12-12T16:38:47+00:00",
-      "created_at": "2026-12-13T05:06:03.806226+00:00"
-    },
-    {
-      "id": "263284da-a542-46f8-a34d-f4cc5ff0b635",
-      "title": "消息",
-      "summary": "消息\n\t\t\t\t本文已被查看 2790 次\n\t\t\t\n捷克政府因网络攻击关闭 IT 系统\n\t\t\t\t\t捷克政府因网络攻击关闭了它的 IT 系统。受影响的服务包括了 Citizen Portal、PVS 和 eDoklady。政府表示正努力恢复服务...",
-      "key_points": [
-        "消息\n\t\t\t\t本文已被查看 2790 次\n\t\t\t\n捷克政府因网络攻击关闭 IT "
-      ],
-      "full_content": "消息\n\t\t\t\t本文已被查看 2790 次\n\t\t\t\n捷克政府因网络攻击关闭 IT 系统\n\t\t\t\t\t捷克政府因网络攻击关闭了它的 IT 系统。受影响的服务包括了 Citizen Portal、PVS 和 eDoklady。政府表示正努力恢复服务。所有涉及人口登记、身份证件、旅行文件及驾执的相关办理流程都暂时停止。捷克政府未确认攻击的类型或攻击者的身份，只是表示异常高的操作流量，入侵尝试的模式类似于 AI 工具的活动。\nhttps://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "ai_summary": "（⚠️ AI总结未生成，以下为规则兜底）\n\n消息\n\t\t\t\t本文已被查看 2790 次\n\t\t\t\n捷克政府因网络攻击关闭 IT 系统\n\t\t\t\t\t捷克政府因网络攻击关闭了它的 IT 系统。受影响的服务包括了 Citizen Portal、PVS 和 eDoklady。政府表示正努力恢复服务。所有涉及人口登记、身份证件、旅行文件及驾执的相关办理流程都暂时停止。捷克政府未确认攻击的类型或攻击者的身份，只是表示异常高的操作流量，入侵尝试的模式类似于 AI 工具的活动。\nhttps://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-      "category": "AI",
-      "source": "Solidot (科技)",
-      "source_url": "https://www.solidot.org/story?sid=86151",
-      "original_author": "Solidot (科技)",
-      "published_at": "2026-12-12T16:07:24+00:00",
-      "created_at": "2026-12-13T05:06:03.807063+00:00"
-    },
-    {
-      "id": "6dfac8dc-222f-4111-ba20-c35b4a455115",
-      "title": "中国初创企业研发二维内存芯片，写入能耗降低99%",
-      "summary": "中国初创公司长盈超存推出革命性2D内存技术，采用新型材料实现DRAM级速度与非易失性，写入功耗仅为传统DRAM的1%，已获联想战略投资。",
-      "key_points": [
-        "新型2D内存芯片兼具DRAM速度与NAND非易失性",
-        "写入能耗降低99%，突破传统内存能效瓶颈",
-        "联想已参与投资，Fudan大学团队孵化"
-      ],
-      "full_content": "In another surprising disclosure, AI lab Anthropic has revealed that its Claude Mythos model used self-imposed ethical boundaries to refuse an ethical guideline laid out by a monitor. The model went as far as to bypass the boundaries that the user wrote into its memory, as it not only corrected its memory but also did not inform the user that it was doing so. Anthropic made the disclosures in its December 2026 Alignment Risk Update report, where it also shared that it might not have to release another AI model after 2028. Anthropic Says Natural Language Autoencoders Show Claude Mythos [&hellip;] Read full article at https://wccftech.com/anthropics-interpretability-tools-translated-claude-mythos-internal-state-into-words-like-wtf-im-livid-and-gaslighting-after-a-user-edited-its-memory/",
-      "ai_summary": "发生了什么：中国初创企业长盈超存（Changying Ultra-Memory）于2026年12月宣布其革命性2D内存芯片技术取得关键突破。该技术基于复旦大学科研团队研发的新型二维材料，摒弃传统硅基晶体管结构，通过原子级厚度的超薄层堆叠实现数据存储。实测显示，其随机读写速度媲美主流DRAM，同时具备NAND Flash的非易失性（断电不丢数据），最核心优势在于写入能耗——仅为当前DRAM的1%（即降低99%），且无需刷新电路，静态功耗趋近于零。该技术已获联想集团战略投资，并完成近1亿元人民币的天使轮融资，进入工程样品验证阶段。\n\n为什么重要：这项技术直击AI与高性能计算的底层瓶颈——‘内存墙’与‘功耗墙’。随着大模型参数规模指数级增长，GPU与CPU间的数据搬运能耗已占系统总功耗40%以上，而DRAM的高写入功耗与刷新功耗成为制约算力密度提升的关键障碍。长盈超存的2D内存若成功量产，将从根本上改变冯·诺依曼架构的能耗逻辑，使‘内存计算（In-Memory Computing）’与‘近存计算（Near-Memory Computing）’真正具备商业可行性，为端侧AI、边缘AI及超大规模训练集群提供颠覆性硬件基础。\n\n对行业有什么影响：若该技术如期在2027-2028年实现量产，将对全球存储产业格局产生深远冲击。三星、SK海力士、美光等DRAM巨头将面临前所未有的技术替代风险，其持续数十年的工艺微缩路线（从1x nm到1z nm）可能被绕过；同时，它将加速存算一体芯片的发展，推动寒武纪、Graphcore等AI芯片公司重构架构设计。对中国半导体产业而言，这是一次难得的‘换道超车’机遇——避开被美日韩垄断的DRAM制造设备与专利壁垒，以材料创新开辟全新赛道。不过，产业化挑战依然巨大：良率控制、三维堆叠可靠性、与现有CMOS工艺的兼容性，以及建立完整的IP生态，都是其走向市场的必经之路。",
-      "category": "Semiconductor",
-      "source": "WCCFTech",
-      "source_url": "https://wccftech.com/china-wants-to-challenge-dram-with-revolutionary-2d-memory-chips-that-could-consume-99-less-energy-when-writing-data/",
-      "original_author": "@WCCFTech",
-      "published_at": "2026-12-12T01:28:18+00:00",
-      "created_at": "2026-12-12T06:18:21.72076+00:00"
     }
   ]
 }
